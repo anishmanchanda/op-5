@@ -1,0 +1,168 @@
+{
+  "run_id": "smoke-20260917T193049Z",
+  "n": 10,
+  "p95_latency_ms": 1176.5,
+  "latency_bar_ms": 10800,
+  "mean_input_tokens": 0.0,
+  "mean_output_tokens": 0.0,
+  "model": [],
+  "failures": [
+    "ooc-000: http_503",
+    "ooc-000: bad_schema",
+    "ooc-000: unexpected_refusal_text",
+    "ooc-006: http_503",
+    "ooc-006: bad_schema",
+    "ooc-006: unexpected_refusal_text",
+    "indiafinbench_CON_030: http_503",
+    "indiafinbench_CON_030: bad_schema",
+    "indiafinbench_TMP_002: http_503",
+    "indiafinbench_TMP_002: bad_schema",
+    "indiafinbench_TMP_003: http_503",
+    "indiafinbench_TMP_003: bad_schema",
+    "indiafinbench_NUM_007: http_503",
+    "indiafinbench_NUM_007: bad_schema",
+    "indiafinbench_REG_004: http_503",
+    "indiafinbench_REG_004: bad_schema",
+    "internal-004: http_503",
+    "internal-004: bad_schema"
+  ],
+  "rows": [
+    {
+      "id": "ooc-000",
+      "expected": "not_in_corpus",
+      "got": null,
+      "route": null,
+      "latency_ms": 1176.5,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema",
+        "unexpected_refusal_text"
+      ]
+    },
+    {
+      "id": "ooc-006",
+      "expected": "not_in_corpus",
+      "got": null,
+      "route": null,
+      "latency_ms": 1174.6,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema",
+        "unexpected_refusal_text"
+      ]
+    },
+    {
+      "id": "indiafinbench_CON_052",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 10.9,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_072",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 11.5,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_030",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 1164.5,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    },
+    {
+      "id": "indiafinbench_TMP_002",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 1165.2,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    },
+    {
+      "id": "indiafinbench_TMP_003",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 291.9,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    },
+    {
+      "id": "indiafinbench_NUM_007",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 288.8,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    },
+    {
+      "id": "indiafinbench_REG_004",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 288.5,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    },
+    {
+      "id": "internal-004",
+      "expected": "answered",
+      "got": null,
+      "route": null,
+      "latency_ms": 297.3,
+      "usage": null,
+      "answer": "",
+      "citations": [],
+      "problems": [
+        "http_503",
+        "bad_schema"
+      ]
+    }
+  ],
+  "verdict": "FAIL"
+}

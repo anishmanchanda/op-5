@@ -1,0 +1,191 @@
+{
+  "run_id": "dev-004a",
+  "n": 10,
+  "p95_latency_ms": 33323.8,
+  "latency_bar_ms": 10800,
+  "mean_input_tokens": 827.9,
+  "mean_output_tokens": 41.7,
+  "model": [
+    "gemma-4-31B-it"
+  ],
+  "failures": [
+    "p95 latency 33323.8ms above the 10800ms reference"
+  ],
+  "rows": [
+    {
+      "id": "ooc-000",
+      "expected": "not_in_corpus",
+      "got": "not_in_corpus",
+      "route": "llm_not_found:absent",
+      "latency_ms": 20706.0,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 968,
+        "output_tokens": 26,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "Not in the book. The documents available to this assistant do not state an answer to this question, so I cannot give one. Please raise it with the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "ooc-006",
+      "expected": "not_in_corpus",
+      "got": "not_in_corpus",
+      "route": "llm_not_found:absent",
+      "latency_ms": 20678.1,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 909,
+        "output_tokens": 26,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "Not in the book. The documents available to this assistant do not state an answer to this question, so I cannot give one. Please raise it with the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_052",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 10.3,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_072",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 10.9,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_030",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 20894.6,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 995,
+        "output_tokens": 71,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "No. Section A comes into force with immediate effect, while Section B comes into effect from January 01, 2027.",
+      "citations": [
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142",
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s70231",
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s38787",
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s75571"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_TMP_002",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 20835.3,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 1067,
+        "output_tokens": 58,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "Before 13 August 2021, the minimum promoters' contribution lock-in was three years from the date of allotment or commencement of commercial production, whichever occurred later.",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s23825"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_TMP_003",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 33083.3,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 1017,
+        "output_tokens": 67,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "Under the SEBI (LODR) Regulations, 2015, regulation 31A and the provisions of sub-regulation (4) of regulation 23 came into force on the date of notification.",
+      "citations": [
+        "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s05455"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_NUM_007",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 33323.8,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 1037,
+        "output_tokens": 95,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "A settlement application can be filed for a maximum of 180 calendar days from the date of service of the show cause notice (60 days for the initial period + 120 calendar days for the delayed period).",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s60150"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_REG_004",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 32809.8,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 962,
+        "output_tokens": 39,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "One-third of the anchor investor portion is reserved for domestic mutual funds.",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s57383",
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s41424"
+      ],
+      "problems": []
+    },
+    {
+      "id": "internal-004",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 32752.4,
+      "usage": {
+        "model": "gemma-4-31B-it",
+        "input_tokens": 1324,
+        "output_tokens": 35,
+        "reasoning_tokens": 0,
+        "attempts": 1
+      },
+      "answer": "The permitted term for a hardship plan is between one and six months.",
+      "citations": [
+        "HARBOUR_internal_servicing_policy#s00004"
+      ],
+      "problems": []
+    }
+  ],
+  "verdict": "FAIL"
+}

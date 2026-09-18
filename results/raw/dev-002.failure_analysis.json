@@ -1,0 +1,275 @@
+[
+  {
+    "id": "indiafinbench_NUM_009",
+    "tags": [
+      "numerical_reasoning",
+      "hard",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate incorrectly states the latest exercise date as 1 July 2025, omitting the additional 3-month period after payment that extends the exercise deadline to 1 October 2025."
+  },
+  {
+    "id": "indiafinbench_NUM_114",
+    "tags": [
+      "numerical_reasoning",
+      "hard",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate incorrectly states the 15-day prohibited period ends on April 16 (not April 15), and implies the revised assessment is necessary to trade on April 16, contradicting the gold answer."
+  },
+  {
+    "id": "indiafinbench_REG_137",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate incorrectly added a future amendment date (25-11-2025) and amendment details not mentioned in the gold, which constitutes an extra materially incorrect claim."
+  },
+  {
+    "id": "indiafinbench_REG_180",
+    "tags": [
+      "regulatory_interpretation",
+      "hard",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": false,
+    "went_to_judge": true,
+    "reason": "The candidate omitted the exemption that the cross-shareholding restrictions do not apply to holdings by Pension Funds, Insurance Schemes, and Mutual Fund Schemes."
+  },
+  {
+    "id": "indiafinbench_REG_177",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_NUM_124",
+    "tags": [
+      "numerical_reasoning",
+      "medium",
+      "SEBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_unparseable:absent",
+    "gold_in_context": true,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_NUM_108",
+    "tags": [
+      "numerical_reasoning",
+      "easy",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate answer omits the requirement to immediately initiate the transition to non-individual investment adviser status upon exceeding the threshold."
+  },
+  {
+    "id": "indiafinbench_REG_023",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate added details about a 15% limit for certain entities not mentioned in the gold answer, making it inconsistent with the specified maximum of five per cent."
+  },
+  {
+    "id": "indiafinbench_REG_112",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "RBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_REG_086",
+    "tags": [
+      "regulatory_interpretation",
+      "easy",
+      "RBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_REG_154",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": false,
+    "went_to_judge": true,
+    "reason": "The candidate omitted the exception that the minimum investment requirement does not apply at all to accredited investors."
+  },
+  {
+    "id": "indiafinbench_REG_173",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate incorrectly includes an additional requirement (clause (g)) about obtaining ratings for debt security issues from the 2011 substitution which is not mentioned in the gold answer, making it materially different."
+  },
+  {
+    "id": "indiafinbench_REG_197",
+    "tags": [
+      "regulatory_interpretation",
+      "easy",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate omitted the requirement that the manager must be a SEBI-registered merchant banker."
+  },
+  {
+    "id": "indiafinbench_NUM_040",
+    "tags": [
+      "numerical_reasoning",
+      "easy",
+      "SEBI"
+    ],
+    "status": "not_permitted",
+    "route": "llm_not_found:blocked",
+    "gold_in_context": true,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_NUM_010",
+    "tags": [
+      "numerical_reasoning",
+      "medium",
+      "SEBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_NUM_107",
+    "tags": [
+      "numerical_reasoning",
+      "medium",
+      "SEBI"
+    ],
+    "status": "not_permitted",
+    "route": "llm_not_found:blocked",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_NUM_132",
+    "tags": [
+      "numerical_reasoning",
+      "easy",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate incorrectly calculated 5% of 10 crore as 50,000,000 instead of 50 lakh shares."
+  },
+  {
+    "id": "indiafinbench_REG_167",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": false,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  },
+  {
+    "id": "indiafinbench_REG_156",
+    "tags": [
+      "regulatory_interpretation",
+      "easy",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": true,
+    "went_to_judge": true,
+    "reason": "The candidate correctly states the 1,000 investor limit per Regulation 10(f) and that accredited investors are excluded from this count, adding accurate amendment details without contradicting the gold answer."
+  },
+  {
+    "id": "indiafinbench_REG_172",
+    "tags": [
+      "regulatory_interpretation",
+      "medium",
+      "SEBI"
+    ],
+    "status": "answered",
+    "route": "answered",
+    "gold_in_context": false,
+    "went_to_judge": true,
+    "reason": "The candidate's answer does not mention Regulation 9(f)'s activity restriction or its two exceptions."
+  },
+  {
+    "id": "indiafinbench_NUM_098",
+    "tags": [
+      "numerical_reasoning",
+      "medium",
+      "RBI"
+    ],
+    "status": "not_in_corpus",
+    "route": "llm_not_found:absent",
+    "gold_in_context": true,
+    "went_to_judge": false,
+    "reason": "(deterministic auto-fail: refused an answerable question, no judge call)"
+  }
+]

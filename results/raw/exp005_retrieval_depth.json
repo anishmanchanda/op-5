@@ -1,0 +1,2442 @@
+{
+ "config": {
+  "anchor_k": 4,
+  "production_k": 6,
+  "depths": [
+   6,
+   12,
+   20
+  ],
+  "recall_definition": "gold passage_id present in select_context() output",
+  "graded_questions": 119,
+  "llm_calls": 0
+ },
+ "recall": {
+  "6": 0.9159663865546218,
+  "12": 0.9747899159663865,
+  "20": 0.9915966386554622
+ },
+ "anchor_miss": 0,
+ "depth_miss": 10,
+ "k6_misses": 10,
+ "k6_misses_recovered_at_12": 7,
+ "k6_misses_recovered_at_20": 9,
+ "rank_distribution": {
+  "min": 0,
+  "median": 0,
+  "p90": 4,
+  "max": 33,
+  "not_visible": 0
+ },
+ "token_estimates": {
+  "6": {
+   "mean": 917.6999999999999,
+   "median": 902.9254779013015,
+   "p95": 1270.671109002169
+  },
+  "12": {
+   "mean": 1619.7304002647695,
+   "median": 1589.6452650488068,
+   "p95": 2209.5220037960953
+  },
+  "20": {
+   "mean": 2544.589868372783,
+   "median": 2547.2209225867678,
+   "p95": 3105.4801281182213
+  }
+ },
+ "chars_per_token_calibration": 4.5928485810800295,
+ "known_9": {
+  "indiafinbench_REG_177": "RECOVERED_AT_12",
+  "indiafinbench_REG_112": "RECOVERED_AT_12",
+  "indiafinbench_REG_086": "RECOVERED_AT_12",
+  "indiafinbench_REG_167": "RECOVERED_AT_20",
+  "indiafinbench_NUM_010": "RECOVERED_AT_12",
+  "indiafinbench_NUM_107": "STILL_MISSING_AT_20",
+  "indiafinbench_REG_180": "RECOVERED_AT_12",
+  "indiafinbench_REG_154": "RECOVERED_AT_12",
+  "indiafinbench_REG_172": "RECOVERED_AT_12"
+ },
+ "rows": [
+  {
+   "id": "indiafinbench_REG_004",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s57383"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_084",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s94130"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_142",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s75176"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_098",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s84626"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_111",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s80391"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_061",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s90649"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_103",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s51907"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_174",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s19969"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_169",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s66930"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_073",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s14855"
+   ],
+   "gold_bm25_rank": 3,
+   "anchor_doc": "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 3,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_061",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s54641"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_115",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s46595"
+   ],
+   "gold_bm25_rank": 3,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 3,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_188",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s23696"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_009",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s09428"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_059",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s52001"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_043",
+   "tags": [
+    "contradiction_detection",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s79282"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_034",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Auction_of_auction_of_state_government_securities_revised_071#s94509"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Auction_of_auction_of_state_government_securities_revised_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_058",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s72338"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_130",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s19355"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_079",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s98883"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_153",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s64971"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_178",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s72029"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_040",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s72547"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_080",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s96534"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_036",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s75514"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_095",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s08562"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_114",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59985"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_002",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s23825"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_065",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s49845"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_184",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s61759"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_137",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s91121"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_114",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82091"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_068",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s10547"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_180",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s44613"
+   ],
+   "gold_bm25_rank": 7,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 7,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_176",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s42433"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_113",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s38844"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_181",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s47726"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_177",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s92858"
+   ],
+   "gold_bm25_rank": 8,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 8,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_124",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s50212"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_067",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s76076"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_108",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s05992"
+   ],
+   "gold_bm25_rank": 3,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 3,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_074",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "SEBI_2020_securities_and_exchange_board_of_india_portfolio_manage_059#s93406"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2020_securities_and_exchange_board_of_india_portfolio_manage_059",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_064",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s45526"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_069",
+   "tags": [
+    "contradiction_detection",
+    "hard",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s43786"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_007",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s56975"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_094",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s27810"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Auction_of_auction_of_government_of_india_dated_securities_028",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "internal-004",
+   "tags": [
+    "internal_policy",
+    "medium",
+    "internal"
+   ],
+   "role": "legal",
+   "as_of": "2031-01-01",
+   "gold_passage_ids": [
+    "HARBOUR_internal_servicing_policy#s00000"
+   ],
+   "gold_bm25_rank": 21,
+   "anchor_doc": "HARBOUR_internal_servicing_policy",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 3,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_006",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s93435"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_023",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_contracts_regulation_stock_exchanges_and_cle_065#s19698"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_contracts_regulation_stock_exchanges_and_cle_065",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_112",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s82796"
+   ],
+   "gold_bm25_rank": 6,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 6,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_071",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s85569"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_183",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s11100"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_078",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s32652"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_070",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s17304"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_102",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s07818"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_086",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s67069"
+   ],
+   "gold_bm25_rank": 11,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 11,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_007",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s60150"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_074",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s32368"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Auction_of_auction_of_government_of_india_dated_securities_028",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_154",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s94379"
+   ],
+   "gold_bm25_rank": 7,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 7,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_058",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s39539"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_186",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s55853"
+   ],
+   "gold_bm25_rank": 3,
+   "anchor_doc": "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 3,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_030",
+   "tags": [
+    "contradiction_detection",
+    "easy",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s38787"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_119",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s34249"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_151",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s92730"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_007",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s30478"
+   ],
+   "gold_bm25_rank": 4,
+   "anchor_doc": "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 4,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_164",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s18087"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_173",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s58400"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_101",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s41366"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_109",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s30174"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_018",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2031-01-01",
+   "gold_passage_ids": [
+    "SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050#s09704"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_120",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s74405"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_029",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s41186"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_089",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82838"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_128",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s07136"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_016",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s77379"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_008",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s21039"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_197",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s62481"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_082",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s54082"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_097",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s84626"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_035",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s75515"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_093",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s75497"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_040",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s53623"
+   ],
+   "gold_bm25_rank": 3,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067",
+   "gold_in_anchor_doc": false,
+   "rank_within_anchor_doc": null,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_165",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s43461"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_138",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s82005"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_063",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s38315"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_033",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s31276"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_090",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s47464"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_010",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s87917"
+   ],
+   "gold_bm25_rank": 6,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 4,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_003",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s05455"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_069",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s63618"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_062",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s79532"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_010",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s15291"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "internal-009",
+   "tags": [
+    "internal_policy",
+    "medium",
+    "internal"
+   ],
+   "role": "legal",
+   "as_of": "2031-01-01",
+   "gold_passage_ids": [
+    "HARBOUR_internal_servicing_policy#s00000"
+   ],
+   "gold_bm25_rank": 12,
+   "anchor_doc": "HARBOUR_internal_servicing_policy",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 6,
+   "in_k6": false,
+   "in_k12": false,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_089",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s70035"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_038",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s27496"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_168",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s59100"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_107",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s35998"
+   ],
+   "gold_bm25_rank": 33,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 24,
+   "in_k6": false,
+   "in_k12": false,
+   "in_k20": false
+  },
+  {
+   "id": "indiafinbench_NUM_132",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s52663"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_134",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s48522"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_167",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s31932"
+   ],
+   "gold_bm25_rank": 18,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 18,
+   "in_k6": false,
+   "in_k12": false,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_077",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s27714"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_156",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s96266"
+   ],
+   "gold_bm25_rank": 2,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 2,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_017",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2031-01-01",
+   "gold_passage_ids": [
+    "SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050#s43617"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_022",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2030-01-01",
+   "gold_passage_ids": [
+    "SEBI_2025_securities_and_exchange_board_of_india_registrars_to_an_053#s82043"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2025_securities_and_exchange_board_of_india_registrars_to_an_053",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_079",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s91874"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_039",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2024-01-01",
+   "gold_passage_ids": [
+    "SEBI_2019_securities_and_exchange_board_of_india_foreign_portfoli_060#s55664"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2019_securities_and_exchange_board_of_india_foreign_portfoli_060",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_049",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "ops",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s25842"
+   ],
+   "gold_bm25_rank": 1,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 1,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_080",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2026-01-01",
+   "gold_passage_ids": [
+    "SEBI_2021_securities_and_exchange_board_of_india_delisting_of_equ_055#s92880"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2021_securities_and_exchange_board_of_india_delisting_of_equ_055",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_055",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s17836"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_172",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s90187"
+   ],
+   "gold_bm25_rank": 11,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 11,
+   "in_k6": false,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_066",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s68393"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_096",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "RBI"
+   ],
+   "role": "legal",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s20443"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_161",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s80274"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_NUM_098",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "role": "public",
+   "as_of": "2025-01-01",
+   "gold_passage_ids": [
+    "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s58586"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_009",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2023-01-01",
+   "gold_passage_ids": [
+    "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s33387"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_070",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s09145"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_CON_070",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "role": "public",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s16304"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_REG_148",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "role": "legal",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s96789"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  },
+  {
+   "id": "indiafinbench_TMP_078",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "role": "ops",
+   "as_of": "2020-01-01",
+   "gold_passage_ids": [
+    "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s84671"
+   ],
+   "gold_bm25_rank": 0,
+   "anchor_doc": "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085",
+   "gold_in_anchor_doc": true,
+   "rank_within_anchor_doc": 0,
+   "in_k6": true,
+   "in_k12": true,
+   "in_k20": true
+  }
+ ]
+}

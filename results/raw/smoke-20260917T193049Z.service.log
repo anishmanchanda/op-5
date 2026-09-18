@@ -1,0 +1,19 @@
+{"event": "index_ready", "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus", "documents": 34, "passages": 391, "index_seconds": 0.024, "index_api_cost_usd": 0.0}
+{"event": "ask", "id": "indiafinbench_CON_052", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 0.5}
+{"event": "ask", "id": "indiafinbench_CON_072", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 0.7}
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+{"event": "ask_error", "id": "ooc-006", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqtru418dq12k3ag\"}\n"}
+{"event": "ask_error", "id": "indiafinbench_CON_030", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqo8sf7i8vm22j60\"}\n"}
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+{"event": "ask_error", "id": "ooc-000", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqriiuvuv9hqturg\"}\n"}
+{"event": "ask_error", "id": "indiafinbench_TMP_002", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqriiuvuv9hqtus0\"}\n"}
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+{"event": "ask_error", "id": "indiafinbench_NUM_007", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqtru418dq12k3bg\"}\n"}
+{"event": "ask_error", "id": "indiafinbench_REG_004", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqo8sf7i8vm22j6g\"}\n"}
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+{"event": "ask_error", "id": "indiafinbench_TMP_003", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqtru418dq12k3b0\"}\n"}
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 401 UNAUTHORIZED"
+{"event": "ask_error", "id": "internal-004", "error": "HTTP 401: {\"error\":{\"message\":\"Incorrect API key provided: SAMBAN*****33ba. You can find your API key at https://cloud.sambanova.ai/apis.\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"dam3vqriiuvuv9hqtusg\"}\n"}
