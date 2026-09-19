@@ -773,6 +773,107 @@ selector tested and need separate treatment.
 
 ---
 
+# Required Analysis
+
+The failure taxonomy, the separately-analysed contradiction and temporal slices, and the
+intervention-by-category record are in the EXP-001…007 entries above. This section completes the two
+remaining items the OP-05 statement asks for.
+
+Every claim below is marked **[measured]** or **[expected, untested]**. The update pack is held back
+by the reviewers, so nothing in the first subsection has been run against the real pack.
+
+## What breaks under the update pack, and why
+
+The published `freshness_contract.md` says the pack contains a superseding version, an amendment and
+a withdrawal; that the revised corpus is supplied through `CORPUS_DIR`; that the service is stopped,
+the directory replaced, and the service restarted with the same script.
+
+**What is genuinely covered [measured]:**
+
+- **The restart contract itself.** `test_service_restart_serves_replaced_corpus` starts the service
+  against one corpus, swaps `CORPUS_DIR`, restarts, and asserts the answer changes to the new
+  document. The index is rebuilt from bytes at every start and nothing is persisted, so a stale index
+  cannot survive a restart.
+- **Supersession and withdrawal by date.** `test_superseded_version_is_never_current` asserts that a
+  superseded document is not cited as current and that its text never enters the prompt, while a
+  question dated before the supersession still resolves to the old version.
+  `test_withdrawal_by_end_date` covers withdrawal.
+- **Byte integrity.** `test_tampered_bytes_refuse_to_index` — a document whose contents no longer
+  match its manifest `sha256` causes the service to refuse to start rather than serve altered text.
+
+**What I expect to break [expected, untested]:**
+
+1. **Amendments that are not modelled as document-level supersession.** This is the most likely
+   failure. **[measured]** `supersedes` is empty for all 34 documents in the shipped corpus, and
+   version history lives *inside passage prose* ("Regulation 8 (pre-2024): … [Substituted … w.e.f.
+   16-12-2024]: …"). Our `in_force()` logic works at document granularity. If the pack expresses an
+   amendment as a new document that lists the old one in `supersedes`, we handle it. If it expresses
+   the amendment as revised prose inside an existing document, **we will serve both states and let
+   the model choose**, which is exactly the failure EXP-003 tried and failed to fix.
+2. **A withdrawal expressed only in prose.** If a withdrawal notice is a new document whose
+   `supersedes` names the withdrawn circular, our date logic retires it correctly. If it is only a
+   sentence inside a document, nothing in code will act on it.
+3. **Answers that should change but do not.** The contract requires that "a current answer must
+   change when the supplied rule changes". Where the change is document-level, this follows from
+   in-force filtering. Where it is prose-level, the outcome depends on which passage BM25 ranks
+   first — not on any rule we enforce.
+4. **The optional end-date fields.** `withdrawn_date`, `effective_until` and similar are read if
+   present (`END_DATE_FIELDS` in `corpus.py`) and tested against synthetic corpora, but the shipped
+   corpus uses none of them, so the real pack is their first exercise.
+5. **Re-indexing cost is not a risk.** **[measured]** index build is 0.023–0.046 s for 391 passages
+   with zero API cost, so re-indexing after an update is effectively free and the client can run it
+   without us.
+
+**One measured caution that generalises.** **[measured]** RBI documents in the shipped corpus all
+carry the placeholder `effective_date: 2020-01-01` while their content describes 2026 directions. If
+the update pack carries similarly approximate dates, date-based filtering will be working from
+metadata that does not match the text — and our system trusts the metadata.
+
+## What the system does with a document type it has never seen
+
+Honestly: **it will try to answer, and its failure mode is silence rather than nonsense.**
+
+Ingestion is format-agnostic in a narrow sense — the loader reads `manifest.jsonl` plus
+`passages.jsonl` and treats passage text as opaque. A genuinely new document type (a board minute, an
+email ruling, a spreadsheet extract, a foreign regulator's circular) that arrives in that format will
+be indexed, scored by BM25, filtered by role and date, and offered to the model like anything else.
+Nothing in the pipeline hard-codes SEBI or RBI structure. **[measured]** the Harbour internal policy
+is already a completely different document type from the regulatory circulars — Markdown prose with
+`##` headings rather than numbered regulations — and it is handled by the same path with no special
+casing.
+
+What degrades, in order of likelihood:
+
+1. **Retrieval quality, immediately.** **[measured]** BM25 works here because the discriminating
+   tokens are identifiers like "Regulation 12(1)" and "Bucket B4". A document type without that
+   vocabulary — narrative minutes, correspondence — loses the signal that makes our retrieval strong,
+   and we have no dense fallback (deliberately: EXP-002/005 showed the current failure is dilution,
+   not vocabulary). Expect the anchor-document heuristic to weaken first.
+2. **Temporal handling, silently.** Our version logic keys on `effective_date`, `supersedes` and
+   `w.e.f.`-style markers. A document type that expresses time differently ("as discussed at the
+   March board meeting") is invisible to it. The system will not know it is missing anything.
+3. **The refusal boundary, unpredictably.** **[measured]** the answer/refuse decision rests on a BM25
+   score ratio calibrated on 21 dev examples. A new document type changes the score distribution that
+   threshold was fitted to, and we already know this heuristic is fragile: on `NUM_040` it produced a
+   false "not permitted" for a question the requester *was* entitled to ask.
+
+What holds regardless of document type, because it is structural rather than learned:
+
+- **Citations stay verbatim** — quotes are copied from the shipped passage in code, so a new document
+  type cannot produce a misquote. **[measured]** verbatim rate 1.000.
+- **Access control still holds** — filtering is by the `role` field in the manifest, which is
+  metadata, not content. An unfamiliar document with `role: legal` is withheld from an `ops` user
+  exactly as a familiar one is.
+- **Grounding still holds** — an answer citing no passage is refused, so an unfamiliar document
+  cannot induce an ungrounded answer.
+
+So the honest summary: on an unseen document type, the **safety properties are structural and should
+survive**, while the **quality properties are empirical and should be assumed degraded until
+measured**. I would not deploy against a new document class without re-running the benchmark on
+questions drawn from it — and I would expect the first symptom to be over-refusal, not fabrication.
+
+---
+
 ## Analysis tooling (not part of the submission)
 
 `scratch/` and the root-level `scratch_analyze.py`, `scratch_metadata_scan.py` are throwaway

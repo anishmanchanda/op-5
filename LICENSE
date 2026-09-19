@@ -1,0 +1,51 @@
+Private evaluation-only licence
+Copyright (c) 2026 Anish Manchanda. All rights reserved.
+
+This repository is a submission to the Deployment.inc Season 1 hiring challenge
+(Open Problem OP-05, "Ask the Policy Book"). The challenge specification does not
+mandate a particular licence; it states that the work remains the author's and that
+"private evaluation-only permission" is sufficient. This licence is that option.
+
+GRANT
+
+Deployment.inc and its designated reviewers are granted a non-exclusive,
+non-transferable, revocable permission to clone, install, execute, evaluate and
+internally discuss this repository at the submitted commit, for the purpose of
+assessing this submission during the Season 1 hiring process, using automated
+tooling and human review.
+
+RESTRICTIONS
+
+No other permission is granted. In particular, this licence does not permit public
+disclosure, redistribution, client or commercial use, sharing with other candidates,
+or use of this work to train or evaluate models beyond the assessment described above.
+Publication of this work, in whole or in part, requires the author's separate and
+explicit written agreement.
+
+THIRD-PARTY MATERIAL
+
+This repository vendors third-party material under `vendor/OP-05/`, which is NOT
+covered by this licence and retains its own terms:
+
+  - The corpus, question sets and schemas derive from IndiaFinBench
+    (https://huggingface.co/datasets/Rajveer-code/IndiaFinBench), licensed
+    CC BY 4.0.
+  - The problem statement, rubric and documentation are (c) 2026 Deployment.inc,
+    licensed CC BY 4.0.
+  - `vendor/OP-05/grader.py` and other code under the challenge's `references/`
+    directory are released by Deployment.inc under the MIT licence.
+
+Those files are included unmodified for reproducibility. Their licence terms govern
+them and are not altered by this file.
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+This system is a research prototype. It does not meet its own qualification bars for
+answer correctness or latency (see README.md and MEMO.md) and is not fit for
+production compliance use.
