@@ -1,0 +1,28 @@
+model                         ok err    acc    cov  cit-v  cit-s   ooc  nperm fab rv     in    out  gen95  e2e95        $/q
+---------------------------------------------------------------------------------------------------------------------------
+gemma-4-31B-it                20   0 0.7143 0.9286 1.0000 0.96151.0000 0.7500   0  0  967.7   62.2  37.11  37.12 0.00043926
+gpt-oss-120b                  20   0 0.9286 1.0000 1.0000 0.94121.0000 0.7500   0  0  947.9  264.9   2.94   2.96 0.00036485
+Meta-Llama-3_3-70B-Instruct   20   0 0.8571 1.0000 1.0000 0.89291.0000 0.7500   0  0  914.8   32.5   1.69   1.70 0.00058785
+DeepSeek-V3_1                 20   0 0.8571 1.0000 1.0000 0.75761.0000 0.7500   0  0  884.0   56.8   4.57   4.58 0.00290775
+DeepSeek-V3_2                 20   0 0.8571 1.0000 1.0000 0.75001.0000 0.7500   0  0  884.0   56.0   4.75   4.76 0.00290437
+MiniMax-M2_7                  20   0 0.8571 0.9286 1.0000 0.96671.0000 0.7500   0  0  884.4  389.2  11.31  11.32 0.00146484
+MiniMax-M3                     2  18    -      -      -      -     -      -     -  -    0.0    0.0      0   0.02 0.00000000
+
+slices (n small; shown for direction only)
+  gemma-4-31B-it                numerical   3/5   contradiction 1.0000 (n=2)  temporal 0.6667 (n=3)
+  gpt-oss-120b                  numerical   4/5   contradiction 1.0000 (n=2)  temporal 1.0000 (n=3)
+  Meta-Llama-3_3-70B-Instruct   numerical   4/5   contradiction 1.0000 (n=2)  temporal 0.6667 (n=3)
+  DeepSeek-V3_1                 numerical   3/5   contradiction 1.0000 (n=2)  temporal 1.0000 (n=3)
+  DeepSeek-V3_2                 numerical   4/5   contradiction 1.0000 (n=2)  temporal 1.0000 (n=3)
+  MiniMax-M2_7                  numerical   3/5   contradiction 1.0000 (n=2)  temporal 1.0000 (n=3)
+  MiniMax-M3                    numerical     -   
+
+the six named questions   (. = correct, X = wrong, R = refused, - = no row)
+  model                          NUM_009  NUM_010  NUM_108  NUM_132  REG_120  TMP_049
+  gemma-4-31B-it                       X        X        .        .        R        X
+  gpt-oss-120b                         .        X        .        .        .        .
+  Meta-Llama-3_3-70B-Instruct          X        .        .        .        .        X
+  DeepSeek-V3_1                        X        .        .        X        .        .
+  DeepSeek-V3_2                        .        .        .        X        .        .
+  MiniMax-M2_7                         R        X        .        .        .        .
+  MiniMax-M3                           -        -        -        -        -        -

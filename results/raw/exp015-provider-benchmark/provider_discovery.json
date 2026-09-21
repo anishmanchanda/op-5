@@ -1,0 +1,83 @@
+{
+  "probed_utc": "2026-09-19",
+  "method": "Live API calls only: each provider's /models catalog, then one real chat-completions request per candidate model. No limit is taken from documentation or memory; every status below is an observed HTTP response, quoted.",
+  "workload_for_costing": {
+    "questions": 146,
+    "llm_calls": 129,
+    "input_tokens_total": 137137,
+    "output_tokens_total": 33930,
+    "source": "measured, results/raw/exp014-throughput/auth.summary.json"
+  },
+  "providers": {
+    "cerebras": {
+      "credential": "present and valid (authenticates, catalog readable)",
+      "gpt_oss_120b_available": "yes - catalog: ['qwen-3.8-27b', 'gpt-oss-120b']",
+      "api_compatibility": "OpenAI-compatible /v1/chat/completions",
+      "observed": "HTTP 402 payment_required, 'Payment required to access this resource.', x-should-retry: false",
+      "scope": "account-wide - both catalog models return 402, so not a per-model restriction",
+      "free_tier_status": "NOT AVAILABLE on this account. No free quota remains; the API refuses before any rate limit is reached.",
+      "rpm_limit": "not observable - no x-ratelimit headers returned on a 402",
+      "tpm_limit": "not observable",
+      "daily_limit": "not observable",
+      "account_specific": true,
+      "underlying_backend": "Cerebras (first-party)",
+      "verdict": "SKIPPED - free quota unavailable (HTTP 402). Proceeding would require payment."
+    },
+    "groq": {
+      "credential": "present and valid",
+      "gpt_oss_120b_available": "yes - openai/gpt-oss-120b",
+      "api_compatibility": "OpenAI-compatible /openai/v1/chat/completions",
+      "access_history": "Initially HTTP 403 model_permission_blocked_project across ALL models. Owner enabled models at the project level; access confirmed live 10/10 on retry.",
+      "cloudflare_artifact": "A separate, unrelated 403 with body 'error code: 1010' and no JSON error object appears for requests sent via python urllib - a Cloudflare user-agent block, NOT a Groq restriction. httpx (what the service uses) and curl are unaffected. Recorded so it is not mistaken for a quota.",
+      "free_tier_status": "FREE and usable. No charge incurred; no credit card on the account path used.",
+      "measured_limits_openai_gpt_oss_120b": {
+        "x-ratelimit-limit-requests": 1000,
+        "x-ratelimit-limit-tokens": 8000,
+        "tokens_window": "~7.5s reset -> per-minute token budget (TPM)",
+        "requests_window": "~17m reset observed -> long-window request budget, not the binding limit",
+        "source": "response headers on a real request carrying the actual EXP-012 prompt"
+      },
+      "measured_per_call_cost": {
+        "prompt_tokens": 931,
+        "completion_tokens": 147,
+        "total_tokens": 1078,
+        "note": "measured on indiafinbench_REG_004 with the frozen EXP-012 prompt"
+      },
+      "binding_constraint": "TPM. 8000 tokens/min / 1078 tokens per call = 7.4 calls/min. The 1000-request budget is NOT binding (129 calls per run).",
+      "measured_intrinsic_speed": {
+        "total_time_s": 0.347,
+        "queue_time_s": 0.399,
+        "note": "provider-reported; far faster than SambaNova's ~2.5s"
+      },
+      "account_specific": true,
+      "underlying_backend": "Groq (first-party LPU)",
+      "verdict": "TESTED - full 146-question probe run at a conservative 7 RPM (7 x 1078 = 7546 < 8000 TPM)."
+    },
+    "huggingface": {
+      "credential": "present and valid (fineGrained token, user account, plan: none)",
+      "gpt_oss_120b_available": "yes - 11 live routes via router.huggingface.co",
+      "api_compatibility": "OpenAI-compatible /v1/chat/completions router",
+      "observed": "catalog only; no generation request sent because every route is priced",
+      "free_tier_status": "NOT FREE. All 11 routes carry non-zero pricing ($/M in-out): deepinfra 0.037/0.17, ovhcloud 0.09/0.47, nscale 0.1/0.4, baseten 0.1/0.5, groq 0.15/0.75, together 0.15/0.6, fireworks-ai 0.15/0.6, scaleway 0.171/0.684, cerebras 0.35/0.75, novita 0.05/0.25, featherless-ai unpriced. HF's included monthly credit is account-specific and was NOT measured - no request was spent to discover it.",
+      "underlying_backend": "ROUTER, not an inference provider. Routes to groq, cerebras, novita, together, fireworks-ai, nscale, baseten, ovhcloud, scaleway, deepinfra, featherless-ai.",
+      "independence": "NOT INDEPENDENT of Cerebras or Groq - two of its routes are exactly those backends, so an HF run would re-measure a provider already counted.",
+      "estimated_cost_full_run_usd": {
+        "cheapest_route_deepinfra": 0.0108,
+        "groq_route": 0.046,
+        "cerebras_route": 0.0734
+      },
+      "verdict": "SKIPPED - would incur charges, and backends duplicate Cerebras/Groq."
+    },
+    "openrouter": {
+      "credential": "present and valid (is_free_tier: true, usage $0.1727 recorded, no credit limit set)",
+      "gpt_oss_120b_available": "yes - openai/gpt-oss-120b and openai/gpt-oss-120b:batch",
+      "api_compatibility": "OpenAI-compatible /api/v1/chat/completions",
+      "observed": "catalog only; no generation request sent because the route is priced",
+      "free_tier_status": "NOT FREE for this model. Priced $0.15/M prompt, $0.60/M completion. There is NO ':free' variant of gpt-oss-120b in the catalog, so a free-tier account has no zero-cost route to it.",
+      "underlying_backend": "ROUTER - selects among upstream providers per request; the chosen backend is reported per-response and was not sampled (no call made).",
+      "independence": "NOT GUARANTEED INDEPENDENT - may route to Groq or Cerebras.",
+      "estimated_cost_full_run_usd": 0.0409,
+      "verdict": "SKIPPED - would incur charges."
+    }
+  }
+}

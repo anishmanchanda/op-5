@@ -1,0 +1,58 @@
+{
+  "run_id": "exp015-provider-benchmark/groq/probe",
+  "started_utc": "2026-09-19T20:03:18+00:00",
+  "note": "EXP-015 groq probe: gpt-oss-120b, EXP-010 retrieval, EXP-012 prompt, RPM=7 (free tier)",
+  "questions": "vendor/OP-05/questions_dev.jsonl",
+  "input_sha256": "c415eee5664b4488cba460759c29add0280ef09f07edf7083dc2d6158b9b436f",
+  "n": 146,
+  "ok": 130,
+  "errors": 16,
+  "concurrency": 12,
+  "wall_seconds": 1261.9,
+  "model": [
+    "openai/gpt-oss-120b"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.0,
+    "output": 0.0
+  },
+  "status": {
+    "answered": 103,
+    "not_permitted": 21,
+    "not_in_corpus": 6
+  },
+  "routes": {
+    "answered": 103,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 6,
+    "pre_llm:blocked": 17
+  },
+  "llm_calls": 113,
+  "tokens_per_question": {
+    "input_mean": 921.2,
+    "output_mean": 223.8
+  },
+  "cost_usd": {
+    "total": 0.0,
+    "per_question": 0.0
+  },
+  "latency_ms": {
+    "p50": 119580.0,
+    "p95": 121198.9,
+    "max": 122483.9
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.019,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/exp015-provider-benchmark/groq/probe.answers.jsonl"
+}

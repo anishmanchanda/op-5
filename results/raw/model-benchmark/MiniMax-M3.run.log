@@ -1,0 +1,51 @@
+{
+  "run_id": "model-benchmark/MiniMax-M3",
+  "started_utc": "2026-09-19T12:39:11+00:00",
+  "note": "20q benchmark, EXP-010 retrieval + EXP-012 prompt, model=MiniMax-M3",
+  "questions": "results/raw/model-benchmark/bench20.jsonl",
+  "input_sha256": "4f65a27c23575ac0bc09fa03f5214bd694519a8565e69cb919edc71a34cde6b4",
+  "n": 20,
+  "ok": 2,
+  "errors": 18,
+  "concurrency": 12,
+  "wall_seconds": 159.0,
+  "model": [],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.6,
+    "output": 2.4
+  },
+  "status": {
+    "not_permitted": 2
+  },
+  "routes": {
+    "pre_llm:blocked": 2
+  },
+  "llm_calls": 0,
+  "tokens_per_question": {
+    "input_mean": 0,
+    "output_mean": 0
+  },
+  "cost_usd": {
+    "total": 0.0,
+    "per_question": 0.0
+  },
+  "latency_ms": {
+    "p50": 17.5,
+    "p95": 17.5,
+    "max": 17.5
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.018,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/model-benchmark/MiniMax-M3.answers.jsonl"
+}

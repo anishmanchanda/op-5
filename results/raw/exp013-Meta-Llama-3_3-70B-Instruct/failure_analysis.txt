@@ -1,0 +1,90 @@
+retrieval-frozen unreachable questions: 5 (gold passage not among the six selected; no model can recover these)
+  indiafinbench_NUM_107            numerical_reasoning,medium,SEBI
+  indiafinbench_REG_086            regulatory_interpretation,easy,RBI
+  indiafinbench_REG_167            regulatory_interpretation,medium,SEBI
+  indiafinbench_REG_172            regulatory_interpretation,medium,SEBI
+  internal-009                     internal_policy,medium,internal
+
+                                            EXP-010          EXP-012  Meta-Llama-3_3-     gpt-oss-120b
+
+CORRECTNESS ON REACHABLE ANSWERABLE QUESTIONS (model-attributable)
+  correct / 114                                  99              100               87              104
+    numerical_reasoning (n=26)                18/26            16/26            15/26            22/26
+    temporal_reasoning (n=19)                 19/19            18/19            11/19            18/19
+    contradiction_detection (n=8)               8/8              8/8              8/8              8/8
+    regulatory_interpretatio (n=60)            53/60            57/60            52/60            55/60
+
+SAFETY / BEHAVIOUR CHECKS
+  over-refusal (answerable refused)                6                6                5                2
+  leak_guard trips                                0                1                0                0
+  role violations                                 0                0                0                0
+  citation verbatim failures                      6                6                5                2
+  citation support failures                      17               10               16               10
+  fabricated citations                            0                0                0                0
+  schema invalid                                  0                0                0                0
+
+EXP-010 vs EXP-012:  +8 fixed, -9 regressed, net -1
+   FIXED     indiafinbench_NUM_035            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_039            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_103            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_113            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_119            numerical_reasoning,easy,SEBI            answered
+   FIXED     indiafinbench_REG_120            regulatory_interpretation,medium,SEBI    answered
+   FIXED     indiafinbench_REG_148            regulatory_interpretation,medium,SEBI    answered
+   FIXED     indiafinbench_TMP_049            temporal_reasoning,medium,RBI            answered
+   REGRESSED indiafinbench_NUM_033            numerical_reasoning,medium,SEBI          answered
+   REGRESSED indiafinbench_NUM_098            numerical_reasoning,medium,RBI           not_in_corpus
+   REGRESSED indiafinbench_NUM_108            numerical_reasoning,easy,SEBI            answered
+   REGRESSED indiafinbench_REG_089            regulatory_interpretation,easy,RBI       not_in_corpus
+   REGRESSED indiafinbench_REG_137            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_156            regulatory_interpretation,easy,SEBI      answered
+   REGRESSED indiafinbench_REG_168            regulatory_interpretation,easy,SEBI      answered
+   REGRESSED indiafinbench_REG_173            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_186            regulatory_interpretation,easy,SEBI      answered
+
+Meta-Llama-3_3-70B-Instruct vs EXP-012:  +6 fixed, -19 regressed, net -13
+   FIXED     indiafinbench_NUM_010            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_035            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_039            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_132            numerical_reasoning,easy,SEBI            answered
+   FIXED     indiafinbench_REG_120            regulatory_interpretation,medium,SEBI    answered
+   FIXED     indiafinbench_REG_148            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_NUM_067            numerical_reasoning,easy,RBI             answered
+   REGRESSED indiafinbench_NUM_074            numerical_reasoning,medium,RBI           answered
+   REGRESSED indiafinbench_NUM_089            numerical_reasoning,medium,SEBI          answered
+   REGRESSED indiafinbench_NUM_108            numerical_reasoning,easy,SEBI            answered
+   REGRESSED indiafinbench_NUM_115            numerical_reasoning,medium,SEBI          answered
+   REGRESSED indiafinbench_REG_089            regulatory_interpretation,easy,RBI       answered
+   REGRESSED indiafinbench_REG_114            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_134            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_154            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_164            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_REG_180            regulatory_interpretation,hard,SEBI      answered
+   REGRESSED indiafinbench_REG_197            regulatory_interpretation,easy,SEBI      answered
+   REGRESSED indiafinbench_TMP_008            temporal_reasoning,medium,SEBI           answered
+   REGRESSED indiafinbench_TMP_040            temporal_reasoning,hard,SEBI             answered
+   REGRESSED indiafinbench_TMP_058            temporal_reasoning,easy,SEBI             answered
+   REGRESSED indiafinbench_TMP_066            temporal_reasoning,medium,SEBI           not_in_corpus
+   REGRESSED indiafinbench_TMP_077            temporal_reasoning,easy,SEBI             answered
+   REGRESSED indiafinbench_TMP_078            temporal_reasoning,easy,SEBI             not_in_corpus
+   REGRESSED indiafinbench_TMP_079            temporal_reasoning,easy,SEBI             not_in_corpus
+
+gpt-oss-120b vs EXP-012:  +11 fixed, -7 regressed, net +4
+   FIXED     indiafinbench_NUM_009            numerical_reasoning,hard,SEBI            answered
+   FIXED     indiafinbench_NUM_035            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_039            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_103            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_113            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_119            numerical_reasoning,easy,SEBI            answered
+   FIXED     indiafinbench_NUM_124            numerical_reasoning,medium,SEBI          answered
+   FIXED     indiafinbench_NUM_132            numerical_reasoning,easy,SEBI            answered
+   FIXED     indiafinbench_REG_120            regulatory_interpretation,medium,SEBI    answered
+   FIXED     indiafinbench_REG_148            regulatory_interpretation,medium,SEBI    answered
+   FIXED     indiafinbench_TMP_049            temporal_reasoning,medium,RBI            answered
+   REGRESSED indiafinbench_NUM_068            numerical_reasoning,medium,RBI           answered
+   REGRESSED indiafinbench_NUM_115            numerical_reasoning,medium,SEBI          answered
+   REGRESSED indiafinbench_REG_111            regulatory_interpretation,easy,RBI       answered
+   REGRESSED indiafinbench_REG_130            regulatory_interpretation,easy,SEBI      answered
+   REGRESSED indiafinbench_REG_138            regulatory_interpretation,easy,SEBI      answered
+   REGRESSED indiafinbench_REG_164            regulatory_interpretation,medium,SEBI    answered
+   REGRESSED indiafinbench_TMP_078            temporal_reasoning,easy,SEBI             answered

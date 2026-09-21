@@ -1,0 +1,46 @@
+FULL 146-QUESTION COMPARISON
+
+  metric                    EXP-010 gemma, prEXP-012 gemma, abEXP-013 EXP-013 MEXP-013 EXP-013 g
+  ------------------------------------------------------------------------------
+  answer_accuracy >=0.88           0.8403       0.8487       0.7395       0.8908
+  answered_rate_on_answe >=0.87       0.9496       0.9496       0.9580       0.9832
+  citation_verbatim_rate >=0.92       1.0000       1.0000       1.0000       1.0000
+  citation_support_rate >=0.82       0.9080       0.9695       0.9326       0.9276
+  ooc_refusal_rate >=0.95          1.0000       1.0000       1.0000       1.0000
+  not_permitted_rate >=0.87        1.0000       0.9524       0.9524       0.9524
+  fabricated_count                      0            0            0            0
+  role_violations                       0            0            0            0
+  judge_errors                          0            0            0            0
+  n                                   146          146          146          146
+
+  slice contradiction              1.0000       1.0000       1.0000       1.0000
+  slice temporal                   1.0000       0.9474       0.5789       0.9474
+
+  input tokens  <=1005              928.7        960.5        907.7        939.3
+  output tokens <=743                75.4         71.1         38.1        230.7
+  p95 latency s <=10.8              56.30        51.14        56.38        54.60
+  p50 latency s                      1.75         4.59         1.02         1.69
+  cost / question $            0.00043958   0.00044675   0.00059031   0.00034275
+  errors                                0            0            0            0
+  llm calls                           129          129          129          129
+
+THE SIX NAMED QUESTIONS   (. correct | X wrong | R refused)
+  question                    gemma, prod  gemma, abla  EXP-013 Met  EXP-013 gpt
+  NUM_009                         X wrong      X wrong      X wrong    . correct
+  NUM_010                         X wrong      X wrong    . correct      X wrong
+  NUM_108                         X wrong    . correct      X wrong    . correct
+  NUM_132                         X wrong      X wrong    . correct    . correct
+  REG_120                       . correct  R:not_permi    . correct    . correct
+  TMP_049                       . correct      X wrong      X wrong    . correct
+
+FAILURE CLASSES  (answerable questions only; correct / n)
+  numerical                         18/27        16/27        15/27        22/27
+  temporal                          19/19        18/19        11/19        18/19
+  contradiction                       8/8          8/8          8/8          8/8
+  regulatory                        53/63        57/63        53/63        56/63
+
+STATUS DISTRIBUTION
+  answered                            113          114          115          118
+  not_in_corpus                        11            9           10            7
+  not_permitted                        22           23           21           21
+  route leak_guard                      0            1            0            0

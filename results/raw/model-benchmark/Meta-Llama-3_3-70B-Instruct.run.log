@@ -1,0 +1,58 @@
+{
+  "run_id": "model-benchmark/Meta-Llama-3_3-70B-Instruct",
+  "started_utc": "2026-09-19T12:38:22+00:00",
+  "note": "20q benchmark, EXP-010 retrieval + EXP-012 prompt, model=Meta-Llama-3.3-70B-Instruct",
+  "questions": "results/raw/model-benchmark/bench20.jsonl",
+  "input_sha256": "4f65a27c23575ac0bc09fa03f5214bd694519a8565e69cb919edc71a34cde6b4",
+  "n": 20,
+  "ok": 20,
+  "errors": 0,
+  "concurrency": 12,
+  "wall_seconds": 2.3,
+  "model": [
+    "Meta-Llama-3.3-70B-Instruct"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.6,
+    "output": 1.2
+  },
+  "status": {
+    "answered": 15,
+    "not_in_corpus": 2,
+    "not_permitted": 3
+  },
+  "routes": {
+    "answered": 15,
+    "llm_not_found:absent": 2,
+    "pre_llm:blocked": 2,
+    "llm_not_found:blocked": 1
+  },
+  "llm_calls": 18,
+  "tokens_per_question": {
+    "input_mean": 914.8,
+    "output_mean": 32.5
+  },
+  "cost_usd": {
+    "total": 0.011757,
+    "per_question": 0.00058785
+  },
+  "latency_ms": {
+    "p50": 1136.1,
+    "p95": 1702.7,
+    "max": 1702.7
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.018,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/model-benchmark/Meta-Llama-3_3-70B-Instruct.answers.jsonl"
+}

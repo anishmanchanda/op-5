@@ -1,0 +1,129 @@
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.159, "limiter_wait_s": 0.0, "generation_s": 1.159, "http_s": 1.159, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.268, "limiter_wait_s": 0.0, "generation_s": 1.268, "http_s": 1.268, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.302, "limiter_wait_s": 0.0, "generation_s": 1.302, "http_s": 1.302, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.558, "limiter_wait_s": 0.0, "generation_s": 1.558, "http_s": 1.558, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.835, "limiter_wait_s": 0.0, "generation_s": 1.835, "http_s": 1.835, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.85, "limiter_wait_s": 0.0, "generation_s": 1.85, "http_s": 1.85, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.84, "limiter_wait_s": 0.0, "generation_s": 1.84, "http_s": 1.84, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.051, "limiter_wait_s": 0.0, "generation_s": 2.051, "http_s": 2.051, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.053, "limiter_wait_s": 0.0, "generation_s": 2.053, "http_s": 2.053, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.057, "limiter_wait_s": 0.0, "generation_s": 2.057, "http_s": 2.057, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.078, "limiter_wait_s": 0.0, "generation_s": 2.078, "http_s": 2.078, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.083, "limiter_wait_s": 0.0, "generation_s": 2.083, "http_s": 2.083, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 0.996, "limiter_wait_s": 0.0, "generation_s": 0.996, "http_s": 0.996, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.076, "limiter_wait_s": 0.0, "generation_s": 1.076, "http_s": 1.076, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 58.922, "limiter_wait_s": 49.095, "generation_s": 9.827, "http_s": 2.82, "attempts": 4, "statuses": [429, 429, 429, 200], "n_429": 3, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 59.229, "limiter_wait_s": 40.747, "generation_s": 18.482, "http_s": 3.478, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 59.28, "limiter_wait_s": 40.752, "generation_s": 18.528, "http_s": 3.524, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 59.652, "limiter_wait_s": 49.27, "generation_s": 10.382, "http_s": 3.379, "attempts": 4, "statuses": [429, 429, 429, 200], "n_429": 3, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 59.957, "limiter_wait_s": 40.989, "generation_s": 18.968, "http_s": 3.961, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.017, "limiter_wait_s": 0.0, "generation_s": 1.017, "http_s": 1.017, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 60.394, "limiter_wait_s": 40.754, "generation_s": 19.64, "http_s": 4.634, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 60.403, "limiter_wait_s": 40.755, "generation_s": 19.648, "http_s": 4.645, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 61.167, "limiter_wait_s": 41.61, "generation_s": 19.557, "http_s": 4.548, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 60.623, "limiter_wait_s": 40.762, "generation_s": 19.862, "http_s": 4.854, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 60.922, "limiter_wait_s": 41.275, "generation_s": 19.647, "http_s": 4.64, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 60.632, "limiter_wait_s": 41.016, "generation_s": 19.616, "http_s": 4.608, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.032, "limiter_wait_s": 0.082, "generation_s": 0.95, "http_s": 0.95, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.184, "limiter_wait_s": 0.0, "generation_s": 1.184, "http_s": 1.184, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 61.12, "limiter_wait_s": 40.754, "generation_s": 20.367, "http_s": 5.36, "attempts": 5, "statuses": [429, 429, 429, 429, 200], "n_429": 4, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.821, "limiter_wait_s": 0.0, "generation_s": 1.821, "http_s": 1.821, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.889, "limiter_wait_s": 0.0, "generation_s": 1.889, "http_s": 1.889, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.058, "limiter_wait_s": 0.0, "generation_s": 1.058, "http_s": 1.058, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.161, "limiter_wait_s": 0.0, "generation_s": 1.161, "http_s": 1.161, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.237, "limiter_wait_s": 0.0, "generation_s": 1.237, "http_s": 1.237, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.255, "limiter_wait_s": 0.0, "generation_s": 1.255, "http_s": 1.255, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.514, "limiter_wait_s": 0.0, "generation_s": 1.514, "http_s": 1.514, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.529, "limiter_wait_s": 0.0, "generation_s": 1.528, "http_s": 1.528, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.513, "limiter_wait_s": 0.0, "generation_s": 1.513, "http_s": 1.513, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.076, "limiter_wait_s": 0.0, "generation_s": 1.076, "http_s": 1.076, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.108, "limiter_wait_s": 0.0, "generation_s": 1.108, "http_s": 1.108, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.164, "limiter_wait_s": 0.044, "generation_s": 1.12, "http_s": 1.12, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.403, "limiter_wait_s": 0.253, "generation_s": 1.15, "http_s": 1.15, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.41, "limiter_wait_s": 0.0, "generation_s": 1.41, "http_s": 1.41, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.758, "limiter_wait_s": 0.0, "generation_s": 1.758, "http_s": 1.757, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 0.939, "limiter_wait_s": 0.0, "generation_s": 0.939, "http_s": 0.938, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.219, "limiter_wait_s": 0.0, "generation_s": 1.219, "http_s": 1.219, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.517, "limiter_wait_s": 0.0, "generation_s": 1.517, "http_s": 1.517, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.247, "limiter_wait_s": 0.0, "generation_s": 1.247, "http_s": 1.247, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.185, "limiter_wait_s": 0.0, "generation_s": 1.185, "http_s": 1.185, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.614, "limiter_wait_s": 0.0, "generation_s": 1.614, "http_s": 1.614, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.344, "limiter_wait_s": 0.0, "generation_s": 1.344, "http_s": 1.344, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.513, "limiter_wait_s": 0.0, "generation_s": 1.513, "http_s": 1.513, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.791, "limiter_wait_s": 0.838, "generation_s": 0.953, "http_s": 0.953, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.912, "limiter_wait_s": 1.072, "generation_s": 0.839, "http_s": 0.839, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.462, "limiter_wait_s": 1.392, "generation_s": 1.07, "http_s": 1.07, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.459, "limiter_wait_s": 1.388, "generation_s": 1.071, "http_s": 1.071, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.879, "limiter_wait_s": 0.923, "generation_s": 0.955, "http_s": 0.955, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.464, "limiter_wait_s": 1.504, "generation_s": 0.961, "http_s": 0.961, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.322, "limiter_wait_s": 0.939, "generation_s": 1.383, "http_s": 1.383, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.215, "limiter_wait_s": 0.9, "generation_s": 1.315, "http_s": 1.314, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.482, "limiter_wait_s": 0.923, "generation_s": 1.56, "http_s": 1.56, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.47, "limiter_wait_s": 0.978, "generation_s": 1.492, "http_s": 1.492, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.535, "limiter_wait_s": 0.979, "generation_s": 1.556, "http_s": 1.556, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.478, "limiter_wait_s": 0.636, "generation_s": 1.842, "http_s": 1.842, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.746, "limiter_wait_s": 3.559, "generation_s": 1.187, "http_s": 1.187, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.804, "limiter_wait_s": 3.751, "generation_s": 1.053, "http_s": 1.052, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.327, "limiter_wait_s": 3.438, "generation_s": 0.889, "http_s": 0.889, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.681, "limiter_wait_s": 3.439, "generation_s": 1.243, "http_s": 1.243, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.017, "limiter_wait_s": 3.056, "generation_s": 0.961, "http_s": 0.961, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 5.038, "limiter_wait_s": 3.652, "generation_s": 1.386, "http_s": 1.386, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.617, "limiter_wait_s": 3.23, "generation_s": 1.387, "http_s": 1.387, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.87, "limiter_wait_s": 3.228, "generation_s": 1.643, "http_s": 1.642, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 5.3, "limiter_wait_s": 3.651, "generation_s": 1.649, "http_s": 1.649, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.697, "limiter_wait_s": 3.051, "generation_s": 1.646, "http_s": 1.646, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 48.898, "limiter_wait_s": 47.624, "generation_s": 1.274, "http_s": 1.274, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 49.583, "limiter_wait_s": 48.296, "generation_s": 1.287, "http_s": 1.287, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 53.088, "limiter_wait_s": 51.773, "generation_s": 1.315, "http_s": 1.315, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.122, "limiter_wait_s": 48.745, "generation_s": 1.377, "http_s": 1.377, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 54.061, "limiter_wait_s": 52.264, "generation_s": 1.797, "http_s": 1.797, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 0.992, "limiter_wait_s": 0.0, "generation_s": 0.992, "http_s": 0.992, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.031, "limiter_wait_s": 47.619, "generation_s": 2.412, "http_s": 2.412, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.311, "limiter_wait_s": 47.884, "generation_s": 2.427, "http_s": 2.427, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.737, "limiter_wait_s": 48.308, "generation_s": 2.429, "http_s": 2.429, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 51.093, "limiter_wait_s": 48.662, "generation_s": 2.432, "http_s": 2.432, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.052, "limiter_wait_s": 47.621, "generation_s": 2.431, "http_s": 2.431, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 50.316, "limiter_wait_s": 47.882, "generation_s": 2.434, "http_s": 2.434, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 51.39, "limiter_wait_s": 48.952, "generation_s": 2.438, "http_s": 2.438, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 0.896, "limiter_wait_s": 0.0, "generation_s": 0.896, "http_s": 0.896, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.015, "limiter_wait_s": 0.0, "generation_s": 2.015, "http_s": 2.015, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.056, "limiter_wait_s": 0.0, "generation_s": 2.056, "http_s": 2.056, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.586, "limiter_wait_s": 0.059, "generation_s": 1.526, "http_s": 1.526, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.052, "limiter_wait_s": 0.392, "generation_s": 1.66, "http_s": 1.66, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.282, "limiter_wait_s": 0.0, "generation_s": 1.282, "http_s": 1.282, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.354, "limiter_wait_s": 0.0, "generation_s": 1.354, "http_s": 1.354, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.348, "limiter_wait_s": 0.0, "generation_s": 1.348, "http_s": 1.348, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.346, "limiter_wait_s": 0.0, "generation_s": 1.346, "http_s": 1.346, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.495, "limiter_wait_s": 0.366, "generation_s": 1.129, "http_s": 1.128, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 0.999, "limiter_wait_s": 0.0, "generation_s": 0.999, "http_s": 0.999, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.176, "limiter_wait_s": 0.0, "generation_s": 1.176, "http_s": 1.176, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.177, "limiter_wait_s": 0.0, "generation_s": 2.177, "http_s": 2.177, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.183, "limiter_wait_s": 0.0, "generation_s": 2.183, "http_s": 2.183, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.246, "limiter_wait_s": 0.0, "generation_s": 1.246, "http_s": 1.246, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.295, "limiter_wait_s": 0.014, "generation_s": 1.281, "http_s": 1.281, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.449, "limiter_wait_s": 0.0, "generation_s": 1.449, "http_s": 1.449, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.018, "limiter_wait_s": 0.0, "generation_s": 1.018, "http_s": 1.017, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.644, "limiter_wait_s": 0.151, "generation_s": 1.493, "http_s": 1.492, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.075, "limiter_wait_s": 0.0, "generation_s": 2.075, "http_s": 2.075, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.655, "limiter_wait_s": 0.0, "generation_s": 1.655, "http_s": 1.655, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.115, "limiter_wait_s": 0.0, "generation_s": 2.115, "http_s": 2.115, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.885, "limiter_wait_s": 0.0, "generation_s": 1.885, "http_s": 1.885, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.121, "limiter_wait_s": 0.0, "generation_s": 1.121, "http_s": 1.121, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.418, "limiter_wait_s": 0.0, "generation_s": 1.418, "http_s": 1.418, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.594, "limiter_wait_s": 0.74, "generation_s": 0.854, "http_s": 0.854, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.881, "limiter_wait_s": 0.949, "generation_s": 0.932, "http_s": 0.932, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.653, "limiter_wait_s": 0.711, "generation_s": 0.942, "http_s": 0.942, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.552, "limiter_wait_s": 0.67, "generation_s": 0.882, "http_s": 0.882, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 1.985, "limiter_wait_s": 0.707, "generation_s": 1.277, "http_s": 1.277, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.576, "limiter_wait_s": 0.779, "generation_s": 1.797, "http_s": 1.797, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.464, "limiter_wait_s": 0.731, "generation_s": 1.732, "http_s": 1.732, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.002, "limiter_wait_s": 0.471, "generation_s": 1.531, "http_s": 1.531, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.478, "limiter_wait_s": 0.668, "generation_s": 1.809, "http_s": 1.809, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.194, "limiter_wait_s": 0.453, "generation_s": 1.741, "http_s": 1.741, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.48, "limiter_wait_s": 0.735, "generation_s": 1.745, "http_s": 1.745, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 2.494, "limiter_wait_s": 0.671, "generation_s": 1.823, "http_s": 1.823, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.666, "limiter_wait_s": 3.656, "generation_s": 1.011, "http_s": 1.011, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.517, "limiter_wait_s": 3.659, "generation_s": 0.858, "http_s": 0.858, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.461, "limiter_wait_s": 3.452, "generation_s": 1.008, "http_s": 1.008, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.707, "limiter_wait_s": 3.565, "generation_s": 1.142, "http_s": 1.142, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"rpm": 60, "model": "gpt-oss-120b", "total_s": 4.456, "limiter_wait_s": 3.511, "generation_s": 0.944, "http_s": 0.944, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}

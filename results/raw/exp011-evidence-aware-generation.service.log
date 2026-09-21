@@ -1,0 +1,432 @@
+INFO:     Started server process [28771]
+INFO:     Waiting for application startup.
+{"event": "index_ready", "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus", "documents": 34, "passages": 391, "index_seconds": 0.019, "index_api_cost_usd": 0.0}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8083 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50357 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50360 - "GET /healthz HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_131", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_072", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 3.2}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-006", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 2570.4, "input_tokens": 979, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_084", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s94130", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s62841", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s25842", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s27496", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s66142"], "latency_ms": 2757.5, "context": 6, "evidence_seen": 5, "evidence_invalid": 0, "input_tokens": 1080, "output_tokens": 76, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_012", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 2790.5, "input_tokens": 965, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_136", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 2793.1, "input_tokens": 1032, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_061", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s90649"], "latency_ms": 2838.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 934, "output_tokens": 38, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_142", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s75176"], "latency_ms": 3157.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1334, "output_tokens": 109, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-014", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 3276.6, "input_tokens": 947, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_111", "role": "legal", "as_of": "2025-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 3296.8, "input_tokens": 1092, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-009", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 3297.5, "input_tokens": 1148, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_004", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s57383", "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s41424"], "latency_ms": 3347.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1032, "output_tokens": 40, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_098", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s84626"], "latency_ms": 3333.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1153, "output_tokens": 39, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_103", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s51907", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s54680"], "latency_ms": 3432.7, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1078, "output_tokens": 62, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_174", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s19969"], "latency_ms": 1571.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1109, "output_tokens": 75, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_169", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s66930", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s66306", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s47029"], "latency_ms": 1401.2, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1064, "output_tokens": 52, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_073", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s29925", "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s14855"], "latency_ms": 1454.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1042, "output_tokens": 80, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_061", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s54641"], "latency_ms": 1692.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1345, "output_tokens": 132, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_115", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s47427", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s88837"], "latency_ms": 1673.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 971, "output_tokens": 133, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_188", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s23696"], "latency_ms": 1916.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1171, "output_tokens": 118, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_013", "role": "ops", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s88303", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s06155", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s66732", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s28395"], "latency_ms": 2524.4, "context": 6, "evidence_seen": 4, "evidence_invalid": 0, "input_tokens": 1128, "output_tokens": 55, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_059", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s52001"], "latency_ms": 3048.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1391, "output_tokens": 174, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_104", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 3131.7, "input_tokens": 1002, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_009", "role": "legal", "as_of": "2023-01-01", "status": "not_in_corpus", "route": "llm_unparseable:absent", "cited": [], "latency_ms": 4049.9, "input_tokens": 1149, "output_tokens": 390, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_058", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s72338", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s12286"], "latency_ms": 3901.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1603, "output_tokens": 46, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_130", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s19355"], "latency_ms": 3253.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 990, "output_tokens": 53, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_079", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s98883"], "latency_ms": 3206.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1144, "output_tokens": 67, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_043", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s79282"], "latency_ms": 4291.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 939, "output_tokens": 98, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_034", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_state_government_securities_revised_071#s94509"], "latency_ms": 4292.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 952, "output_tokens": 105, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_036", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s75514"], "latency_ms": 1352.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1076, "output_tokens": 69, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_080", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s96534"], "latency_ms": 2516.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1138, "output_tokens": 30, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_153", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s64971"], "latency_ms": 3913.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1063, "output_tokens": 59, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_040", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s72547"], "latency_ms": 3374.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1019, "output_tokens": 79, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_178", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s72029"], "latency_ms": 3931.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1072, "output_tokens": 67, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_095", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s08562"], "latency_ms": 1288.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1111, "output_tokens": 54, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_065", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s49845"], "latency_ms": 1683.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 945, "output_tokens": 50, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_184", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s61759"], "latency_ms": 1644.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1002, "output_tokens": 96, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_002", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s23825"], "latency_ms": 1749.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1143, "output_tokens": 58, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_114", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59985"], "latency_ms": 1783.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1393, "output_tokens": 151, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_106", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_176", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s42433"], "latency_ms": 1543.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1119, "output_tokens": 107, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_108", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 1213.6, "input_tokens": 1348, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_114", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82091"], "latency_ms": 2807.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 994, "output_tokens": 79, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_067", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s76076", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s47464"], "latency_ms": 1334.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1240, "output_tokens": 52, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_074", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2020_securities_and_exchange_board_of_india_portfolio_manage_059#s93406"], "latency_ms": 1366.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1049, "output_tokens": 67, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_127", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.5}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_068", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s10547", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s12627", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s22462"], "latency_ms": 2816.8, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1284, "output_tokens": 95, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_118", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.6}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_180", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s91874", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s44613", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s78823"], "latency_ms": 2267.2, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1026, "output_tokens": 183, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_137", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s91121"], "latency_ms": 3050.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1384, "output_tokens": 135, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_124", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s50212", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s31932"], "latency_ms": 1693.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1057, "output_tokens": 140, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_181", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s47726"], "latency_ms": 2887.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1014, "output_tokens": 70, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_113", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s91121"], "latency_ms": 2895.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1289, "output_tokens": 78, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_064", "role": "public", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 1664.0, "input_tokens": 1476, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_177", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s92858"], "latency_ms": 3118.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1103, "output_tokens": 162, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-004", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["HARBOUR_internal_servicing_policy#s00004"], "latency_ms": 1352.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1394, "output_tokens": 35, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_047", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.7}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_006", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s93435"], "latency_ms": 1383.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 992, "output_tokens": 59, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_094", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s27810"], "latency_ms": 1822.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1084, "output_tokens": 60, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_007", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s56975"], "latency_ms": 1829.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1211, "output_tokens": 75, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_069", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s43786"], "latency_ms": 2046.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1151, "output_tokens": 186, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_183", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 50296.6, "input_tokens": 1090, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_154", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s21975", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s94379"], "latency_ms": 49512.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1173, "output_tokens": 100, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_007", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s90304"], "latency_ms": 49624.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1040, "output_tokens": 81, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-010", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 51220.2, "input_tokens": 963, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_077", "role": "public", "as_of": "2025-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 3.4}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_135", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 4.0}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_074", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s32368"], "latency_ms": 49665.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1055, "output_tokens": 69, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_086", "role": "public", "as_of": "2025-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 50114.6, "input_tokens": 1139, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_078", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s32652"], "latency_ms": 50715.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1021, "output_tokens": 113, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_052", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.0}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_070", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s17304"], "latency_ms": 51692.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1388, "output_tokens": 27, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_112", "role": "legal", "as_of": "2025-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 52605.9, "input_tokens": 1095, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_071", "role": "ops", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 52053.2, "input_tokens": 1283, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_023", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_contracts_regulation_stock_exchanges_and_cle_065#s19698"], "latency_ms": 53094.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1130, "output_tokens": 92, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_102", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s07818"], "latency_ms": 51851.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1049, "output_tokens": 87, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-011", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 2127.1, "input_tokens": 1157, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_058", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s39539"], "latency_ms": 2263.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1082, "output_tokens": 53, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_087", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_085", "role": "public", "as_of": "2025-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_030", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142", "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s70231", "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s38787"], "latency_ms": 2328.8, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1065, "output_tokens": 71, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_119", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s34249"], "latency_ms": 2349.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1075, "output_tokens": 75, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_186", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s55853"], "latency_ms": 2544.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1103, "output_tokens": 102, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_029", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s41186"], "latency_ms": 1472.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1142, "output_tokens": 84, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_120", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s74405"], "latency_ms": 1860.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1120, "output_tokens": 90, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_089", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82838"], "latency_ms": 1513.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1028, "output_tokens": 104, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_077", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_016", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s77379"], "latency_ms": 2597.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 982, "output_tokens": 74, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_128", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s07136"], "latency_ms": 2910.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1170, "output_tokens": 113, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_004", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 3.1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_164", "role": "ops", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 4182.6, "input_tokens": 1196, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_151", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s92730"], "latency_ms": 5728.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1270, "output_tokens": 61, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_018", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050#s09704"], "latency_ms": 4095.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1106, "output_tokens": 49, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_101", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s67357"], "latency_ms": 4700.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 956, "output_tokens": 106, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_109", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s50155", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s30174"], "latency_ms": 4534.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1023, "output_tokens": 134, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_173", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s58400", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s58811"], "latency_ms": 4924.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1146, "output_tokens": 159, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_194", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.8}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_007", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s55853", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s94103", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s30478", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s06233"], "latency_ms": 6021.7, "context": 6, "evidence_seen": 4, "evidence_invalid": 0, "input_tokens": 972, "output_tokens": 178, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_197", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s62481"], "latency_ms": 3709.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1271, "output_tokens": 54, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_082", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s87045"], "latency_ms": 3610.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 819, "output_tokens": 56, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_008", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s21039"], "latency_ms": 3847.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1166, "output_tokens": 94, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_097", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s84626"], "latency_ms": 2999.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1062, "output_tokens": 62, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_093", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s75497"], "latency_ms": 2611.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 979, "output_tokens": 72, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_035", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s75515"], "latency_ms": 2988.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1068, "output_tokens": 91, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-006", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.4}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_138", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s82005"], "latency_ms": 2391.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1083, "output_tokens": 46, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_040", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s53623"], "latency_ms": 2847.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1073, "output_tokens": 63, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_165", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s43461"], "latency_ms": 2960.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1232, "output_tokens": 104, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_062", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s79532"], "latency_ms": 1942.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1076, "output_tokens": 112, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_038", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s25842"], "latency_ms": 1581.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1171, "output_tokens": 65, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_086", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.6}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_168", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s59100"], "latency_ms": 1567.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 981, "output_tokens": 108, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_069", "role": "public", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 2962.4, "input_tokens": 1170, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_089", "role": "ops", "as_of": "2025-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 2001.2, "input_tokens": 1053, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_010", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 2304.5, "input_tokens": 1190, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-009", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["HARBOUR_internal_servicing_policy#s00002"], "latency_ms": 2389.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1668, "output_tokens": 57, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_063", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s38315"], "latency_ms": 4439.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1056, "output_tokens": 66, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_010", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s87917"], "latency_ms": 3318.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1089, "output_tokens": 64, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_090", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s75497"], "latency_ms": 4316.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 978, "output_tokens": 72, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_003", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s05455"], "latency_ms": 3316.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1087, "output_tokens": 66, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_033", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s03392", "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s31276"], "latency_ms": 4371.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1042, "output_tokens": 63, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_107", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 1145.1, "input_tokens": 1383, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_134", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s48522"], "latency_ms": 1400.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1391, "output_tokens": 74, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-000", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 1490.9, "input_tokens": 1093, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_132", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s52663", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s55853", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s94103", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s71138"], "latency_ms": 1778.6, "context": 6, "evidence_seen": 4, "evidence_invalid": 0, "input_tokens": 1182, "output_tokens": 132, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-008", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_167", "role": "public", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 1503.5, "input_tokens": 998, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_017", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2026_securities_and_exchange_board_of_india_mutual_funds_reg_050#s43617"], "latency_ms": 49250.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1023, "output_tokens": 45, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_055", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s17836"], "latency_ms": 48199.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 931, "output_tokens": 46, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_096", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s20443", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s26779", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s16617"], "latency_ms": 48123.9, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1619, "output_tokens": 73, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_066", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 49472.6, "input_tokens": 1129, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_039", "role": "public", "as_of": "2024-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2019_securities_and_exchange_board_of_india_foreign_portfoli_060#s55664"], "latency_ms": 50981.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 978, "output_tokens": 67, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_172", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s44613"], "latency_ms": 49756.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1062, "output_tokens": 67, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_079", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s91874"], "latency_ms": 51027.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1040, "output_tokens": 74, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_077", "role": "public", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 51427.6, "input_tokens": 1012, "output_tokens": 26, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50361 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_049", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s25842", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s27496", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s62841"], "latency_ms": 51291.6, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1084, "output_tokens": 133, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50371 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_156", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s96266"], "latency_ms": 51399.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1158, "output_tokens": 45, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50364 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_022", "role": "public", "as_of": "2030-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2025_securities_and_exchange_board_of_india_registrars_to_an_053#s82043"], "latency_ms": 51310.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1133, "output_tokens": 46, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50362 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_080", "role": "public", "as_of": "2026-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2021_securities_and_exchange_board_of_india_delisting_of_equ_055#s92880"], "latency_ms": 50857.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1071, "output_tokens": 47, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50367 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_161", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s80274"], "latency_ms": 2060.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1103, "output_tokens": 75, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50365 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_009", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s33387"], "latency_ms": 1939.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1150, "output_tokens": 49, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50368 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_098", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s58586", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s26536"], "latency_ms": 2721.0, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1161, "output_tokens": 96, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50370 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_070", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s09145"], "latency_ms": 1395.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 937, "output_tokens": 65, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50366 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_078", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s84671"], "latency_ms": 2298.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 952, "output_tokens": 81, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50369 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.sambanova.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_148", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s96789"], "latency_ms": 2307.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1542, "output_tokens": 91, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50360 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_070", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s16304"], "latency_ms": 2354.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1210, "output_tokens": 100, "reasoning_tokens": 0, "attempts": 1}
+INFO:     127.0.0.1:50363 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28771]

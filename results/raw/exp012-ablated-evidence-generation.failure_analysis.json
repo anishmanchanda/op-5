@@ -1,0 +1,1732 @@
+{
+ "baseline": "exp010-query-expansion-e2e",
+ "treatment": "exp012-ablated-evidence-generation",
+ "changed": 115,
+ "rows": [
+  {
+   "id": "indiafinbench_REG_004",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_084",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_142",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_098",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_111",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_061",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_103",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_174",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_169",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_073",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_061",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_115",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_188",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_009",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_013",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "not_permitted",
+   "exp010_status": "not_permitted",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_059",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_043",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_034",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_058",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_130",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_153",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_178",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_040",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_080",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_036",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_095",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_114",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_002",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_065",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_184",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_137",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_114",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_068",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_180",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_176",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_113",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "not_in_corpus",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_181",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_177",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_124",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "not_in_corpus",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_067",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_108",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_074",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_064",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_069",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_007",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_094",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "internal-004",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "internal_policy",
+    "medium",
+    "internal"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_006",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_023",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_112",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_071",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_183",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_078",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_102",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_007",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_074",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_154",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_058",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_186",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_030",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_119",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_151",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_007",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_164",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_173",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_101",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_109",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_018",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_120",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "not_permitted",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_029",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_089",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_128",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_016",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_008",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_197",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_082",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_097",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_035",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_093",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_040",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_165",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_138",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_063",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_033",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_090",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_010",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_003",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_069",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_062",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_010",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "hard",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "internal-009",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "internal_policy",
+    "medium",
+    "internal"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_089",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "not_in_corpus",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_038",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_168",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_132",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "numerical_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_134",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_077",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_156",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_017",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_022",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_079",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_039",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "not_permitted",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_049",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_080",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_055",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_172",
+   "kind": "STILL_WRONG",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_066",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_096",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "numerical_reasoning",
+    "hard",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_161",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_NUM_098",
+   "kind": "GENUINE_FIX",
+   "tags": [
+    "numerical_reasoning",
+    "medium",
+    "RBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "not_in_corpus",
+   "exp012_status": "answered",
+   "exp010_correct": false,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_009",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_070",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "regulatory_interpretation",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_CON_070",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "contradiction_detection",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_REG_148",
+   "kind": "GENUINE_REGRESSION",
+   "tags": [
+    "regulatory_interpretation",
+    "medium",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": false,
+   "text_identical": false
+  },
+  {
+   "id": "indiafinbench_TMP_078",
+   "kind": "EQUIVALENT_BOTH_CORRECT",
+   "tags": [
+    "temporal_reasoning",
+    "easy",
+    "SEBI"
+   ],
+   "expected_status": "answered",
+   "exp010_status": "answered",
+   "exp012_status": "answered",
+   "exp010_correct": true,
+   "exp012_correct": true,
+   "text_identical": false
+  }
+ ]
+}

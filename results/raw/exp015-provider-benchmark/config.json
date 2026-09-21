@@ -1,0 +1,25 @@
+{
+  "experiment": "EXP-015 free provider benchmark",
+  "independent_variable": "inference provider only",
+  "frozen": {
+    "model": "gpt-oss-120b (provider-namespaced ids accepted; model identity asserted)",
+    "retrieval": "EXP-010, context hash 58b6244f379fbb58a4fa2af9 verified this session",
+    "prompt": "EXP-012, imported from scratch/exp012_service.py (asserted at import)",
+    "profile": "plain - temperature=0, max_tokens=2000, no response_format, identical for every provider",
+    "concurrency": 12,
+    "workload": "vendor/OP-05/questions_dev.jsonl (146)",
+    "grader": "vendor/OP-05/grader.py v2.0, judge gpt-4.1-mini-2025-04-14"
+  },
+  "openai_api": "NOT USED for generation. JUDGE_API_KEY remains grading-only.",
+  "harness": "scratch/exp015_service.py - provider expressed purely via LLM_BASE_URL / LLM_API_KEY / GEN_MODEL",
+  "phases_completed": [
+    "Phase 1 provider discovery",
+    "Phase 2 throughput probe (Groq only)"
+  ],
+  "phases_blocked": [
+    "Phase 3 selection - no provider met both criteria",
+    "Phase 4 authoritative run - not executed, nothing selected"
+  ],
+  "blocked_reason": "Cerebras/HF/OpenRouter had no free route. Groq became free and usable after the owner enabled project models, and was probed on the full 146: its free tier sustains 6.13 calls/min against the ~480/min the 10.8s bar needs, so it does not meet the Phase 3 criterion 'plausibly capable of p95 <= 10.8s'.",
+  "credentials_in_artifacts": "none - keys live only in the gitignored .env"
+}

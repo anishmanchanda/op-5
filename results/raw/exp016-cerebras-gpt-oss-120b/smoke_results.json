@@ -1,0 +1,16 @@
+{
+  "phase": "Phase 1 smoke",
+  "questions": 10,
+  "successful_requests": 10,
+  "http_errors": 0,
+  "llm_calls": 10,
+  "http_429": 0,
+  "http_5xx": 0,
+  "retries": 0,
+  "intrinsic_generation_p50_s": 0.911,
+  "intrinsic_generation_p95_s": 1.959,
+  "input_tokens_mean": 1084.7,
+  "output_tokens_mean": 372.6,
+  "subset": "first 10 answerable dev questions by id (8 contradiction + 2 numerical) - token means are NOT representative of the full set",
+  "graded": false
+}

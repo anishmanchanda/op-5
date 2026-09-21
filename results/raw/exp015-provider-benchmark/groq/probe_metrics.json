@@ -1,0 +1,54 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "configured_rpm": 7,
+  "questions": 146,
+  "questions_answered": 130,
+  "questions_failed": 16,
+  "llm_calls_attempted": 129,
+  "llm_calls_completed": 129,
+  "llm_calls_failed": 0,
+  "http_429": 19,
+  "http_5xx": 0,
+  "other_http_errors": 0,
+  "retries": 17,
+  "limiter_wait_s": {
+    "p50": 118.43,
+    "p95": 236.29
+  },
+  "provider_backoff_s": {
+    "p50": 0.0,
+    "p95": 1.0,
+    "note": "generation minus pure HTTP time = 429 backoff sleeps"
+  },
+  "intrinsic_generation_s": {
+    "p50": 1.42,
+    "p95": 2.5,
+    "note": "single-attempt HTTP time only; no limiter wait, no backoff"
+  },
+  "e2e_all_questions_s": {
+    "p50": 119.69,
+    "p95": 180.0,
+    "note": "ALL questions including failures - the system-level number"
+  },
+  "e2e_successful_only_s": {
+    "p50": 119.58,
+    "p95": 121.2,
+    "note": "survivorship-biased; reported only for contrast"
+  },
+  "throughput_successful_calls_per_min": 6.13,
+  "wall_seconds": 1261.9,
+  "tokens": {
+    "input_mean": 921.2,
+    "output_mean": 223.8
+  },
+  "cost_usd": {
+    "total": 0.0,
+    "per_question": 0.0
+  },
+  "status": {
+    "answered": 103,
+    "not_permitted": 21,
+    "not_in_corpus": 6
+  }
+}

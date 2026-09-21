@@ -1,0 +1,37 @@
+                                        EXP-013 SN    EXP-014 SN    EXP-016 CB
+
+FAILURE CLASSES (5 retrieval-unreachable questions excluded - not the provider's)
+  correct / 114                                104           105           104
+    numerical_reasoning (n=26) [E14 23/26]         22/26         23/26         22/26
+    temporal_reasoning (n=19) [E14 18/19]         18/19         18/19         17/19
+    contradiction_detection (n=8) [E14 8/8]           8/8           8/8           8/8
+    regulatory_interpretatio (n=60)          55/60         55/60         56/60
+
+SAFETY / CITATION
+  over-refusal (answerable refused)              2             2             2
+  role violations                                0             0             0
+  leak_guard trips                               0             0             0
+  citation verbatim failures                     2             2             2
+  citation support failures                     10             9            12
+  fabricated citations                           0             0             0
+  invalid evidence ids                           0             0             0
+  schema invalid                                 0             0             0
+  provider/upstream errors                       0             0             0
+
+KNOWN CASES   (. correct | X wrong | R refused)
+  NUM_009                                . correct     . correct     . correct
+  NUM_010                                  X wrong       X wrong       X wrong
+  NUM_108                                . correct     . correct     . correct
+  NUM_132                                . correct     . correct     . correct
+  REG_120                                . correct     . correct     . correct
+  TMP_049                                . correct     . correct       X wrong
+
+PROVIDER DRIFT EXP-016 CB vs EXP-014 SN: +3 / -4, net -1
+  Same model, prompt, retrieval and contexts. This is run-to-run + judge noise, not a provider effect.
+   NOW CORRECT  indiafinbench_REG_130            regulatory_interpretation,easy,SEBI
+   NOW CORRECT  indiafinbench_REG_188            regulatory_interpretation,medium,SEBI
+   NOW CORRECT  indiafinbench_TMP_078            temporal_reasoning,easy,SEBI
+   NOW WRONG    indiafinbench_NUM_115            numerical_reasoning,medium,SEBI
+   NOW WRONG    indiafinbench_REG_082            regulatory_interpretation,easy,SEBI
+   NOW WRONG    indiafinbench_TMP_049            temporal_reasoning,medium,RBI
+   NOW WRONG    indiafinbench_TMP_058            temporal_reasoning,easy,SEBI

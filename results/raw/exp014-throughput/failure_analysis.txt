@@ -1,0 +1,26 @@
+                                       EXP-012 gemma   EXP-013 rpm55   EXP-014 rpm55
+
+CORRECTNESS (model-attributable; 5 retrieval-unreachable questions excluded)
+  correct / 114                                  100             104             105
+    numerical_reasoning (n=26)                 16/26           22/26           23/26
+    temporal_reasoning (n=19)                  18/19           18/19           18/19
+    contradiction_detection (n=8)                8/8             8/8             8/8
+    regulatory_interpretation (n=60)           57/60           55/60           55/60
+
+SAFETY / CITATION (unchanged config; any drift here would be a bug, not a result)
+  over-refusal (answerable refused)                6               2               2
+  role violations                                  0               0               0
+  leak_guard trips                                 1               0               0
+  citation verbatim failures                       6               2               2
+  citation support failures                       10              10               9
+  fabricated citations                             0               0               0
+  schema invalid                                   0               0               0
+  upstream errors (no answer)                      0               0               0
+
+REPLICATE DRIFT EXP-014 rpm55 vs EXP-013 rpm55: +3 / -2, net +1
+  (same model, same prompt, same retrieval, same rate. This is run-to-run + judge noise.)
+   FLIPPED TO CORRECT  indiafinbench_NUM_068            numerical_reasoning,medium,RBI
+   FLIPPED TO CORRECT  indiafinbench_NUM_115            numerical_reasoning,medium,SEBI
+   FLIPPED TO CORRECT  indiafinbench_REG_111            regulatory_interpretation,easy,RBI
+   FLIPPED TO WRONG    indiafinbench_NUM_074            numerical_reasoning,medium,RBI
+   FLIPPED TO WRONG    indiafinbench_REG_188            regulatory_interpretation,medium,SEBI

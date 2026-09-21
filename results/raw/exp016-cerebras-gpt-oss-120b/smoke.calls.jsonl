@@ -1,0 +1,10 @@
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.593, "limiter_wait_s": 0.0, "generation_s": 0.593, "http_s": 0.592, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.598, "limiter_wait_s": 0.0, "generation_s": 0.598, "http_s": 0.598, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.667, "limiter_wait_s": 0.0, "generation_s": 0.667, "http_s": 0.667, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.73, "limiter_wait_s": 0.0, "generation_s": 0.73, "http_s": 0.73, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.906, "limiter_wait_s": 0.0, "generation_s": 0.906, "http_s": 0.906, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 0.911, "limiter_wait_s": 0.0, "generation_s": 0.911, "http_s": 0.911, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 1.487, "limiter_wait_s": 0.0, "generation_s": 1.487, "http_s": 1.487, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 1.699, "limiter_wait_s": 0.0, "generation_s": 1.699, "http_s": 1.699, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 1.767, "limiter_wait_s": 0.0, "generation_s": 1.767, "http_s": 1.767, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}
+{"provider": "cerebras", "rpm": 900, "model": "gpt-oss-120b", "total_s": 1.959, "limiter_wait_s": 0.0, "generation_s": 1.959, "http_s": 1.959, "attempts": 1, "statuses": [200], "n_429": 0, "n_5xx": 0, "error": null}

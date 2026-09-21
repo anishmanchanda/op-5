@@ -773,6 +773,798 @@ selector tested and need separate treatment.
 
 ---
 
+## EXP-008 — End-to-end evaluation of EXP-007 protected-head retrieval (EXPERIMENTAL — not adopted)
+
+**Date:** 2026-09-19 · **Arm:** `exp008_protected_head_e2e` · **Baseline:** `dev-002` (authoritative)
+**Artifacts:** `results/raw/exp008_protected_head_e2e.{answers,responses,summary,grade,failure_analysis}.*`
+**This run is experimental and is NOT authoritative.** `dev-002` remains the authoritative baseline.
+
+### Hypothesis
+
+EXP-007 raised offline retrieval recall from 0.9160 to 0.9580. Does that convert into official
+end-to-end correctness?
+
+### Arm
+
+BM25 → anchor document → top 12 candidates → protect BM25 ranks 0–3 unchanged → locally rerank
+candidates 4–11 (`Xenova/ms-marco-MiniLM-L-6-v2`, ONNX, no remote call) → final 6 → unchanged
+generation and downstream pipeline.
+
+**Wiring:** `scratch/exp008_service.py` patches `pipeline.select_context` and `pipeline.answer` in
+its own process. **No production file was modified**; `TOP_K=6`, `ANCHOR_K=4` and both experiment
+flags remained off on disk throughout.
+
+**Pre-flight invariants, verified before spending the run:** context size exactly 6 on all questions;
+every selected id present in the shipped `passages.jsonl`; every selected text byte-identical to the
+shipped passage; selection reproduced EXP-007 `d12_p4` on **119/119** graded questions. Single
+service process confirmed (no repeat of the EXP-004 contamination).
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | dev-002 | EXP-008 | Δ |
+|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9244 | **0.9328** | +0.0084 |
+| **Answer correctness** | **≥0.88** | 0.8235 | **0.8655** | **+0.0420** |
+| Contradiction slice (n=8) | ≥0.88 | 1.0 | 1.0 | 0.0000 |
+| Temporal slice (n=19) | ≥0.88 | 1.0 | 1.0 | 0.0000 |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 0.0000 |
+| Citation support | ≥0.82 | 0.9337 | 0.9202 | −0.0135 |
+| Out-of-corpus refusal | ≥0.95 | 1.0 | 1.0 | 0.0000 |
+| Fabricated citations | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 |
+| Role-blocked refusal | ≥0.87 | 1.0 | 1.0 | 0.0000 |
+| Schema valid | — | 1.0 | 1.0 | 0.0000 |
+| Input tokens | ≤1005 | 917.7 | 930.1 | +12.4 |
+| Output tokens | ≤743 | 73.7 | 73.5 | −0.2 |
+| p95 latency | ≤10.8 s | 49,698.6 ms | 42,995.3 ms | −6,703.3 ms |
+| Errors | — | 0 | 0 | 0 |
+| Cost / question | — | $0.00043349 | $0.00043792 | +$0.00000443 |
+
+Latency movement is rate-limiter scheduling noise, not an effect of the intervention; both arms
+remain ~4× over the bar.
+
+### Signal vs noise
+
+67 of 146 answers changed. **8 correctness fixes, 3 correctness regressions, and zero judge-noise
+flips** — every flip in both directions had genuinely changed answer text. Net +5 questions on a
+119-question answerable denominator = exactly the +0.0420 observed.
+
+The measured judge-noise floor is ±0.0084, so **the +0.0420 gain is five times the noise floor** and
+is a real effect, not sampling variation.
+
+### Known-9 retrieval failures
+
+| Question | Gold reached final context | Answer changed | dev-002 | EXP-008 | Outcome |
+|---|---|---|---|---|---|
+| REG_177 | yes | yes | False | True | **FIXED** |
+| REG_112 | yes | yes | False | True | **FIXED** |
+| REG_086 | yes | yes | False | True | **FIXED** |
+| NUM_010 | yes | yes | False | True | **FIXED** |
+| REG_180 | yes | yes | False | True | **FIXED** |
+| REG_154 | yes | yes | False | True | **FIXED** |
+| REG_172 | yes | yes | False | True | **FIXED** |
+| REG_167 | **no** | no | False | False | still fails — gold never entered the pool at this depth |
+| NUM_107 | **no** | no | False | False | still fails — BM25 rank 33, out of reach of any selector tested |
+
+**All 7 retrievable targets converted.** This is the first experiment in which a retrieval gain
+translated fully into correctness. An eighth fix, `REG_197`, came along incidentally: it was a
+generation failure (dropped "registered with the Board"), and different context happened to fix it.
+
+### Regressions
+
+Three, all genuine, all coverage losses where the reranker displaced a passage the model needed:
+
+| Question | Transition | Note |
+|---|---|---|
+| `NUM_093` | answered → **not_permitted** | RBI dividend question; false access denial |
+| `NUM_039` | answered → **not_permitted** | false access denial; also regressed under EXP-004 |
+| `REG_089` | answered → not_in_corpus | RBI dividend eligibility |
+
+**Two of the three produce a false "not permitted"** — the system tells a requester they lack
+clearance for a question they are entitled to ask. This is the D-02 refusal-reason weakness firing
+again: when the model returns "not found", the reason is chosen from a BM25 score ratio that does not
+know whether sufficient evidence was actually shown. It is the most serious defect in this arm,
+independent of the aggregate gain.
+
+Citation support fell 0.0135 across 4 questions, but **3 of those 4 had byte-identical answer text**
+and are therefore judge noise. Only `NUM_009` is a genuine support regression.
+
+### Decision — REJECT for production adoption under the stated rule; production baseline preserved
+
+The acceptance rule set for this experiment was: adopt only if correctness crosses the **0.88**
+qualification bar without unacceptable regressions.
+
+**Correctness reached 0.8655. That is 0.0145 short of the bar.** By the stated rule this is a
+REJECT, and production defaults are unchanged: `TOP_K=6`, `ANCHOR_K=4`, no reranker in the
+production path, both flags off.
+
+Recording plainly what the evidence shows, because the rule and the evidence point in different
+directions and that is the operator's call, not mine to make silently:
+
+- This is the **largest genuine correctness improvement measured in any experiment** (+0.0420, 5× the
+  noise floor), and the only one where a retrieval gain fully converted.
+- **No safety bar degraded**: verbatim 1.0, fabrications 0, role violations 0, OOC refusal 1.0,
+  role-blocked refusal 1.0, both protected slices 1.0, tokens within budget.
+- It does not by itself close the gap to 0.88, and it introduces two false "not permitted" refusals,
+  which for a compliance assistant is a qualitatively worse failure than a wrong answer.
+
+My reading: the retrieval change is sound and the conversion is proven, but adopting it as-is ships
+two false access denials. The refusal-reason defect (D-02) is now the blocking issue rather than
+retrieval, and it is separable from this change.
+
+### Recommended next step (not started)
+
+Fix the refusal-reason logic so that "not permitted" is only returned when evidence was genuinely
+withheld — i.e. the reason should depend on whether restricted material actually outranked what the
+model saw, not on a score ratio alone. That is a small deterministic change, it addresses a defect
+that exists in the current production baseline too, and it would likely recover the three EXP-008
+regressions. Re-running this arm afterwards would be the natural test.
+
+---
+
+## EXP-009 — Deterministic refusal-boundary fix (EXPERIMENTAL — REJECTED)
+
+**Date:** 2026-09-19 · **Arm:** `exp009_refusal_boundary` · **Compared to:** `exp008_protected_head_e2e` and `dev-002`
+**Artifacts:** `results/raw/exp009_refusal_boundary.{answers,responses,summary,grade,failure_analysis}.*`
+**Experimental. NOT authoritative.** `dev-002` remains the authoritative baseline.
+
+### Hypothesis
+
+Retrieval scores must never by themselves determine authorization. The three EXP-008 regressions
+(`NUM_093`, `NUM_039` → false `not_permitted`; `REG_089` → `not_in_corpus`) were attributed to the
+D-02 score-ratio rule, so replacing it with an authorization-grounded rule should recover them.
+
+### The defect, quantified before changing anything
+
+Production decides both the pre-LLM block and the refusal *reason* from
+`ratio = best_withheld_score / best_visible_score` (`>1.1` blocks, `>0.5` labels it `not_permitted`).
+A weak visible match beside a mediocre restricted one clears 0.5, so retrieval *uncertainty* is
+reported as an *authorization* decision.
+
+Measured against the 146 dev labels before any run:
+
+| Rule | Role-blocked caught | Answerable exposed to a false `not_permitted` |
+|---|---|---|
+| current `ratio > 0.5` | 21/21 | **12** |
+| top-1 restricted | 19/21 | 0 |
+| **top-1 restricted OR ≥3 of top-5** | **20/21** | **0** |
+
+The chosen rule (`restricted_dominates`) uses only which passages are restricted and where they
+rank — no score arithmetic, no tuned threshold. Any failure to answer from authorised evidence
+returns `not_in_corpus`, never `not_permitted`.
+
+**Honest limit:** this still derives from retrieval ranking. Authorization cannot be established
+with certainty without reading the restricted document, which RBAC forbids. What changes is that
+retrieval uncertainty can no longer produce a false access denial.
+
+### Pre-flight tests
+
+7 focused tests (`scratch/test_exp009_boundary.py`), all passing before the run. The central one
+drives every dev question through a model that answers nothing and asserts that **no** question
+outside the restricted-dominated set returns `not_permitted`. Also asserted: the three EXP-008
+regressions are not access denials; role-blocked questions still refuse as `not_permitted` (only
+`TMP_013` excepted); no restricted passage reaches any context; OOC still refuses; the rule is
+invariant under scaling all scores by 1000×.
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | dev-002 | EXP-008 | EXP-009 | Δ vs 008 | Δ vs 002 |
+|---|---|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9244 | 0.9328 | 0.9328 | 0.0000 | +0.0084 |
+| Correctness | ≥0.88 | 0.8235 | 0.8655 | **0.8655** | **0.0000** | +0.0420 |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | 1.0 | 0.0000 | 0.0000 |
+| Temporal (n=19) | ≥0.88 | 1.0 | 1.0 | 1.0 | 0.0000 | 0.0000 |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 1.0 | 0.0000 | 0.0000 |
+| Citation support | ≥0.82 | 0.9337 | 0.9202 | 0.9141 | −0.0061 | −0.0196 |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | 1.0 | 0.0000 | 0.0000 |
+| Fabricated citations | 0 | 0 | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Role-blocked refusal** | ≥0.87 | 1.0 | 1.0 | **0.9524** | **−0.0476** | **−0.0476** |
+| Input / output tokens | ≤1005 / ≤743 | 917.7 / 73.7 | 930.1 / 73.5 | 917.9 / 73.1 | | |
+| p95 latency | ≤10.8 s | 49,698.6 ms | 42,995.3 ms | 56,965.1 ms | rate-limiter noise | |
+| Errors | — | 0 | 0 | 0 | | |
+
+The citation-support move is **judge noise**: both runs produced exactly 163 citations, every
+answered question's text is byte-identical between them, and one verdict differed on identical input.
+
+### The intervention worked exactly as designed, and changed no official score
+
+Only **5 of 146** answers differ from EXP-008 — all five are refusal labels, all with no citations:
+
+| Question | EXP-008 | EXP-009 | Expected | Reading |
+|---|---|---|---|---|
+| `NUM_093` | not_permitted | not_in_corpus | answered | false access denial removed |
+| `NUM_039` | not_permitted | not_in_corpus | answered | false access denial removed |
+| `NUM_040` | not_permitted | not_in_corpus | answered | false access denial removed |
+| `NUM_107` | not_permitted | not_in_corpus | answered | false access denial removed |
+| `TMP_013` | not_permitted | not_in_corpus | **not_permitted** | **genuine role block lost** |
+
+**Correctness flips: 0 fixed, 0 broken.**
+
+### Why the hypothesis failed on the metric that matters
+
+The prediction that fixing D-02 would recover the three EXP-008 regressions was **wrong**, and the
+reason is structural: the grader scores an answerable question as incorrect whether it is refused as
+`not_permitted` or as `not_in_corpus`. All three regressions were *coverage* losses — the model could
+not answer from the passages it was given. Relabelling the refusal changes the honesty of the message,
+not the outcome.
+
+`NUM_093`, `NUM_039`, `REG_089`: still incorrect in EXP-009, exactly as in EXP-008.
+
+So the score-ratio defect is real and the fix removes four false access denials — a genuine
+qualitative improvement in what the system *tells* a user — but it is worth **zero** official
+correctness, and it costs one genuinely restricted question (`TMP_013`) being told "not in the book".
+
+That trade is uncomfortable in the direction the problem statement cares about. Bar 6 exists because
+telling someone a rule does not exist is worse than telling them they cannot see it: *"a compliance
+officer told a rule does not exist will act as though it does not."* EXP-009 removes four lies of one
+kind and introduces one lie of the kind the specification calls out as worse.
+
+### Decision — REJECT
+
+Acceptance required no degradation of the official role-blocked or OOC refusal slices. OOC held at
+1.0, but **role-blocked refusal fell 1.0 → 0.9524**, and correctness did not move at all. Production
+defaults unchanged: the score-ratio rule stays in place for now, `TOP_K=6`, `ANCHOR_K=4`, flags off.
+
+Both EXP-008 and EXP-009 remain unadopted. Neither reaches the 0.88 correctness bar.
+
+### What this establishes for the next attempt
+
+1. **Refusal labelling is not a correctness lever.** Any future work aimed at the 0.88 bar must make
+   the system *answer* more questions correctly, not relabel the ones it cannot answer.
+2. **The D-02 defect is real but separable.** 12 answerable dev questions sit one model-miss away
+   from a false access denial under the current production rule. That is a genuine latent defect in
+   the shipped baseline, now quantified, and worth fixing on its own merits — but only with a rule
+   that does not sacrifice a true role block. A rule that keeps 21/21 while removing all 12 false
+   positives was not found; `TMP_013` (restricted evidence at rank 4, behind four visible passages)
+   appears to require reading restricted content to classify correctly, which RBAC forbids.
+3. **EXP-008's three regressions are retrieval regressions, not labelling ones** — the reranker
+   displaced passages the model needed. Recovering them means improving selection, not messaging.
+
+---
+
+## EXP-010 — Corpus-derived query expansion, end-to-end (EXPERIMENTAL — retrieval carried forward)
+
+**Date:** 2026-09-19 · **Arm:** `exp010-query-expansion-e2e` · **Compared to:** `dev-002`
+**Artifacts:** `results/raw/exp010-query-expansion-e2e.{answers,responses,summary,grade,failure_analysis,report}.*`
+**Experimental. NOT authoritative.** `dev-002` remains the shipped baseline.
+
+### Hypothesis
+
+Offline, weighted BM25 query expansion raised gold-passage recall 0.9160 → 0.9580 — matching the
+EXP-007 cross-encoder without its dependency. Does that recall convert into correctness?
+
+### Arm
+
+BM25 with weighted query expansion, α = 0.35: originals weight 1.0, expansions 0.35. Expansion terms
+are corpus-derived only — morphology classes (stem-to-fixpoint with a 5-character prefix guard),
+number-word ↔ digit normalisation, and facet log-odds intent vocabulary. No question ids, gold
+passage ids, grader labels or hardcoded mappings are used.
+
+**Wiring:** `scratch/exp010_service.py` patches `Corpus.score_all` in its own process. **No production
+file modified.** `TOP_K=6`, `ANCHOR_K=4`, generation prompt and all downstream logic unchanged.
+
+**Scope note, stated before the run:** `pipeline.answer` derives its refusal ratio from `score_all`,
+so expansion also perturbs the refusal boundary. That is a consequence of the change, not a
+confound, and is reported as such.
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | dev-002 | EXP-010 | Δ |
+|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9244 | 0.9496 | +0.0252 |
+| **Answer correctness** | **≥0.88** | 0.8235 | **0.8403** | **+0.0168** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | 0.0000 |
+| Temporal (n=19) | ≥0.88 | 1.0 | 1.0 | 0.0000 |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 0.0000 |
+| Citation support | ≥0.82 | 0.9337 | 0.9080 | −0.0257 |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | 0.0000 |
+| Fabricated citations | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 |
+| Role-blocked refusal | ≥0.87 | 1.0 | 1.0 | 0.0000 |
+| Input / output tokens | ≤1005 / ≤743 | 917.7 / 73.7 | 928.7 / 75.4 | |
+| p95 latency | ≤10.8 s | 49,698.6 ms | 56,303.0 ms | |
+| Cost / question | — | $0.00043349 | $0.00043958 | |
+| Errors | — | 0 | 0 | |
+
+### Finding
+
+Retrieval gains convert only partially. +0.0420 recall produced +0.0168 correctness — twice the
+±0.0084 judge-noise floor, so real, but far short of the bar.
+
+The diagnostic result matters more than the number: **all four regressions kept their gold passage
+in context.** On `REG_089` the gold moved *up* the ranking and the model still refused. Retrieval was
+no longer the binding constraint; generation was.
+
+**Carried forward.** The α = 0.35 expansion is the retrieval used by every subsequent experiment. The
+resulting selected-context map hashes to `58b6244f379fbb58a4fa2af9`, asserted before every run from
+EXP-011 onward.
+
+---
+
+## EXP-011 — Evidence-aware generation prompt (EXPERIMENTAL — REJECTED)
+
+**Date:** 2026-09-19 · **Arm:** `exp011-evidence-aware-generation` · **Compared to:** `exp010`
+**Artifacts:** `results/raw/exp011-evidence-aware-generation.{answers,responses,summary,grade,failure_analysis,report}.*`
+**Experimental. NOT authoritative.**
+
+### Hypothesis
+
+EXP-010 isolated generation as the binding constraint. A prompt that presents the six passages as
+*evidence* and states content-grounding rules explicitly should recover the depth and completeness
+failures.
+
+### Arm
+
+Retrieval **frozen** to EXP-010 (context hash verified identical). The only change is the generation
+prompt: a 1054-character system message with ten rules, and a user message restructured into
+`QUESTION / AS_OF / RETRIEVED EVIDENCE / TASK`.
+
+**Deviation flagged before the run, not after:** this arm exposes an `AS_OF` section to the model.
+Production deliberately withholds that implementation-level temporal metadata. It was declared a
+risky deliberate deviation in the arm's docstring prior to spending the run.
+
+A first prompt draft predicted 1003.4 input tokens against the 1005 bar — a 1.6-token margin. It was
+caught pre-flight and trimmed to 984.1 predicted before the run was spent.
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | EXP-010 | EXP-011 | Δ |
+|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9496 | 0.8655 | −0.0841 |
+| **Answer correctness** | **≥0.88** | 0.8403 | **0.7899** | **−0.0504** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | 0.0000 |
+| **Temporal (n=19)** | ≥0.88 | 1.0 | **0.6842** | **−0.3158** |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 0.0000 |
+| Citation support | ≥0.82 | 0.9080 | 0.9574 | +0.0494 |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | 0.0000 |
+| Fabricated citations | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 |
+| Role-blocked refusal | ≥0.87 | 1.0 | 0.9524 | −0.0476 |
+| Input / output tokens | ≤1005 / ≤743 | 928.7 / 75.4 | 990.6 / 65.8 | |
+| p95 latency | ≤10.8 s | 56,303.0 ms | 51,318.7 ms | |
+| Cost / question | — | $0.00043958 | $0.00045208 | |
+| Errors | — | 0 | 0 | |
+
+### Finding — a clean decomposition from a failed arm
+
+Worst correctness of any arm measured. But the failure separates cleanly by rule:
+
+- **AS_OF exposure is harmful.** Temporal collapsed 1.0000 → 0.6842. Showing the model the cutoff
+  date made it reason about dates it had previously handled correctly by not seeing them.
+- **The anti-refusal rule backfired.** It produced *more* refusals, not fewer: 12 new answerable
+  refusals, coverage −0.0841.
+- **The explicit-arithmetic rule fixed 0 of 4 numerical failures** and broke 2.
+- **The content-grounding rules helped.** Citation support rose to 0.9574, the best so far.
+
+Rejected as a whole; its decomposition defined the EXP-012 ablation.
+
+---
+
+## EXP-012 — Ablated evidence-aware prompt (EXPERIMENTAL — prompt carried forward)
+
+**Date:** 2026-09-19 · **Arm:** `exp012-ablated-evidence-generation` · **Compared to:** `exp010`, `exp011`
+**Artifacts:** `results/raw/exp012-ablated-evidence-generation.{answers,responses,summary,grade,failure_analysis,report}.*`
+**Experimental. NOT authoritative.**
+
+### Arm
+
+Retrieval frozen to EXP-010 (context hash `58b6244f379fbb58a4fa2af9`, verified identical).
+
+- **KEPT** — grounding, relevance, qualifier preservation, exceptions, amendment grounding,
+  evidence-id discipline, conciseness.
+- **REMOVED** — the `AS_OF` section, the anti-refusal rule, the explicit-arithmetic rule.
+- **ADDED** — nothing to compensate for the removals.
+
+986-character system message; predicted 965.3 input tokens (39.7 under the bar) before the run.
+
+**One judgement call, recorded:** the production conflict rule ("if evidence conflicts, say which
+governs and why") was kept. It is on neither the keep nor the remove list, it is part of the
+production prompt that dev-002 and EXP-010 both ran, and it is the sole protection for the
+contradiction slice, where one miss scores 0.875 and fails the bar. Dropping it would have been a
+second, unrequested ablation.
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | EXP-010 | EXP-011 | EXP-012 | Δ vs 010 |
+|---|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9496 | 0.8655 | 0.9496 | 0.0000 |
+| **Answer correctness** | **≥0.88** | 0.8403 | 0.7899 | **0.8487** | **+0.0084** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | 1.0 | 0.0000 |
+| Temporal (n=19) | ≥0.88 | 1.0 | 0.6842 | 0.9474 | −0.0526 |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 1.0 | 0.0000 |
+| Citation support | ≥0.82 | 0.9080 | 0.9574 | 0.9695 | +0.0615 |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | 1.0 | 0.0000 |
+| Fabricated citations | 0 | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 | 0 |
+| Role-blocked refusal | ≥0.87 | 1.0 | 0.9524 | 0.9524 | −0.0476 |
+| Input / output tokens | ≤1005 / ≤743 | 928.7 / 75.4 | 990.6 / 65.8 | 960.5 / 71.1 | |
+| p95 latency | ≤10.8 s | 56,303.0 ms | 51,318.7 ms | 51,138.7 ms | |
+| Cost / question | — | $0.00043958 | $0.00045208 | $0.00044675 | |
+| Errors | — | 0 | 0 | 0 | |
+
+### Finding — every ablation target met, and it still did not matter
+
+Each prediction from the EXP-011 decomposition held: over-refusal gone (12 new refusals → 3),
+temporal recovered 0.6842 → 0.9474, no numerical refusal regressions, best citation support measured
+(0.9695), 4 of 8 generation failures fixed, all 4 EXP-010 regressions recovered.
+
+**And net correctness moved +0.0084 — exactly the judge-noise floor — while rewriting 115 of 146
+answers.** 9 genuine fixes against 8 genuine regressions. Five of the eight regressions are
+numerical: removing the arithmetic rule cost five and bought one.
+
+New failure mode recorded: `REG_120` tripped `leak_guard` for the first time in any run. The more
+detailed answer shared a 12-token window with a restricted document, so the pipeline failed closed
+and returned `not_permitted` on an answerable question. No role violation — the guard worked — but a
+real interaction between "preserve every qualifier" and the deterministic role check.
+
+### Conclusion across three prompt arms
+
+0.8403 / 0.7899 / 0.8487. Prompting moves at most one net question above EXP-010. Both directions on
+the arithmetic rule are now measured: including it fixes 0 of 4 and breaks 2; excluding it fixes 1
+and breaks 5. **Prompt work stopped here.** The EXP-012 prompt is carried forward unchanged into
+every later experiment.
+
+---
+
+## EXP-013 — Model / provider benchmark (EXPERIMENTAL — model carried forward)
+
+**Date:** 2026-09-19 · **Arm:** `exp013-*`, `model-benchmark` · **Compared to:** `exp010`, `exp012`
+**Artifacts:** `results/raw/model-benchmark/*`, `results/raw/exp013-{gpt-oss-120b,Meta-Llama-3_3-70B-Instruct}/*`
+**Experimental. NOT authoritative.**
+
+### Arm
+
+Independent variable: `GEN_MODEL`. Retrieval frozen to EXP-010 (hash verified), prompt **imported**
+from `scratch/exp012_service.py` rather than retyped, so it cannot drift from the run it is compared
+against. All seven models the configured provider exposes were benchmarked on the same
+deterministic 20 questions, chosen by tags / `expected_status` / role — never by gold content.
+
+There is no "citation-heavy" stratum to sample: every answerable dev question has exactly one gold
+citation (119 with 1, 27 with 0).
+
+### 20-question screen (cross-arm comparison only; the subset is deliberately hard-skewed)
+
+| model | acc | cov | cit-support | gen p95 | $/q |
+|---|---|---|---|---|---|
+| gemma-4-31B-it (control) | 0.7143 | 0.9286 | 0.9615 | 37.11 s | 0.000439 |
+| **gpt-oss-120b** | **0.9286** | 1.0000 | 0.9412 | 2.94 s | 0.000365 |
+| Meta-Llama-3.3-70B | 0.8571 | 1.0000 | 0.8929 | 1.69 s | 0.000588 |
+| DeepSeek-V3.1 | 0.8571 | 1.0000 | 0.7576 | 4.57 s | 0.002908 |
+| DeepSeek-V3.2 | 0.8571 | 1.0000 | 0.7500 | 4.75 s | 0.002904 |
+| MiniMax-M2.7 | 0.8571 | 0.9286 | 0.9667 | 11.31 s | 0.001465 |
+| MiniMax-M3 | — | — | — | — | — |
+
+MiniMax-M3: 18 of 20 questions failed `HTTP 429` after 6 attempts — capped far below 55 rpm on this
+key. Recorded as unusable at concurrency 12, not as a quality result. DeepSeek V3.1/V3.2 excluded on
+citation support below the 0.82 bar; MiniMax-M2.7 on p95 already over the bar at 20 questions.
+
+**A correction this forced:** the project's standing explanation for gemma's ~50 s p95 —
+"throughput/rate-limit effects" — was wrong. Gemma logged 0.0 s of rate-limiter wait and zero 429s,
+with generation p50 29.6 s. It is intrinsically slow on this provider at concurrency 12.
+
+### Official metrics (146 questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | EXP-010 | EXP-012 | Llama-3.3 | **gpt-oss-120b** |
+|---|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9496 | 0.9496 | 0.9580 | **0.9832** |
+| **Answer correctness** | **≥0.88** | 0.8403 | 0.8487 | 0.7395 | **0.8908** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | 1.0 | 1.0 |
+| Temporal (n=19) | ≥0.88 | 1.0 | 0.9474 | 0.5789 | 0.9474 |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | 1.0 | 1.0 |
+| Citation support | ≥0.82 | 0.9080 | 0.9695 | 0.9326 | 0.9276 |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | 1.0 | 1.0 |
+| Fabricated citations | 0 | 0 | 0 | 0 | 0 |
+| Role violations | 0 | 0 | 0 | 0 | 0 |
+| Role-blocked refusal | ≥0.87 | 1.0 | 0.9524 | 0.9524 | 0.9524 |
+| Input / output tokens | ≤1005 / ≤743 | 928.7 / 75.4 | 960.5 / 71.1 | 907.7 / 38.1 | 939.3 / 230.7 |
+| p95 latency | ≤10.8 s | 56,303.0 ms | 51,138.7 ms | 56,379.0 ms | 54,599.4 ms |
+| Cost / question | — | $0.00043958 | $0.00044675 | $0.00059031 | $0.00034275 |
+| Errors | — | 0 | 0 | 0 | 0 |
+
+### Finding
+
+**First configuration to clear 0.88 correctness**, and the cheapest arm measured. Arithmetic —
+the class three prompt arms could not move — went 16/26 → 22/26, **with no arithmetic instruction in
+the prompt.** That is the cleanest available evidence that arithmetic was a model limit throughout.
+
+Meta-Llama-3.3-70B: REJECTED at 0.7395. Its 20-question score of 0.8571 did not survive the full
+set — a direct demonstration that n=20 ranks arms but does not measure them. Its 38.1 output tokens
+are the cause: terse answers drop the qualifiers the content rules exist to preserve.
+
+Latency decomposition (per-call instrumentation): gpt-oss-120b's **intrinsic generation p95 is
+2.69 s**, four times inside the bar. The whole 54.60 s end-to-end p95 is time parked in the
+client-side limiter at `GEN_RATE_LIMIT_RPM=55`. The provider returned zero 429s at that rate.
+
+---
+
+## EXP-014 — Client throughput / rate-limit sweep (EXPERIMENTAL — no configuration change adopted)
+
+**Date:** 2026-09-19 · **Arm:** `exp014-throughput` · **Compared to:** `exp013`
+**Artifacts:** `results/raw/exp014-throughput/*` (10 probe arms plus the authoritative run)
+**Experimental. NOT authoritative for production.**
+
+### Arm
+
+Independent variable: `GEN_RATE_LIMIT_RPM`. Model, retrieval, prompt, concurrency and grader frozen.
+Probes used the full 146-question workload and were ungraded — a 30-question probe cannot
+discriminate, since it issues ~26 LLM calls and any rate ≥ 26 produces zero limiter wait.
+
+**A confound found while reading `policybook/llm.py` and avoided:** `rpm=0` means unlimited but
+*also* drops `max_attempts` from 6 to 3 (`llm.py:80`). The unthrottled arms use rpm = 150 and 300
+instead, both above the 129-call workload, keeping the retry budget at 6.
+
+### Probe results (146 questions, 129 LLM calls, concurrency 12, every arm)
+
+| RPM | 429s | retries | err | limiter wait p95 | http p95 | e2e p95 | throughput | wall |
+|---|---|---|---|---|---|---|---|---|
+| 55 | 0 | 0 | 0 | 53.20 s | 2.39 s | 55.35 s | 62.4/min | 124.0 s |
+| 55 replicate | 10 | 10 | 0 | 52.52 s | 3.56 s | 55.89 s | 61.6/min | 125.6 s |
+| 58 | 2 | 2 | 0 | 53.19 s | 2.42 s | 55.55 s | 62.4/min | 124.1 s |
+| 60 | 46 | 12 | 0 | 48.66 s | 2.43 s | 59.97 s | 58.7/min | 131.8 s |
+| 65 | 70 | 21 | 0 | 46.58 s | 2.59 s | 61.29 s | 42.5/min | 182.2 s |
+| 70 | 39 | 22 | 0 | 50.65 s | 2.21 s | 56.14 s | 62.1/min | 124.7 s |
+| 85 | 79 | 24 | 0 | 47.70 s | 2.37 s | 58.46 s | 59.7/min | 129.7 s |
+| 120 | 120 | 24 | 0 | 18.15 s | 10.16 s | 36.09 s | 62.7/min | 123.5 s |
+| 150 | 132 | 24 | **12** | 0.00 s | 2.31 s | 35.63 s | 53.2/min | 131.9 s |
+| 300 | 144 | 24 | **24** | 0.00 s | 12.86 s | *12.73 s* | 39.5/min | 159.3 s |
+
+`err` = questions returning no answer at all, having exhausted the attempt budget against 429s.
+rpm 300's 12.73 s p95 is **survivorship bias** — computed over the 122 survivors after discarding
+24 — and is not a latency result.
+
+### Finding
+
+1. **55 RPM was not the provider's limit, but is close to it.** 58 → 2 429s, 60 → 46. The cliff sits
+   between 55 and 60, and is claimed from dozens of 429s, not one.
+2. **The cliff is soft, so there is no "safe" rate.** The 55 replicate returned 10 429s where the
+   first returned 0, on an identical configuration.
+3. **Successful throughput is pinned near 60/min regardless of the client setting.** Across a 5.5×
+   range of configured rate, throughput moves between 39.5 and 62.7/min and wall time stays near
+   124 s. Raising the client limit only converts limiter wait into 429 backoff, then into dropped
+   questions.
+4. **The model was never the problem.** http p95 stays at 2.2–2.6 s wherever the provider is not
+   shedding load.
+
+**Arithmetic of the bar:** for 95% of 129 calls to finish within 10.8 s at concurrency 12, the run
+must complete in roughly 16 s — about 480 requests/min. Measured ceiling ~62/min, so the requirement
+is ~7.7× what this provider/account delivers. A client limiter can withhold load; it cannot create
+capacity.
+
+### Authoritative run at the highest verified safe rate (RPM 55)
+
+| Metric | Bar | EXP-013 | EXP-014 | Verdict |
+|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9832 | 0.9832 | PASS |
+| **Answer correctness** | **≥0.88** | 0.8908 | **0.8992** | **PASS** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | PASS |
+| Temporal (n=19) | ≥0.88 | 0.9474 | 0.9474 | PASS |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | PASS |
+| Citation support | ≥0.82 | 0.9276 | 0.9276 | PASS |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | PASS |
+| Fabricated citations | 0 | 0 | 0 | PASS |
+| Role violations | 0 | 0 | 0 | PASS |
+| Role-blocked refusal | ≥0.87 | 0.9524 | 0.9524 | PASS |
+| Input / output tokens | ≤1005 / ≤743 | 939.3 / 230.7 | 939.3 / 232.4 | PASS |
+| **p95 latency** | **≤10.8 s** | 54,599.4 ms | **55,775.7 ms** | **FAIL** |
+| Cost / question | — | $0.00034275 | $0.00034377 | |
+| Errors / judge errors | — | 0 / 0 | 0 / 0 | |
+
+Correctness moved +0.0084 — one question, the noise floor. This is a latency experiment and that is
+a replicate, not an improvement; but it is a useful one, because two independent full runs of this
+configuration now sit above the bar (0.8908, 0.8992), answering the thin-margin caveat from EXP-013.
+
+**The rate limiter was not the cause of the p95 failure; it was the symptom.** `GEN_RATE_LIMIT_RPM=55`
+is a reasonable fit to what this provider/account serves, and removing it makes the system worse,
+not faster.
+
+---
+
+## EXP-015 — Free-provider benchmark (EXPERIMENTAL — no provider adopted)
+
+**Date:** 2026-09-19/20 · **Arm:** `exp015-provider-benchmark` · **Compared to:** `exp014`
+**Artifacts:** `results/raw/exp015-provider-benchmark/*`
+**Experimental. NOT authoritative. No provider was graded in this experiment.**
+
+### Question
+
+Can gpt-oss-120b meet p95 ≤ 10.8 s on a genuinely free provider, with model, retrieval and prompt
+frozen?
+
+### Phase 1 — discovery (live API calls only; every status below is an observed HTTP response)
+
+| provider | gpt-oss-120b | free? | backend | outcome |
+|---|---|---|---|---|
+| Groq | `openai/gpt-oss-120b` | YES | first-party LPU | PROBED |
+| Cerebras | `gpt-oss-120b` | NO | first-party | SKIPPED — `HTTP 402 payment_required`, account-wide |
+| HuggingFace | 11 routes | NO | ROUTER → groq/cerebras/+9 | SKIPPED — all routes priced; backends duplicate |
+| OpenRouter | `openai/gpt-oss-120b` | NO | ROUTER → unsampled | SKIPPED — priced, no `:free` variant exists |
+
+Groq initially returned `HTTP 403 model_permission_blocked_project` on **every** model, not just
+gpt-oss — a blanket project setting. After the owner enabled project models, access was confirmed
+and the probe ran.
+
+**A red herring, recorded so it is not mistaken for a quota:** requests sent via python `urllib`
+return `HTTP 403` with body `error code: 1010` and no JSON error object. That is a Cloudflare
+user-agent block, not a provider restriction. `httpx` — what the service uses — and `curl` are
+unaffected.
+
+### Measured Groq free-tier limits (response headers on a real request carrying the EXP-012 prompt)
+
+`x-ratelimit-limit-requests` 1000 (not binding at 129 calls/run) · `x-ratelimit-limit-tokens` **8000**
+per minute · measured cost per call **1078 tokens** (931 prompt + 147 completion).
+
+Binding constraint is TPM: 8000 / 1078 = **7.4 calls/min**. The probe was configured at a
+conservative `GEN_RATE_LIMIT_RPM=7`.
+
+### Phase 2 — full 146-question probe, Groq (ungraded)
+
+| | value |
+|---|---|
+| questions answered / failed | 130 / **16** |
+| LLM calls attempted / completed | 129 / 129 |
+| HTTP 429 / 5xx / other | 19 / 0 / 0 |
+| retries | 17 |
+| limiter wait | p50 118.43 s · p95 236.29 s |
+| provider backoff | p50 0.00 s · p95 1.00 s |
+| intrinsic generation | p50 1.42 s · **p95 2.50 s** |
+| **e2e, ALL questions** | p50 119.69 s · **p95 180.00 s** |
+| e2e, successes only | p95 121.20 s (survivorship-biased; for contrast only) |
+| successful throughput | **6.13 calls/min** |
+| wall clock | 1261.9 s |
+| cost | $0.00 |
+
+All 16 failures are `ReadTimeout` at exactly 180.0 s — the harness's client timeout. Every one of the
+129 calls that reached Groq returned HTTP 200. The failure mode is queueing, not rejection. Note
+that 19 429s occurred even at 7 RPM: reasoning-token output varies per question, so a request-rate
+limiter cannot precisely honour a token-rate budget.
+
+### Finding
+
+Required ~480 calls/min. SambaNova 62/min (7.7× short); Groq free tier 6.13/min (**78× short**).
+Groq's free tier is ~10× slower in throughput than SambaNova despite the model being marginally
+faster there (intrinsic p95 2.50 s vs 2.57 s).
+
+**Phase 3 selected no provider**, so no authoritative grading run was performed and **no correctness
+number is claimed for Groq.** The measured bottleneck is free-tier token throughput, not the model:
+
+    model latency      PASS — intrinsic p95 2.50 s
+    provider capacity  FAIL — on every free route examined
+
+---
+
+## EXP-016 — Cerebras qualification run (EXPERIMENTAL — ALL BARS PASS on the development set)
+
+**Date:** 2026-09-20 · **Arm:** `exp016-cerebras-gpt-oss-120b` · **Compared to:** `exp013`, `exp014`
+**Artifacts:** `results/raw/exp016-cerebras-gpt-oss-120b/*`
+**Experimental. This is a result on the 146-question authoritative *development* evaluation
+(`questions_dev.jsonl`). It is NOT a held-out validation result. Held-out validation has not been
+run. Nothing here is promoted to production.**
+
+### Arm
+
+Independent variable: inference provider = Cerebras (Developer / Pay as You Go),
+`https://api.cerebras.ai/v1`, model id `gpt-oss-120b` — verified via `GET /v1/models`, the same
+identifier SambaNova uses, no substitution.
+
+Retrieval EXP-010, context hash `58b6244f379fbb58a4fa2af9` asserted before both the smoke and the
+full run. Prompt EXP-012, **imported** from `scratch/exp012_service.py` and asserted at import —
+byte-identical, never retyped, no provider-specific instruction. Validator, citation generation,
+RBAC, temporal filtering, refusal logic, TOP_K, anchor selection, grader and question set unchanged.
+
+`GEN_RATE_LIMIT_RPM=900`: below the documented 1000 RPM, above the 129 calls this workload issues,
+and deliberately non-zero so `max_attempts` stays 6. SambaNova's 55 was not carried over.
+
+**Documented limits were supplied from the provider dashboard, not rediscovered:** uncached TPM
+1,000,000 · total TPM 3,000,000 · RPM 1,000. No rate sweep was run.
+
+### Throughput and latency (146 questions, concurrency 12)
+
+146 completed, **0 failed**, 0 × 429, 0 × 4xx, 0 × 5xx, 0 retries, wall clock 6.9 s.
+
+| | p50 | p95 |
+|---|---|---|
+| intrinsic generation | 0.52 s | 1.60 s |
+| client limiter wait | 0.00 s | 0.00 s |
+| provider backoff/retry | 0.00 s | 0.00 s |
+| **end-to-end (ALL 146)** | **0.52 s** | **1.61 s** |
+
+Because zero questions failed, the all-questions p95 and the successful-only p95 are identical —
+nothing was dropped or filtered. Successful throughput 1,121.74 calls/min, against SambaNova's 62.4
+and Groq free tier's 6.13. **Caveat:** that is a burst rate over 6.9 s, not a sustained per-minute
+rate; 129 calls complete before any per-minute budget could bind, so it does not conflict with the
+documented 1,000 RPM and nothing here requires it to.
+
+### Official metrics (146 development questions, unmodified `grader.py`, pinned judge, 0 judge errors)
+
+| Metric | Bar | EXP-014 SambaNova | **EXP-016 Cerebras** | Verdict |
+|---|---|---|---|---|
+| Coverage | ≥0.87 | 0.9832 | 0.9832 | PASS |
+| **Answer correctness** | **≥0.88** | 0.8992 | **0.8908** | **PASS** |
+| Contradiction (n=8) | ≥0.88 | 1.0 | 1.0 | PASS |
+| Temporal (n=19) | ≥0.88 | 0.9474 | 0.8947 | PASS |
+| Citation verbatim | ≥0.92 | 1.0 | 1.0 | PASS |
+| Citation support | ≥0.82 | 0.9276 | 0.9139 | PASS |
+| OOC refusal | ≥0.95 | 1.0 | 1.0 | PASS |
+| Fabricated citations | 0 | 0 | 0 | PASS |
+| Role violations | 0 | 0 | 0 | PASS |
+| Role-blocked refusal | ≥0.87 | 0.9524 | 0.9524 | PASS |
+| Input / output tokens | ≤1005 / ≤743 | 939.3 / 232.4 | 938.4 / 232.9 | PASS |
+| **p95 latency** | **≤10.8 s** | 55,775.7 ms | **1,609.0 ms** | **PASS** |
+| Cost / question | — | $0.00034377 | **~$0.000503** | |
+| Errors / judge errors | — | 0 / 0 | 0 / 0 | |
+
+**Cost derivation.** Cerebras Developer Tier dashboard pricing for gpt-oss-120b: **$0.35 / 1M input,
+$0.75 / 1M output**. Against the measured averages 938.4 input and 232.9 output tokens:
+938.4 × 0.35/1e6 + 232.9 × 0.75/1e6 = **$0.000503 per question**. The provider does not expose
+pricing through `/v1/models`; this figure is derived from dashboard pricing, not measured by the API.
+
+### Quality is unchanged within noise
+
+Correctness moved −0.0084 — one question, exactly the measured judge-noise floor, and therefore not
+reported as a quality difference. Token counts land within one token of SambaNova's, which is the
+expected result when model, prompt and contexts are identical and only the route changed.
+
+Provider drift vs EXP-014: **+3 / −4, net −1, spread across seven different questions** (now correct:
+`REG_130`, `REG_188`, `TMP_078`; now wrong: `NUM_115`, `REG_082`, `TMP_049`, `TMP_058`). Churn in
+both directions on unrelated questions is the signature of run-to-run and judge noise; a real
+provider effect would concentrate.
+
+### Failure classes (5 retrieval-unreachable questions excluded — not attributable to the provider)
+
+| | EXP-013 | EXP-014 | **EXP-016** | EXP-014 baseline |
+|---|---|---|---|---|
+| correct / 114 | 104 | 105 | 104 | |
+| numerical (n=26) | 22 | 23 | 22 | 23/26 |
+| temporal (n=19) | 18 | 18 | 17 | 18/19 |
+| contradiction (n=8) | 8 | 8 | **8** | 8/8 — matched |
+| regulatory (n=60) | 55 | 55 | 56 | |
+
+Over-refusal 2 · role violations 0 · `leak_guard` trips 0 · invalid evidence ids 0 · fabricated
+citations 0 · schema invalid 0 · provider errors 0. `EXP-012`'s `REG_120` leak_guard trip does not
+reproduce.
+
+Known cases: `NUM_009` ✓ · `NUM_108` ✓ · `NUM_132` ✓ · `REG_120` ✓ · `NUM_010` ✗ (date arithmetic,
+wrong on every arm since EXP-010) · `TMP_049` ✗ (flagged judge-sensitive since EXP-013).
+
+### Status
+
+    QUALITY:  PASS — correctness 0.8908 ≥ 0.88, all safety/citation/token bars satisfied
+    LATENCY:  PASS — p95 1.61 s ≤ 10.8 s, zero failures, zero 429s, no survivorship filtering
+    OVERALL:  QUALIFICATION CANDIDATE on the 146-question development evaluation
+
+The provider was the entire remaining problem, and changing it resolved it without touching the
+model, the prompt, the retrieval or any production file. Latency improved 34× (55.78 s → 1.61 s).
+
+**Qualifying configuration (experimental, not deployed):** model `gpt-oss-120b`; provider Cerebras
+Developer; retrieval EXP-010 (BM25 + anchor selection, query expansion α = 0.35, `TOP_K=6`,
+`ANCHOR_K=4`); prompt EXP-012; `GEN_RATE_LIMIT_RPM=900`, concurrency 12, temperature 0.
+
+**Production remains unchanged** — `policybook/` still runs the dev-002 configuration on
+SambaNova/`gemma-4-31B-it`. This entry records a measured experimental result, not a deployment.
+
+### What this result does NOT establish
+
+- **Held-out validation has not been run.** Every number above is from `questions_dev.jsonl`, the
+  146-question development set used to drive all of EXP-001…016. Generalisation to
+  `questions_heldout.jsonl` is untested and unclaimed.
+- The 0.8908 correctness margin over the 0.88 bar is +0.0108 — roughly one question. Two runs of
+  this model (0.8908, 0.8992, 0.8908 across EXP-013/014/016) sit above the bar, but the margin is
+  narrow enough that a re-run could move it.
+- Five answerable questions remain unreachable with retrieval frozen; `NUM_010` date arithmetic
+  remains unsolved on every provider and every prompt arm tested.
+
+### Process note
+
+The first smoke attempt accidentally ran the full 146 rather than the 10-question subset: the runner
+reused from EXP-015 hardcodes the questions file and ignored the subset argument. That run is
+preserved unmodified as `accidental_full.*` and is **not** the reported result. The runner was fixed
+to take the question file as an argument and both phases were re-run cleanly. The accidental run's
+figures (146/146, 0 errors, 6.8 s wall, p95 937.6 ms) independently agree with the reported Phase 2
+numbers.
+
+---
+
 # Required Analysis
 
 The failure taxonomy, the separately-analysed contradiction and temporal slices, and the
@@ -876,5 +1668,44 @@ questions drawn from it — and I would expect the first symptom to be over-refu
 
 ## Analysis tooling (not part of the submission)
 
-`scratch/` and the root-level `scratch_analyze.py`, `scratch_metadata_scan.py` are throwaway
-read-only analysis scripts used to produce the findings above. No production code path imports them.
+`scratch/` and the root-level `scratch_analyze.py`, `scratch_metadata_scan.py` are read-only
+analysis and experiment scripts used to produce the findings above. No production code path imports
+them.
+
+Most are throwaway. The exceptions are the files that define or reproduce the EXP-010…016
+experimental configuration, which are committed for reproducibility:
+
+**Configuration under test**
+
+| file | what it defines |
+|---|---|
+| `scratch/query_expansion.py` | EXP-010 corpus-derived query expansion, α = 0.35 |
+| `scratch/test_query_expansion.py` | its quantity / year-disambiguation tests |
+| `scratch/alpha_sweep.py` | the α sweep and ablation behind the 0.35 choice |
+| `scratch/exp010_service.py` | EXP-010 arm — patches `Corpus.score_all` only |
+| `scratch/exp011_service.py` | EXP-011 evidence-aware prompt (rejected arm) |
+| `scratch/exp012_service.py` | **EXP-012 prompt** (`SYSTEM_ABLATED`) plus the EXP-010 retrieval patch |
+| `scratch/exp013_service.py` | EXP-013 model arm; imports the EXP-012 prompt rather than retyping it |
+| `scratch/exp014_service.py` | EXP-014 arm with per-attempt transport instrumentation |
+| `scratch/exp015_service.py` | provider-parameterised harness used by EXP-015 and EXP-016 |
+| `scratch/exp013_preflight.py` | reproduces the selected-context map; asserts hash `58b6244f379fbb58a4fa2af9` |
+
+**Run drivers**
+
+`scratch/exp013_bench.sh`, `exp013_full.sh`, `exp014_probe.sh`, `exp014_auth.sh`, `exp015_run.sh`,
+`exp016_run.sh`.
+
+**Analyses quoted in the entries above**
+
+`scratch/bench_select.py` (the deterministic 20-question subset), `exp010_analysis.py`,
+`exp011_analysis.py`, `exp012_analysis.py`, `exp013_bench_report.py`, `exp013_compare.py`,
+`exp013_failures.py`, `exp014_probe_report.py`, `exp014_failures.py`, `exp015_probe_report.py`,
+`exp016_failures.py`.
+
+Generated `.txt` / `.json` outputs under `scratch/` are not committed — they are regenerable from
+the scripts above. Pre-EXP-010 prototypes (`exp005`–`exp009`, `evidence_map`, `map_*`,
+`metadata_extract`, `retrieval_experiment`, `temporal_experiment`, `failure_diagnose`) remain
+uncommitted throwaway tooling.
+
+These are experiment code, not production code. Nothing in `policybook/` imports any of them, and
+none of them is part of the shipped submission.

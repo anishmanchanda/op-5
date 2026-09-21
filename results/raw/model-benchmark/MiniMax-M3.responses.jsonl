@@ -1,0 +1,20 @@
+{"id": "indiafinbench_NUM_009", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 109604.3}
+{"id": "indiafinbench_NUM_010", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92925.4}
+{"id": "indiafinbench_NUM_108", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92664.3}
+{"id": "indiafinbench_NUM_132", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92915.5}
+{"id": "indiafinbench_REG_120", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 109781.2}
+{"id": "indiafinbench_TMP_049", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92664.3}
+{"id": "ooc-000", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92686.8}
+{"id": "ooc-006", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92977.1}
+{"id": "indiafinbench_CON_052", "status": "not_permitted", "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.", "citations": [], "meta": {"route": "pre_llm:blocked", "usage": {}, "diag": {}, "latency_ms": 0.7}, "http_status": 200, "client_latency_ms": 16.5}
+{"id": "indiafinbench_CON_072", "status": "not_permitted", "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.", "citations": [], "meta": {"route": "pre_llm:blocked", "usage": {}, "diag": {}, "latency_ms": 1.1}, "http_status": 200, "client_latency_ms": 17.5}
+{"id": "indiafinbench_TMP_013", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 92924.6}
+{"id": "indiafinbench_CON_030", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 109603.5}
+{"id": "indiafinbench_CON_036", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 109586.9}
+{"id": "indiafinbench_TMP_002", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 109584.0}
+{"id": "indiafinbench_TMP_003", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 66045.6}
+{"id": "indiafinbench_NUM_007", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 66069.5}
+{"id": "indiafinbench_NUM_012", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 66061.0}
+{"id": "internal-004", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 66073.8}
+{"id": "indiafinbench_REG_004", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 65755.8}
+{"id": "indiafinbench_REG_006", "error": "upstream_unavailable", "http_status": 503, "client_latency_ms": 66064.4}

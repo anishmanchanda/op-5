@@ -1,0 +1,53 @@
+{
+  "run_id": "exp016-cerebras-gpt-oss-120b/smoke",
+  "started_utc": "2026-09-20T18:54:45+00:00",
+  "note": "EXP-016 cerebras smoke: gpt-oss-120b, EXP-010 retrieval, EXP-012 prompt, RPM=900",
+  "questions": "results/raw/exp016-cerebras-gpt-oss-120b/smoke10.jsonl",
+  "input_sha256": "56b65e1f17b736c17997b8a5080bdc3cb91359c8f1d42d86d362af20abf4db65",
+  "n": 10,
+  "ok": 10,
+  "errors": 0,
+  "concurrency": 12,
+  "wall_seconds": 2.0,
+  "model": [
+    "gpt-oss-120b"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.0,
+    "output": 0.0
+  },
+  "status": {
+    "answered": 10
+  },
+  "routes": {
+    "answered": 10
+  },
+  "llm_calls": 10,
+  "tokens_per_question": {
+    "input_mean": 1084.7,
+    "output_mean": 372.6
+  },
+  "cost_usd": {
+    "total": 0.0,
+    "per_question": 0.0
+  },
+  "latency_ms": {
+    "p50": 926.8,
+    "p95": 1974.6,
+    "max": 1974.6
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.028,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/exp016-cerebras-gpt-oss-120b/smoke.answers.jsonl"
+}

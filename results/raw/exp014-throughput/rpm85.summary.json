@@ -1,0 +1,58 @@
+{
+  "run_id": "exp014-throughput/rpm85",
+  "started_utc": "2026-09-19T13:08:07+00:00",
+  "note": "EXP-014 probe, gpt-oss-120b, GEN_RATE_LIMIT_RPM=85",
+  "questions": "vendor/OP-05/questions_dev.jsonl",
+  "input_sha256": "c415eee5664b4488cba460759c29add0280ef09f07edf7083dc2d6158b9b436f",
+  "n": 146,
+  "ok": 146,
+  "errors": 0,
+  "concurrency": 12,
+  "wall_seconds": 129.7,
+  "model": [
+    "gpt-oss-120b"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.22,
+    "output": 0.59
+  },
+  "status": {
+    "answered": 118,
+    "not_permitted": 21,
+    "not_in_corpus": 7
+  },
+  "routes": {
+    "answered": 118,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 7,
+    "pre_llm:blocked": 17
+  },
+  "llm_calls": 129,
+  "tokens_per_question": {
+    "input_mean": 939.3,
+    "output_mean": 231
+  },
+  "cost_usd": {
+    "total": 0.050068,
+    "per_question": 0.00034293
+  },
+  "latency_ms": {
+    "p50": 1501.6,
+    "p95": 58460.5,
+    "max": 60025.6
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.018,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/exp014-throughput/rpm85.answers.jsonl"
+}

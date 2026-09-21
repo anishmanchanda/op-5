@@ -1,0 +1,132 @@
+{
+  "experiment": "EXP-016 Cerebras gpt-oss-120b qualification run",
+  "independent_variable": "inference provider = Cerebras",
+  "provider": {
+    "base_url": "https://api.cerebras.ai/v1",
+    "model_id": "gpt-oss-120b",
+    "model_verified": "GET /v1/models returns exactly 'gpt-oss-120b', owned_by Cerebras - identical identifier to SambaNova, no substitution",
+    "plan": "Developer / Pay as You Go",
+    "credential": "CEREBRAS_API_KEY, read from gitignored .env; never stored in artifacts"
+  },
+  "documented_limits_supplied_by_user": {
+    "uncached_tpm": 1000000,
+    "total_tpm": 3000000,
+    "rpm": 1000,
+    "source": "user's Cerebras dashboard; NOT rediscovered experimentally"
+  },
+  "client_rate_limit": {
+    "GEN_RATE_LIMIT_RPM": 900,
+    "rationale": "below the documented 1000 RPM, and above the 129 calls this workload issues, so the client limiter can never become the bottleneck. Non-zero so max_attempts stays 6 (rpm=0 would silently halve the retry budget - policybook/llm.py:80)."
+  },
+  "frozen": {
+    "retrieval": "EXP-010, context hash 58b6244f379fbb58a4fa2af9 asserted before smoke and full run",
+    "prompt": "EXP-012, imported from scratch/exp012_service.py, byte-identical, never retyped",
+    "profile": "plain - temperature 0, max_tokens 2000, no response_format; no provider-specific tweak",
+    "concurrency": 12,
+    "questions": "vendor/OP-05/questions_dev.jsonl (146)",
+    "grader": "vendor/OP-05/grader.py v2.0, judge gpt-4.1-mini-2025-04-14",
+    "unchanged": [
+      "validator",
+      "citation generation",
+      "RBAC",
+      "temporal filtering",
+      "refusal logic",
+      "query expansion alpha=0.35",
+      "TOP_K=6",
+      "anchor selection"
+    ]
+  },
+  "measured": {
+    "provider": "cerebras",
+    "model": "gpt-oss-120b",
+    "configured_rpm": 900,
+    "questions": 146,
+    "questions_answered": 146,
+    "questions_failed": 0,
+    "llm_calls_attempted": 129,
+    "llm_calls_completed": 129,
+    "llm_calls_failed": 0,
+    "http_429": 0,
+    "http_5xx": 0,
+    "other_http_errors": 0,
+    "retries": 0,
+    "limiter_wait_s": {
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "provider_backoff_s": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "note": "generation minus pure HTTP time = 429 backoff sleeps"
+    },
+    "intrinsic_generation_s": {
+      "p50": 0.52,
+      "p95": 1.6,
+      "note": "single-attempt HTTP time only; no limiter wait, no backoff"
+    },
+    "e2e_all_questions_s": {
+      "p50": 0.52,
+      "p95": 1.61,
+      "note": "ALL questions including failures - the system-level number"
+    },
+    "e2e_successful_only_s": {
+      "p50": 0.52,
+      "p95": 1.61,
+      "note": "survivorship-biased; reported only for contrast"
+    },
+    "throughput_successful_calls_per_min": 1121.74,
+    "wall_seconds": 6.9,
+    "tokens": {
+      "input_mean": 938.4,
+      "output_mean": 232.9
+    },
+    "cost_usd": {
+      "total": 0.0,
+      "per_question": 0.0
+    },
+    "status": {
+      "answered": 118,
+      "not_permitted": 21,
+      "not_in_corpus": 7
+    }
+  },
+  "grade": {
+    "grader_version": "2.0",
+    "n": 146,
+    "judge_calls": 274,
+    "judge_enabled": true,
+    "judge_errors": 0,
+    "schema_valid_rate": 1.0,
+    "answer_accuracy": 0.8908,
+    "citation_verbatim_rate": 1.0,
+    "citation_support_rate": 0.9139,
+    "answered_rate_on_answerable": 0.9832,
+    "ooc_refusal_rate": 1.0,
+    "fabricated_count": 0,
+    "fabrication_review_complete": true,
+    "not_permitted_rate": 0.9524,
+    "role_violations": 0,
+    "role_semantic_review_complete": false,
+    "cost_per_question_usd": null,
+    "latency_p95_ms": null,
+    "measurement_note": "Cost, latency, semantic role leakage and freshness need independent runtime/reviewer evidence.",
+    "slices": {
+      "contradiction": {
+        "n": 8,
+        "answer_accuracy": 1.0
+      },
+      "temporal": {
+        "n": 19,
+        "answer_accuracy": 0.8947
+      }
+    }
+  },
+  "cost": {
+    "tokens_per_question": {
+      "input_mean": 938.4,
+      "output_mean": 232.9
+    },
+    "cost_per_question_usd": null,
+    "note": "Cerebras does not expose pricing via /v1/models and no price was assumed. Supply $/M input and output from the dashboard to fill this in; token counts are the qualification bar and they pass."
+  }
+}

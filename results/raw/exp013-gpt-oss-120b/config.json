@@ -1,0 +1,48 @@
+{
+  "experiment": "EXP-013 model/provider benchmark",
+  "independent_variable": "GEN_MODEL only",
+  "frozen": {
+    "retrieval": "EXP-010: BM25 + anchor-doc selection, query expansion alpha=0.35, TOP_K=6, ANCHOR_K=4",
+    "context_hash": "58b6244f379fbb58a4fa2af9 (verified by scratch/exp013_preflight.py before every run)",
+    "prompt": "EXP-012 SYSTEM_ABLATED, imported from scratch/exp012_service.py (not re-typed)",
+    "provider": "https://api.sambanova.ai/v1 (LLM_BASE_URL, unchanged)",
+    "profile": "plain -> body carries temperature=0, max_tokens=2000, no response_format",
+    "GEN_JSON_MODE": "0 (unchanged)",
+    "GEN_MAX_TOKENS": 2000,
+    "temperature": 0,
+    "GEN_RATE_LIMIT_RPM": 55,
+    "concurrency": 12,
+    "retry": "up to 6 attempts when a rate limit is configured; honours x-ratelimit-reset-requests, else 2^n backoff",
+    "timeout": "httpx 60s read / 10s connect, max_connections=32",
+    "unchanged": [
+      "validators",
+      "RBAC",
+      "temporal filtering",
+      "citation construction",
+      "refusal logic/thresholds",
+      "leak_guard",
+      "post-processing",
+      "grader"
+    ]
+  },
+  "grader": "vendor/OP-05/grader.py v2.0, judge gpt-4.1-mini-2025-04-14, gold questions_dev.jsonl (146)",
+  "candidates": {
+    "tested_20q": [
+      "gemma-4-31B-it (control)",
+      "gpt-oss-120b",
+      "Meta-Llama-3.3-70B-Instruct",
+      "DeepSeek-V3.1",
+      "DeepSeek-V3.2",
+      "MiniMax-M2.7",
+      "MiniMax-M3"
+    ],
+    "tested_146q": [
+      "gpt-oss-120b",
+      "Meta-Llama-3.3-70B-Instruct"
+    ],
+    "not_tested": {
+      "OpenAI models (gpt-5-mini etc.)": "SKIPPED - deliberate. The only OpenAI credential in this repo is JUDGE_API_KEY. Using the judge's own provider for generation changes the provider under test and risks judge-family bias on a judge-scored benchmark. Not a credential failure; a scoping decision for the user."
+    }
+  },
+  "GEN_MODEL": "gpt-oss-120b"
+}

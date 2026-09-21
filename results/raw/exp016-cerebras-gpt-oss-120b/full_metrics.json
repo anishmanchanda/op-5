@@ -1,0 +1,54 @@
+{
+  "provider": "cerebras",
+  "model": "gpt-oss-120b",
+  "configured_rpm": 900,
+  "questions": 146,
+  "questions_answered": 146,
+  "questions_failed": 0,
+  "llm_calls_attempted": 129,
+  "llm_calls_completed": 129,
+  "llm_calls_failed": 0,
+  "http_429": 0,
+  "http_5xx": 0,
+  "other_http_errors": 0,
+  "retries": 0,
+  "limiter_wait_s": {
+    "p50": 0.0,
+    "p95": 0.0
+  },
+  "provider_backoff_s": {
+    "p50": 0.0,
+    "p95": 0.0,
+    "note": "generation minus pure HTTP time = 429 backoff sleeps"
+  },
+  "intrinsic_generation_s": {
+    "p50": 0.52,
+    "p95": 1.6,
+    "note": "single-attempt HTTP time only; no limiter wait, no backoff"
+  },
+  "e2e_all_questions_s": {
+    "p50": 0.52,
+    "p95": 1.61,
+    "note": "ALL questions including failures - the system-level number"
+  },
+  "e2e_successful_only_s": {
+    "p50": 0.52,
+    "p95": 1.61,
+    "note": "survivorship-biased; reported only for contrast"
+  },
+  "throughput_successful_calls_per_min": 1121.74,
+  "wall_seconds": 6.9,
+  "tokens": {
+    "input_mean": 938.4,
+    "output_mean": 232.9
+  },
+  "cost_usd": {
+    "total": 0.0,
+    "per_question": 0.0
+  },
+  "status": {
+    "answered": 118,
+    "not_permitted": 21,
+    "not_in_corpus": 7
+  }
+}
