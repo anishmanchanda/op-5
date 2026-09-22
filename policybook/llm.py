@@ -47,7 +47,10 @@ class ChatClient:
         self.limiter = RateLimiter(int(os.environ.get("GEN_RATE_LIMIT_RPM", "0")))
         self.base_url = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
         self.model = os.environ.get("GEN_MODEL", "gpt-5-mini-2025-08-07")
-        self.effort = os.environ.get("GEN_REASONING_EFFORT", "")  # openai profile only; empty = do not send
+        # Sent on both profiles when set. Cerebras accepts it for qwen-3.8-27b and it is the
+        # control for hidden reasoning: without it the model can spend the whole completion
+        # budget thinking and emit no parseable JSON (EXP-018/019). Empty = do not send.
+        self.effort = os.environ.get("GEN_REASONING_EFFORT", "")
         self.max_tokens = int(os.environ.get("GEN_MAX_TOKENS", "2000"))
         # The request shape is declared, not discovered. LLM_PROFILE=openai sends the OpenAI-only
         # parameters; plain sends the lowest common denominator of the chat-completions API.
@@ -70,6 +73,8 @@ class ChatClient:
                 body["reasoning_effort"] = self.effort
         else:
             body = {"model": self.model, "messages": messages, "max_tokens": self.max_tokens, "temperature": 0}
+            if self.effort:
+                body["reasoning_effort"] = self.effort
         if self.json_mode:
             body["response_format"] = {"type": "json_object"}
         return body

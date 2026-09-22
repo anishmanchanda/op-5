@@ -189,6 +189,11 @@ def test_client_drops_provider_specific_params_after_a_400(monkeypatch):
         return httpx.Response(200, json={"model": "m", "usage": {"prompt_tokens": 5, "completion_tokens": 7},
                                          "choices": [{"message": {"content": "{\"status\": \"answered\"}"}}]})
 
+    # Pin the profile this test is about. The downgrade path only has optional parameters to drop
+    # on the openai profile, so the test must declare it rather than inherit whatever LLM_BASE_URL
+    # the caller's .env happens to set (reproduce.sh sources .env, which selects `plain`).
+    monkeypatch.setenv("LLM_PROFILE", "openai")
+    monkeypatch.setenv("GEN_JSON_MODE", "1")
     monkeypatch.setenv("GEN_REASONING_EFFORT", "low")
     client = ChatClient()
     client.http = httpx.AsyncClient(transport=httpx.MockTransport(handler))

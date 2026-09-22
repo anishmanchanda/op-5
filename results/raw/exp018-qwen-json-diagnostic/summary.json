@@ -1,0 +1,102 @@
+{
+  "A_baseline": {
+    "n": 15,
+    "parsed": 2,
+    "unparseable": 13,
+    "parse_rate": 0.1333,
+    "ceiling_hits": 13,
+    "avg_out": 1774.9,
+    "p95_out": 2000,
+    "max_out": 2000,
+    "avg_in": 1193.5,
+    "avg_lat": 2.285,
+    "p95_lat": 3.745,
+    "n_429": 0,
+    "n_5xx": 0,
+    "retries": 0,
+    "errors": 0,
+    "evidence_out_of_range": 0,
+    "zero_citation_parsed": 2,
+    "status_counts": {
+      "null": 13,
+      "not_found": 2
+    },
+    "avg_answer_chars": 9.0
+  },
+  "B_strict_prompt": {
+    "n": 15,
+    "parsed": 9,
+    "unparseable": 6,
+    "parse_rate": 0.6,
+    "ceiling_hits": 6,
+    "avg_out": 1309.5,
+    "p95_out": 2000,
+    "max_out": 2000,
+    "avg_in": 1225.5,
+    "avg_lat": 1.565,
+    "p95_lat": 2.462,
+    "n_429": 0,
+    "n_5xx": 0,
+    "retries": 0,
+    "errors": 0,
+    "evidence_out_of_range": 0,
+    "zero_citation_parsed": 2,
+    "status_counts": {
+      "answered": 7,
+      "null": 6,
+      "not_found": 2
+    },
+    "avg_answer_chars": 250.8
+  },
+  "C_json_schema": {
+    "n": 15,
+    "parsed": 11,
+    "unparseable": 4,
+    "parse_rate": 0.7333,
+    "ceiling_hits": 4,
+    "avg_out": 1187.8,
+    "p95_out": 2000,
+    "max_out": 2000,
+    "avg_in": 1355.5,
+    "avg_lat": 1.547,
+    "p95_lat": 2.916,
+    "n_429": 0,
+    "n_5xx": 0,
+    "retries": 0,
+    "errors": 0,
+    "evidence_out_of_range": 0,
+    "zero_citation_parsed": 2,
+    "status_counts": {
+      "answered": 9,
+      "null": 4,
+      "not_found": 2
+    },
+    "avg_answer_chars": 222.9
+  },
+  "root_cause": {
+    "finding": "NOT JSON truncation. Reasoning-budget exhaustion.",
+    "evidence_exp017": {
+      "unparseable_calls": 13,
+      "mean_output_tokens": 2000.0,
+      "mean_reasoning_tokens": 2000.0,
+      "mean_visible_content_tokens": 0.0,
+      "answered_calls": 105,
+      "answered_mean_output": 482.7,
+      "answered_mean_reasoning": 403.2,
+      "answered_mean_visible": 79.5
+    },
+    "evidence_exp018": "every unparseable output in all three arms returned EMPTY content while consuming exactly 2000 completion tokens",
+    "reading": "qwen-3.8-27b emits chain-of-thought into completion tokens. On the failing questions it spends the entire max_tokens=2000 budget reasoning and never begins the JSON object. The object is not truncated mid-write; it is never started.",
+    "contrast": "gpt-oss-120b (EXP-016) is also a reasoning model but averaged 263.6 output / 201.2 reasoning tokens, max 709 - it never approached the ceiling.",
+    "implication": "Output-format control treats the symptom: a tighter format contract makes the model reason less before emitting. It does not address the reasoning budget itself. The direct levers (max_tokens, a provider reasoning-effort parameter) were OUT OF SCOPE for this experiment and were not touched."
+  },
+  "input_token_cost": {
+    "A_baseline_per_call": 1193.5,
+    "B_strict_prompt_per_call": 1225.5,
+    "C_json_schema_per_call": 1355.5,
+    "delta_B": 32.0,
+    "delta_C": 162.0,
+    "note": "per CALL on a deliberately hard subset; not comparable to a 146-question per-question mean. C's schema is serialised into the prompt, so structured output is the more expensive control on the input side - relevant because the input budget is already tight."
+  },
+  "upper_bound_note": "If every one of EXP-017's 12 answerable unparseable refusals became a CORRECT answer, correctness would move 0.7983 -> ~0.8992. That is an arithmetic UPPER BOUND assuming perfect conversion; this 15-question sample cannot establish that any recovered answer is correct, and no quality claim is made from it."
+}

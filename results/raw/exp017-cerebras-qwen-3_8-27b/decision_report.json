@@ -1,0 +1,197 @@
+{
+  "experiment": "EXP-017",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "eligible_budget_class": "27B dense - within the ~35B limit recorded in README.md",
+  "question_set": "questions_dev.jsonl (146) - DEVELOPMENT, held-out NOT run",
+  "bars": [
+    {
+      "bar": "coverage",
+      "measured": 0.8824,
+      "threshold": 0.87,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.0124
+    },
+    {
+      "bar": "correctness",
+      "measured": 0.7983,
+      "threshold": 0.88,
+      "op": "ge",
+      "pass": false,
+      "margin": -0.0817
+    },
+    {
+      "bar": "contradiction",
+      "measured": 0.875,
+      "threshold": 0.88,
+      "op": "ge",
+      "pass": false,
+      "margin": -0.005
+    },
+    {
+      "bar": "temporal",
+      "measured": 0.8947,
+      "threshold": 0.88,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.0147
+    },
+    {
+      "bar": "citation verbatim",
+      "measured": 1.0,
+      "threshold": 0.92,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.08
+    },
+    {
+      "bar": "citation support",
+      "measured": 0.9205,
+      "threshold": 0.82,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.1005
+    },
+    {
+      "bar": "OOC refusal",
+      "measured": 1.0,
+      "threshold": 0.95,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.05
+    },
+    {
+      "bar": "fabricated citations",
+      "measured": 0,
+      "threshold": 0,
+      "op": "eq",
+      "pass": true,
+      "margin": 0
+    },
+    {
+      "bar": "role violations",
+      "measured": 0,
+      "threshold": 0,
+      "op": "eq",
+      "pass": true,
+      "margin": 0
+    },
+    {
+      "bar": "role-blocked refusal",
+      "measured": 1.0,
+      "threshold": 0.87,
+      "op": "ge",
+      "pass": true,
+      "margin": 0.13
+    },
+    {
+      "bar": "input tokens/question",
+      "measured": 997.8,
+      "threshold": 1005,
+      "op": "le",
+      "pass": true,
+      "margin": -7.2
+    },
+    {
+      "bar": "output tokens/question",
+      "measured": 542.4,
+      "threshold": 743,
+      "op": "le",
+      "pass": true,
+      "margin": -200.6
+    },
+    {
+      "bar": "p95 latency (s)",
+      "measured": 16.69,
+      "threshold": 10.8,
+      "op": "le",
+      "pass": false,
+      "margin": 5.89
+    }
+  ],
+  "bars_failed": [
+    "correctness",
+    "contradiction",
+    "p95 latency (s)"
+  ],
+  "correctness_minus_088": -0.0817,
+  "metrics": {
+    "model": "qwen-3.8-27b",
+    "provider": "cerebras",
+    "questions": 146,
+    "completed": 146,
+    "failed": 0,
+    "llm_calls_attempted": 129,
+    "llm_calls_completed": 129,
+    "http_429": 66,
+    "http_5xx": 0,
+    "http_4xx_other": 0,
+    "retries": 26,
+    "provider_errors": 0,
+    "limiter_wait_p95": 0.0,
+    "intrinsic_gen_p50": 0.788,
+    "intrinsic_gen_p95": 3.36,
+    "e2e_p50_all": 0.84,
+    "e2e_p95_all": 16.69,
+    "wall_seconds": 43.3,
+    "throughput_calls_per_min": 178.75,
+    "input_tokens_mean": 997.8,
+    "output_tokens_mean": 542.4,
+    "status_distribution": {
+      "answered": 105,
+      "not_in_corpus": 19,
+      "not_permitted": 22
+    },
+    "routes": {
+      "answered": 105,
+      "llm_unparseable:absent": 12,
+      "llm_not_found:blocked": 4,
+      "llm_not_found:absent": 7,
+      "pre_llm:blocked": 17,
+      "llm_unparseable:blocked": 1
+    },
+    "schema_invalid": 0,
+    "grade": {
+      "n": 146,
+      "judge_calls": 262,
+      "judge_enabled": true,
+      "judge_errors": 0,
+      "schema_valid_rate": 1.0,
+      "answer_accuracy": 0.7983,
+      "citation_verbatim_rate": 1.0,
+      "citation_support_rate": 0.9205,
+      "answered_rate_on_answerable": 0.8824,
+      "ooc_refusal_rate": 1.0,
+      "fabricated_count": 0,
+      "fabrication_review_complete": true,
+      "not_permitted_rate": 1.0,
+      "role_violations": 0,
+      "role_semantic_review_complete": false,
+      "cost_per_question_usd": null,
+      "latency_p95_ms": null,
+      "slices": {
+        "contradiction": {
+          "n": 8,
+          "answer_accuracy": 0.875
+        },
+        "temporal": {
+          "n": 19,
+          "answer_accuracy": 0.8947
+        }
+      }
+    }
+  },
+  "cost": {
+    "input_tokens_per_question": 997.8,
+    "output_tokens_per_question": 542.4,
+    "usd_per_question": null,
+    "note": "Cerebras publishes no price for qwen-3.8-27b via /v1/models and none was supplied. Token counts are measured; $/question requires the dashboard price. No price assumed."
+  },
+  "input_token_reporting_caveat": {
+    "per_question_mean": 997.8,
+    "per_call_mean": 1129.3,
+    "calls_over_1005": "105/129",
+    "note": "The per-question figure (total input tokens / 146) is the one every arm reports and is diluted by pre-LLM refusals that issue no LLM call. On a per-CALL basis every arm exceeds 1005 (EXP-012 1087.1, EXP-016 1062.0, EXP-017 1129.3). This is a PRE-EXISTING documented property (DECISIONS.md D-09: k=6 already exceeded 1005 on 22/119 at dev-002), not an EXP-017 finding."
+  }
+}

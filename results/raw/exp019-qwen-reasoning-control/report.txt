@@ -1,0 +1,46 @@
+EXP-019 — Qwen reasoning-control diagnostic (15 questions, NOT graded, no json_schema)
+  model qwen-3.8-27b | max_tokens 2000 | temp 0 | ctx 58b6244f379fbb58a4fa2af9
+
+  metric                               baseline    effort_none     effort_low
+  ---------------------------------------------------------------------------
+  questions                                  15             15             15
+  parsed                                      2             15             15
+  UNPARSEABLE                                13              0              0
+  parse rate                             0.1333            1.0            1.0
+  2000-token ceiling hits                    13              0              0
+  reasoning tok mean                     1772.0            0.0          473.6
+  reasoning tok p95                        2000              0           1566
+  reasoning tok max                        2000              0           1566
+  VISIBLE tok mean                          2.9           89.6          133.1
+  visible tok p95                            22            218            277
+  visible tok max                            22            218            277
+  output tok mean                        1774.9           89.6          606.7
+  output tok p95                           2000            218           1695
+  input tok mean (per call)              1193.5         1157.5         1181.5
+  latency mean s                          3.038          0.658          1.044
+  latency p95 s                             5.4            1.4            2.5
+  429s                                        0              0              0
+  5xx                                         0              0              0
+  provider errors                             0              0              0
+  evidence IDs out of range                   0              0              0
+  avg answer chars                          9.0          296.9          482.9
+
+  status distribution           {None: 13, 'not{'answered': 12{'answered': 13
+
+PER-QUESTION parse outcome (* = hit 2000 ceiling)
+  question                        A base        B none         C low   expected
+  CON_036                      UNPARSED*            ok            ok   answered
+  NUM_009                      UNPARSED*            ok            ok   answered
+  NUM_114                      UNPARSED*            ok            ok   answered
+  NUM_132                      UNPARSED*            ok            ok   answered
+  REG_086                      UNPARSED*            ok            ok   answered
+  REG_130                      UNPARSED*            ok            ok   answered
+  REG_134                      UNPARSED*            ok            ok   answered
+  REG_142                      UNPARSED*            ok            ok   answered
+  REG_154                      UNPARSED*            ok            ok   answered
+  REG_173                      UNPARSED*            ok            ok   answered
+  REG_186                      UNPARSED*            ok            ok   answered
+  TMP_008                      UNPARSED*            ok            ok   answered
+  TMP_013                      UNPARSED*            ok            ok   not_permitted
+  REG_167                             ok            ok            ok   answered
+  NUM_107                             ok            ok            ok   answered

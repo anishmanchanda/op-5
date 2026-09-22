@@ -1,0 +1,48 @@
+{
+  "experiment": "EXP-018 qwen JSON-truncation diagnostic",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "base_url": "https://api.cerebras.ai/v1",
+  "max_tokens": 2000,
+  "temperature": 0,
+  "concurrency": 12,
+  "context_hash": "58b6244f379fbb58a4fa2af9",
+  "subset": [
+    "indiafinbench_CON_036",
+    "indiafinbench_NUM_009",
+    "indiafinbench_NUM_114",
+    "indiafinbench_NUM_132",
+    "indiafinbench_REG_086",
+    "indiafinbench_REG_130",
+    "indiafinbench_REG_134",
+    "indiafinbench_REG_142",
+    "indiafinbench_REG_154",
+    "indiafinbench_REG_173",
+    "indiafinbench_REG_186",
+    "indiafinbench_TMP_008",
+    "indiafinbench_TMP_013",
+    "indiafinbench_REG_167",
+    "indiafinbench_NUM_107"
+  ],
+  "subset_basis": "all 13 EXP-017 unparseable calls + the 2 remaining over-refusals (REG_167, NUM_107)",
+  "arms": {
+    "A_baseline": {
+      "system_sha256_16": "e35f0e6a4496d615",
+      "system_chars": 986,
+      "response_format": false
+    },
+    "B_strict_prompt": {
+      "system_sha256_16": "8ea1f01936a8ec14",
+      "system_chars": 1112,
+      "response_format": false
+    },
+    "C_json_schema": {
+      "system_sha256_16": "e35f0e6a4496d615",
+      "system_chars": 986,
+      "response_format": true
+    }
+  },
+  "frozen": "retrieval EXP-010 and the EXP-012 content rules are byte-identical across arms; only the final output-format line (B) or the provider response_format (C) differ",
+  "structured_output_support": "probed: json_object and json_schema both accepted (HTTP 200)",
+  "question_set": "15 of questions_dev.jsonl - DIAGNOSTIC SUBSET, not a qualification run"
+}

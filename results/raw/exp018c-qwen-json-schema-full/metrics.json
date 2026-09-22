@@ -1,0 +1,14 @@
+{
+  "tin": 166579,
+  "tout": 66263,
+  "llm_calls": 129,
+  "cost_total": 0.26364508,
+  "routes": {
+    "answered": 112,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 7,
+    "pre_llm:blocked": 17,
+    "llm_unparseable:absent": 5,
+    "llm_unparseable:blocked": 1
+  }
+}

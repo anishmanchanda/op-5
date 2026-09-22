@@ -1,0 +1,35 @@
+{
+  "tin": 144133,
+  "tout": 47536,
+  "nc": 129,
+  "cost": 0.21352031000000002,
+  "routes": {
+    "answered": 118,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 7,
+    "pre_llm:blocked": 17
+  },
+  "reasoning": {
+    "mean": 262.85271317829455,
+    "p95": 528,
+    "max": 1566,
+    "ceiling_hits": 0
+  },
+  "visible": {
+    "mean": 105.64341085271317,
+    "p95": 213,
+    "max": 298
+  },
+  "lat": {
+    "p50": 0.607,
+    "p95": 4.287,
+    "wall": 22.8,
+    "intrinsic_p95": 0.982
+  },
+  "provider": {
+    "n429": 31,
+    "n5xx": 0,
+    "retries": 14,
+    "errors": 0
+  }
+}

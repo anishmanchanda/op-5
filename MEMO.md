@@ -7,6 +7,19 @@
 
 ---
 
+> **Addendum, 23 September 2026.** The body of this memo describes the earlier system. Since it was
+> written we changed the model and the supplier and tightened retrieval and prompting. On our
+> 146-question benchmark the assistant now answers **90.8%** correctly (was 82.4%) and replies in
+> **about one second** at the ninety-fifth percentile (was fifty). Safety is unchanged and still
+> perfect on that benchmark: no restricted document quoted, paraphrased or named, no invented rule.
+>
+> **My recommendation has not changed. I would still pilot it with the compliance team first, not
+> deploy it to the branch network.** Three reasons. The accuracy gain has not been checked against
+> the withheld validation set the assessors hold, and their own reference system lost about four
+> points between the two. Freshness — whether it stays right after a rule is amended — is still
+> untested, because the update pack has not been released to us. And the residual failure is
+> unchanged in kind: an answer that is true but quietly incomplete. Detail in `README.md`.
+
 ## The short version
 
 We have a working assistant that answers compliance questions from your document set and quotes the

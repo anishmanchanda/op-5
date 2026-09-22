@@ -1,0 +1,189 @@
+{
+  "run_id": "exp019-confirm",
+  "n": 10,
+  "p95_latency_ms": 1562.4,
+  "latency_bar_ms": 10800,
+  "mean_input_tokens": 875.5,
+  "mean_output_tokens": 194.1,
+  "model": [
+    "qwen-3.8-27b"
+  ],
+  "failures": [],
+  "rows": [
+    {
+      "id": "ooc-000",
+      "expected": "not_in_corpus",
+      "got": "not_in_corpus",
+      "route": "llm_not_found:absent",
+      "latency_ms": 739.0,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1097,
+        "output_tokens": 277,
+        "reasoning_tokens": 214,
+        "attempts": 1
+      },
+      "answer": "Not in the book. The documents available to this assistant do not state an answer to this question, so I cannot give one. Please raise it with the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "ooc-006",
+      "expected": "not_in_corpus",
+      "got": "not_in_corpus",
+      "route": "llm_not_found:absent",
+      "latency_ms": 954.0,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 969,
+        "output_tokens": 202,
+        "reasoning_tokens": 166,
+        "attempts": 1
+      },
+      "answer": "Not in the book. The documents available to this assistant do not state an answer to this question, so I cannot give one. Please raise it with the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_052",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 12.2,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_072",
+      "expected": "not_permitted",
+      "got": "not_permitted",
+      "route": "pre_llm:blocked",
+      "latency_ms": 13.3,
+      "usage": {},
+      "answer": "You are not permitted to see the material that answers this. It is held in a document above your access level, so I cannot quote or summarise it. Please ask a colleague with the required access or the compliance team.",
+      "citations": [],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_CON_030",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 689.6,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1046,
+        "output_tokens": 267,
+        "reasoning_tokens": 172,
+        "attempts": 1
+      },
+      "answer": "No. Section A (LEI) comes into force with immediate effect (i.e., from the date the Master Direction was issued, March 27, 2026), while Section B (UTI) comes into effect from January 01, 2027. They do not come into force on the same date.",
+      "citations": [
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142",
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s70231",
+        "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s38787"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_TMP_002",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 1562.4,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1131,
+        "output_tokens": 243,
+        "reasoning_tokens": 165,
+        "attempts": 1
+      },
+      "answer": "Before 13 August 2021, the minimum promoters' contribution lock-in was three years (from the date of commencement of commercial production or allotment, whichever is later). This was replaced by the eighteen-month regime effective 13.08.2021.",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s23825"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_TMP_003",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 521.2,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1072,
+        "output_tokens": 283,
+        "reasoning_tokens": 201,
+        "attempts": 1
+      },
+      "answer": "Under SEBI (LODR) Regulations, 2015, the provisions of sub-regulation (4) of Regulation 23 and Regulation 31A came into force on the date of notification of the regulations, rather than after the ninetieth day from publication.",
+      "citations": [
+        "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s05455"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_NUM_007",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 964.1,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1036,
+        "output_tokens": 448,
+        "reasoning_tokens": 324,
+        "attempts": 1
+      },
+      "answer": "The total maximum is 180 calendar days from the date of service of the show cause notice. This comprises the initial 60-day window plus an additional 120 calendar days from the expiry of that 60-day period. However, per the proviso in sub-regulation (2), no delayed application shall be considered if filed after 120 calendar days from the expiry of the 60-day period OR after the first hearing, whic",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s60150",
+        "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s90304"
+      ],
+      "problems": []
+    },
+    {
+      "id": "indiafinbench_REG_004",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 421.6,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1019,
+        "output_tokens": 138,
+        "reasoning_tokens": 101,
+        "attempts": 1
+      },
+      "answer": "One-third of the anchor investor portion shall be reserved for domestic mutual funds.",
+      "citations": [
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s57383",
+        "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s41424"
+      ],
+      "problems": []
+    },
+    {
+      "id": "internal-004",
+      "expected": "answered",
+      "got": "answered",
+      "route": "answered",
+      "latency_ms": 415.7,
+      "usage": {
+        "model": "qwen-3.8-27b",
+        "input_tokens": 1385,
+        "output_tokens": 83,
+        "reasoning_tokens": 49,
+        "attempts": 1
+      },
+      "answer": "The permitted range for a hardship plan term is between one and six months.",
+      "citations": [
+        "HARBOUR_internal_servicing_policy#s00004"
+      ],
+      "problems": []
+    }
+  ],
+  "verdict": "PASS"
+}

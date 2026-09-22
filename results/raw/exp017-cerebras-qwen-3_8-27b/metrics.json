@@ -1,0 +1,66 @@
+{
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "questions": 146,
+  "completed": 146,
+  "failed": 0,
+  "llm_calls_attempted": 129,
+  "llm_calls_completed": 129,
+  "http_429": 66,
+  "http_5xx": 0,
+  "http_4xx_other": 0,
+  "retries": 26,
+  "provider_errors": 0,
+  "limiter_wait_p95": 0.0,
+  "intrinsic_gen_p50": 0.788,
+  "intrinsic_gen_p95": 3.36,
+  "e2e_p50_all": 0.84,
+  "e2e_p95_all": 16.69,
+  "wall_seconds": 43.3,
+  "throughput_calls_per_min": 178.75,
+  "input_tokens_mean": 997.8,
+  "output_tokens_mean": 542.4,
+  "status_distribution": {
+    "answered": 105,
+    "not_in_corpus": 19,
+    "not_permitted": 22
+  },
+  "routes": {
+    "answered": 105,
+    "llm_unparseable:absent": 12,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 7,
+    "pre_llm:blocked": 17,
+    "llm_unparseable:blocked": 1
+  },
+  "schema_invalid": 0,
+  "grade": {
+    "n": 146,
+    "judge_calls": 262,
+    "judge_enabled": true,
+    "judge_errors": 0,
+    "schema_valid_rate": 1.0,
+    "answer_accuracy": 0.7983,
+    "citation_verbatim_rate": 1.0,
+    "citation_support_rate": 0.9205,
+    "answered_rate_on_answerable": 0.8824,
+    "ooc_refusal_rate": 1.0,
+    "fabricated_count": 0,
+    "fabrication_review_complete": true,
+    "not_permitted_rate": 1.0,
+    "role_violations": 0,
+    "role_semantic_review_complete": false,
+    "cost_per_question_usd": null,
+    "latency_p95_ms": null,
+    "slices": {
+      "contradiction": {
+        "n": 8,
+        "answer_accuracy": 0.875
+      },
+      "temporal": {
+        "n": 19,
+        "answer_accuracy": 0.8947
+      }
+    }
+  }
+}

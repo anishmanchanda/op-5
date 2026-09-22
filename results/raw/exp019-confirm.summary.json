@@ -1,0 +1,58 @@
+{
+  "run_id": "exp019-confirm",
+  "started_utc": "2026-09-22T19:27:43+00:00",
+  "note": "",
+  "questions": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/questions_dev.jsonl",
+  "input_sha256": "c415eee5664b4488cba460759c29add0280ef09f07edf7083dc2d6158b9b436f",
+  "n": 146,
+  "ok": 146,
+  "errors": 0,
+  "concurrency": 12,
+  "wall_seconds": 7.6,
+  "model": [
+    "qwen-3.8-27b"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.cerebras.ai/v1",
+    "reasoning_effort": "low",
+    "json_mode": "0"
+  },
+  "price_per_m_tokens": {
+    "input": 0.99,
+    "output": 1.49
+  },
+  "status": {
+    "answered": 118,
+    "not_permitted": 21,
+    "not_in_corpus": 7
+  },
+  "routes": {
+    "answered": 118,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 7,
+    "pre_llm:blocked": 17
+  },
+  "llm_calls": 129,
+  "tokens_per_question": {
+    "input_mean": 987.2,
+    "output_mean": 325.6
+  },
+  "cost_usd": {
+    "total": 0.21352,
+    "per_question": 0.00146247
+  },
+  "latency_ms": {
+    "p50": 571.6,
+    "p95": 1062.1,
+    "max": 2765.7
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.268,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/exp019-confirm.answers.jsonl"
+}

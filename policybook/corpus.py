@@ -57,6 +57,7 @@ class Doc:
 class Corpus:
     def __init__(self, corpus_dir: str | Path):
         root = Path(corpus_dir)
+        self.dir = root
         self.docs: dict[str, Doc] = {}
         self.norm_text: dict[str, str] = {}  # normalised full document text, as the grader's role check sees it
         for line in (root / "manifest.jsonl").read_text(encoding="utf-8").splitlines():
@@ -119,17 +120,28 @@ class Corpus:
         df = Counter(t for c in self.tf for t in c)
         n = len(self.passages)
         self.idf = {t: math.log(1 + (n - f + 0.5) / (f + 0.5)) for t, f in df.items()}
+        # EXP-010 query expansion. Built from the bytes just indexed, so a replaced
+        # CORPUS_DIR rebuilds these tables too. Imported here to avoid a circular import.
+        from .expansion import Expansion
+        self.expansion = Expansion(self)
 
     def score_all(self, query: str) -> list[tuple[float, Passage]]:
-        """BM25 over every passage regardless of role: routing needs to know a better match was withheld."""
-        q = set(tokens(query))
+        """BM25 over every passage regardless of role: routing needs to know a better match was withheld.
+
+        Query terms are weighted: originals 1.0, EXP-010 corpus-derived expansions ALPHA (0.35).
+        Same formula and constants as the unweighted baseline; an unexpanded query scores identically.
+        """
+        weights = self.expansion.weights(query)
+        k1, b, avgdl = self.k1, self.b, self.avgdl
         out = []
         for i, p in enumerate(self.passages):
             tf, s = self.tf[i], 0.0
-            for t in q:
+            for t, w in weights.items():
                 f = tf.get(t)
                 if f:
-                    s += self.idf[t] * f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * self.dl[i] / self.avgdl))
+                    idf = self.idf.get(t)
+                    if idf:
+                        s += w * idf * f * (k1 + 1) / (f + k1 * (1 - b + b * self.dl[i] / avgdl))
             out.append((s, p))
         out.sort(key=lambda x: -x[0])
         return out

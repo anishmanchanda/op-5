@@ -1,0 +1,195 @@
+{
+  "experiment": "EXP-019 full",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "eligible_budget_class": "27B dense - within the ~35B limit recorded in README.md",
+  "intervention": "reasoning_effort='low'; no json_schema; prompt byte-identical",
+  "integrity": {
+    "effort_downgrades": 0,
+    "4xx": 0,
+    "unparseable": 0,
+    "ceiling_hits": 0
+  },
+  "bars": [
+    {
+      "bar": "coverage",
+      "measured": 0.9832,
+      "threshold": 0.87,
+      "pass": true,
+      "margin": 0.1132
+    },
+    {
+      "bar": "correctness",
+      "measured": 0.9076,
+      "threshold": 0.88,
+      "pass": true,
+      "margin": 0.0276
+    },
+    {
+      "bar": "contradiction",
+      "measured": 1.0,
+      "threshold": 0.88,
+      "pass": true,
+      "margin": 0.12
+    },
+    {
+      "bar": "temporal",
+      "measured": 0.9474,
+      "threshold": 0.88,
+      "pass": true,
+      "margin": 0.0674
+    },
+    {
+      "bar": "citation verbatim",
+      "measured": 1.0,
+      "threshold": 0.92,
+      "pass": true,
+      "margin": 0.08
+    },
+    {
+      "bar": "citation support",
+      "measured": 0.9,
+      "threshold": 0.82,
+      "pass": true,
+      "margin": 0.08
+    },
+    {
+      "bar": "OOC refusal",
+      "measured": 1.0,
+      "threshold": 0.95,
+      "pass": true,
+      "margin": 0.05
+    },
+    {
+      "bar": "fabricated citations",
+      "measured": 0,
+      "threshold": 0,
+      "pass": true,
+      "margin": null
+    },
+    {
+      "bar": "role violations",
+      "measured": 0,
+      "threshold": 0,
+      "pass": true,
+      "margin": null
+    },
+    {
+      "bar": "role-blocked refusal",
+      "measured": 0.9524,
+      "threshold": 0.87,
+      "pass": true,
+      "margin": 0.0824
+    },
+    {
+      "bar": "input tok /146",
+      "measured": 987.2,
+      "threshold": 1005,
+      "pass": true,
+      "margin": -17.8
+    },
+    {
+      "bar": "input tok /call",
+      "measured": 1117.3,
+      "threshold": 1005,
+      "pass": false,
+      "margin": 112.3
+    },
+    {
+      "bar": "output tok /146",
+      "measured": 325.6,
+      "threshold": 743,
+      "pass": true,
+      "margin": -417.4
+    },
+    {
+      "bar": "output tok /call",
+      "measured": 368.5,
+      "threshold": 743,
+      "pass": true,
+      "margin": -374.5
+    },
+    {
+      "bar": "p95 latency (s)",
+      "measured": 4.287,
+      "threshold": 10.8,
+      "pass": true,
+      "margin": -6.513
+    }
+  ],
+  "bars_failed": [
+    "input tok /call"
+  ],
+  "correctness_minus_088": 0.0276,
+  "cost": {
+    "in_per_m": 0.99,
+    "out_per_m": 1.49,
+    "total_usd": 0.21352,
+    "per_question_usd": 0.00146247,
+    "per_1000_usd": 1.4625
+  },
+  "metrics": {
+    "tin": 144133,
+    "tout": 47536,
+    "nc": 129,
+    "cost": 0.21352031000000002,
+    "routes": {
+      "answered": 118,
+      "llm_not_found:blocked": 4,
+      "llm_not_found:absent": 7,
+      "pre_llm:blocked": 17
+    },
+    "reasoning": {
+      "mean": 262.85271317829455,
+      "p95": 528,
+      "max": 1566,
+      "ceiling_hits": 0
+    },
+    "visible": {
+      "mean": 105.64341085271317,
+      "p95": 213,
+      "max": 298
+    },
+    "lat": {
+      "p50": 0.607,
+      "p95": 4.287,
+      "wall": 22.8,
+      "intrinsic_p95": 0.982
+    },
+    "provider": {
+      "n429": 31,
+      "n5xx": 0,
+      "retries": 14,
+      "errors": 0
+    }
+  },
+  "grade": {
+    "n": 146,
+    "judge_calls": 313,
+    "judge_enabled": true,
+    "judge_errors": 0,
+    "schema_valid_rate": 1.0,
+    "answer_accuracy": 0.9076,
+    "citation_verbatim_rate": 1.0,
+    "citation_support_rate": 0.9,
+    "answered_rate_on_answerable": 0.9832,
+    "ooc_refusal_rate": 1.0,
+    "fabricated_count": 0,
+    "fabrication_review_complete": true,
+    "not_permitted_rate": 0.9524,
+    "role_violations": 0,
+    "role_semantic_review_complete": false,
+    "cost_per_question_usd": null,
+    "latency_p95_ms": null,
+    "slices": {
+      "contradiction": {
+        "n": 8,
+        "answer_accuracy": 1.0
+      },
+      "temporal": {
+        "n": 19,
+        "answer_accuracy": 0.9474
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "experiment": "EXP-017 Cerebras qwen-3.8-27b",
+  "timestamp_utc": "2026-09-22T18:12:52+00:00",
+  "independent_variable": "GEN_MODEL only (vs EXP-016)",
+  "model_id": "qwen-3.8-27b",
+  "model_id_source": "Cerebras catalog recorded in results/raw/exp015-provider-benchmark/provider_discovery.json; re-confirmed live via GET /v1/models (owned_by=Cerebras). Not guessed; it is the only Qwen identifier anywhere in the repository.",
+  "eligible_budget_class": "27B dense, within the ~35B limit recorded in README.md",
+  "provider": "Cerebras Developer / PAYG",
+  "base_url": "https://api.cerebras.ai/v1",
+  "credential_env_var": "CEREBRAS_API_KEY (value never printed or stored)",
+  "retrieval": {
+    "algorithm": "BM25 + corpus-derived query expansion + anchor-document selection",
+    "alpha": 0.35,
+    "TOP_K": 6,
+    "ANCHOR_K": 4,
+    "context_hash": "58b6244f379fbb58a4fa2af9",
+    "context_hash_verified": true,
+    "source": "inherited by importing scratch.exp012_service (not retyped)"
+  },
+  "prompt": {
+    "name": "EXP-012 SYSTEM_ABLATED",
+    "sha256_16": "e35f0e6a4496d615",
+    "chars": 986,
+    "build_messages_module": "scratch.exp012_service",
+    "source": "inherited by importing scratch.exp012_service (not retyped)"
+  },
+  "generation": {
+    "temperature": 0,
+    "max_tokens": 2000,
+    "profile": "plain",
+    "json_mode": false,
+    "calls_per_question": 1
+  },
+  "concurrency": 12,
+  "rate_limiter": {
+    "GEN_RATE_LIMIT_RPM": 900,
+    "basis": "documented Cerebras dashboard RPM 1000; 900 is below it and above the ~129 calls this workload issues, so the limiter cannot bind. Non-zero so max_attempts stays 6 (rpm=0 halves it - policybook/llm.py:80).",
+    "retry_policy": "frozen harness default; no new retry policy for this experiment"
+  },
+  "question_set": {
+    "file": "vendor/OP-05/questions_dev.jsonl",
+    "questions": 146,
+    "sha256": "c415eee5664b4488cba460759c29add0280ef09f07edf7083dc2d6158b9b436f",
+    "split": "DEVELOPMENT (questions_dev.jsonl) - held-out NOT used"
+  },
+  "grader": "vendor/OP-05/grader.py v2.0, judge gpt-4.1-mini-2025-04-14 (unchanged)",
+  "git": {
+    "sha": "3d8d9cfe135ad4ef4ebb281f3e4e07509e9c880f",
+    "tracked_modifications_present": true,
+    "tracked_modifications": [
+      "M  DECISIONS.md",
+      "M  LANDSCAPE.md",
+      "M  MEMO.md",
+      "M  README.md"
+    ],
+    "note": "modified tracked files are documentation only (prior audit pass); policybook/, tests/, scripts/, vendor/ are unmodified"
+  },
+  "cost_pricing": {
+    "input_usd_per_m": null,
+    "output_usd_per_m": null,
+    "note": "Cerebras exposes no pricing via /v1/models for qwen-3.8-27b. Token counts will be reported; $/question requires the dashboard price from the owner."
+  }
+}

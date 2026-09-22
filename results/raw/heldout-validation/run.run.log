@@ -1,0 +1,58 @@
+{
+  "run_id": "heldout-validation/run",
+  "started_utc": "2026-09-21T11:12:16+00:00",
+  "note": "HELD-OUT validation, frozen EXP-016 config from commit 3d8d9cf, gold withheld",
+  "questions": "vendor/OP-05/questions_heldout.jsonl",
+  "input_sha256": "bd580141775127ebc8fef2aa5f30660ed3bb3913b7100589aa08b9ed765fe737",
+  "n": 272,
+  "ok": 272,
+  "errors": 0,
+  "concurrency": 12,
+  "wall_seconds": 13.0,
+  "model": [
+    "gpt-oss-120b"
+  ],
+  "request_shape": {
+    "profile": "auto",
+    "base_url": "https://api.sambanova.ai/v1",
+    "reasoning_effort": "",
+    "json_mode": ""
+  },
+  "price_per_m_tokens": {
+    "input": 0.35,
+    "output": 0.75
+  },
+  "status": {
+    "answered": 202,
+    "not_permitted": 56,
+    "not_in_corpus": 14
+  },
+  "routes": {
+    "answered": 202,
+    "pre_llm:blocked": 52,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 14
+  },
+  "llm_calls": 220,
+  "tokens_per_question": {
+    "input_mean": 864.9,
+    "output_mean": 218.8
+  },
+  "cost_usd": {
+    "total": 0.126978,
+    "per_question": 0.00046683
+  },
+  "latency_ms": {
+    "p50": 521.6,
+    "p95": 988.2,
+    "max": 2810.5
+  },
+  "index": {
+    "documents": 34,
+    "passages": 391,
+    "index_seconds": 0.019,
+    "index_api_cost_usd": 0.0,
+    "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus"
+  },
+  "answers_path": "results/raw/heldout-validation/run.answers.jsonl"
+}

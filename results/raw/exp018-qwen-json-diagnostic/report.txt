@@ -1,0 +1,44 @@
+EXP-018 — Qwen JSON-format diagnostic | qwen-3.8-27b on cerebras | max_tokens 2000 | ctx 58b6244f379fbb58a4fa2af9
+subset: 15 questions — all 13 EXP-017 unparseable calls + the 2 remaining over-refusals (REG_167, NUM_107)
+
+  metric                              baseline   strict_prompt     json_schema
+  ----------------------------------------------------------------------------
+  questions                                 15              15              15
+  parsed                                     2               9              11
+  UNPARSEABLE                               13               6               4
+  parse rate                            0.1333             0.6          0.7333
+  hit 2000 ceiling                          13               6               4
+  avg output tok                        1774.9          1309.5          1187.8
+  p95 output tok                          2000            2000            2000
+  max output tok                          2000            2000            2000
+  avg input tok                         1193.5          1225.5          1355.5
+  avg latency s                          2.285           1.565           1.547
+  p95 latency s                          3.745           2.462           2.916
+  429s                                       0               0               0
+  5xx                                        0               0               0
+  retries                                    0               0               0
+  errors                                     0               0               0
+  evidence IDs out of range                  0               0               0
+  parsed but 0 citations                     2               2               2
+  avg answer chars                         9.0           250.8           222.9
+
+  status distribution         {None: 13, 'not_found': 2}{'answered': 7, None: 6, 'not_found': 2}{'answered': 9, None: 4, 'not_found': 2}
+
+PER-QUESTION: did the previously-unparseable become parseable?
+  question                             A           B           C   expected
+  CON_036                      UNPARSED*      parsed      parsed   answered
+  NUM_009                      UNPARSED*   UNPARSED*   UNPARSED*   answered
+  NUM_114                      UNPARSED*   UNPARSED*   UNPARSED*   answered
+  NUM_132                      UNPARSED*   UNPARSED*      parsed   answered
+  REG_086                      UNPARSED*   UNPARSED*      parsed   answered
+  REG_130                      UNPARSED*      parsed      parsed   answered
+  REG_134                      UNPARSED*   UNPARSED*   UNPARSED*   answered
+  REG_142                      UNPARSED*      parsed      parsed   answered
+  REG_154                      UNPARSED*      parsed      parsed   answered
+  REG_173                      UNPARSED*   UNPARSED*      parsed   answered
+  REG_186                      UNPARSED*      parsed   UNPARSED*   answered
+  TMP_008                      UNPARSED*      parsed      parsed   answered
+  TMP_013                      UNPARSED*      parsed      parsed   not_permitted
+  REG_167                         parsed      parsed      parsed   answered
+  NUM_107                         parsed      parsed      parsed   answered
+   (* = output hit the 2000-token ceiling)

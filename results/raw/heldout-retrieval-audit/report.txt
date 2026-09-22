@@ -1,0 +1,200 @@
+========================================================================================================
+RETRIEVAL DISTRIBUTION AUDIT — dev (146) vs held-out (272)
+frozen retrieval verified: context hash 58b6244f379fbb58a4fa2af9   config {'TOP_K': 6, 'ANCHOR_K': 4, 'alpha': 0.35, 'retriever': 'BM25 + corpus-derived query expansion + anchor selection'}
+========================================================================================================
+
+Composition (a confound to keep in view):
+  dev roles      {'ops': 32, 'public': 54, 'legal': 60}
+  held-out roles {'ops': 102, 'public': 88, 'legal': 82}
+  dev 146 = 119 gold-bearing + 27 labelled OOC/role-blocked. Held-out composition UNKNOWN.
+
+signal                            set              p25       p50       p75       p90       p95      mean
+--------------------------------------------------------------------------------------------------------
+1. top-1 BM25 score               dev          21.3082   28.2645   37.4422   44.4098   50.0865   29.5331
+                                  held-out     17.5155   27.8405   35.6812   46.1595   53.9036   28.8082
+                                  dev-119      24.9426   31.7952   39.2792   45.3321   51.5687    33.118
+
+2. top-6 BM25 score               dev           11.362   14.4372   18.2885   23.2756   27.9367   15.3954
+                                  held-out     10.6327   14.0243    17.358   21.8517   25.9949   14.5881
+                                  dev-119      12.9233   15.7676   19.2649   24.4738   29.0836   16.8284
+
+3. rank-7 score                   dev          10.7673   14.0377   17.4489   21.7233   26.2472   14.5499
+                                  held-out     10.1985   13.0718    16.527   19.6835   24.2825    13.839
+                                  dev-119      12.2241   15.1226   17.9508   23.4119   26.5979   15.8652
+
+4. gap rank6-rank7 (abs)          dev           0.1808    0.5437    1.2828    1.8551    2.4825    0.8456
+                                  held-out      0.1878    0.4409    0.8963    1.8418    2.4186    0.7491
+                                  dev-119       0.2436    0.7234     1.427    2.1074    2.9846    0.9633
+
+4b. gap / top1 (normalised)       dev           0.0072    0.0188    0.0402    0.0672    0.0791    0.0286
+                                  held-out      0.0072    0.0178    0.0343    0.0584    0.0824    0.0263
+                                  dev-119       0.0078    0.0234    0.0465     0.071    0.0902    0.0307
+
+5. distinct docs, flat top-6      dev                1         2         3         4         5    2.1712
+                                  held-out           1         2         3         4         5    2.3493
+                                  dev-119            1         2         3         3         4    1.9076
+
+5b. distinct docs, selected ctx   dev                1         2         3         3         3     1.911
+                                  held-out           1         2         3         3         3    1.9669
+                                  dev-119            1         2         2         3         3    1.7563
+
+6. distinct docs, top-20          dev                2         5         7         9        10    4.9795
+                                  held-out           3         6         7         9        11    5.5294
+                                  dev-119            2         4         7         8         9    4.5126
+
+7. anchor passages in context     dev                4         5         6         6         6    4.7603
+                                  held-out           4         5         6         6         6    4.8162
+                                  dev-119            4         5         6         6         6    5.0168
+
+8a. top1 / sum(top-20)            dev           0.0798    0.1018    0.1187    0.1541    0.1802    0.1073
+                                  held-out      0.0801    0.0949     0.121    0.1543    0.1764    0.1061
+                                  dev-119       0.0876    0.1049    0.1241    0.1547    0.1824    0.1098
+
+8b. top-doc mass in top-20        dev           0.3611    0.6185    0.9121       1.0       1.0      0.61
+                                  held-out      0.3448    0.5791    0.8225    0.9623       1.0    0.5823
+                                  dev-119       0.4305    0.7279     0.928       1.0       1.0    0.6748
+
+9. query length (tokens)          dev               13        16        19        26        29   16.8767
+                                  held-out          13        16        20        24        28   16.9926
+                                  dev-119           13        16        19        26        29   17.2857
+
+9b. expanded query terms          dev               21        27        32        40        44   26.6575
+                                  held-out          21        27        34        39        41   27.3676
+                                  dev-119           22        27        32        40        44   27.3697
+
+   visible passages after filters dev              255       318       371       375       391  317.8836
+                                  held-out         252       318       371       374       375  314.6654
+                                  dev-119          256       322       371       374       375  324.9916
+
+10. ANCHOR DOMINANCE — how many of the 6 context slots the top document supplies
+  passages from anchor doc             0     1     2     3     4     5     6    >=4 rate
+  dev                                 0%    5%    1%    1%   38%   14%   40%       92.5%
+  held-out                            0%    3%    1%    1%   41%   17%   38%       95.6%
+  dev-119                             0%    3%    2%    2%   29%   17%   49%       94.1%
+
+CONTEXT SIZE (must be 6 for every question, or retrieval is starved)
+  dev       {'6': 146}
+  held-out  {'6': 272}
+
+GOLD-BASED (DEV ONLY — held-out gold is withheld; nothing is estimated for it)
+  questions with gold      119
+  recall@6  (flat)         0.9496
+  recall@12 (flat)         0.9664
+  recall@20 (flat)         0.9832
+  recall in selected ctx   0.958   <- the production-relevant one
+  gold at rank 1           81 / 119
+  gold rank distribution   {'n': 119, 'mean': 2.3277, 'p25': 1, 'p50': 1, 'p75': 2, 'p90': 4, 'p95': 9, 'min': 1, 'max': 31}
+
+LARGEST DISTRIBUTION SHIFTS (held-out vs dev), ranked by |Δp50| / dev IQR
+  6. distinct docs, top-20           dev p50         5  held p50         6   shift  0.20 x IQR
+  8a. top1 / sum(top-20)             dev p50    0.1018  held p50    0.0949   shift  0.18 x IQR
+  3. rank-7 score                    dev p50   14.0377  held p50   13.0718   shift  0.14 x IQR
+  4. gap rank6-rank7 (abs)           dev p50    0.5437  held p50    0.4409   shift  0.09 x IQR
+  8b. top-doc mass in top-20         dev p50    0.6185  held p50    0.5791   shift  0.07 x IQR
+  2. top-6 BM25 score                dev p50   14.4372  held p50   14.0243   shift  0.06 x IQR
+  4b. gap / top1 (normalised)        dev p50    0.0188  held p50    0.0178   shift  0.03 x IQR
+  1. top-1 BM25 score                dev p50   28.2645  held p50   27.8405   shift  0.03 x IQR
+     visible passages after filters  dev p50       318  held p50       318   shift  0.00 x IQR
+  9. query length (tokens)           dev p50        16  held p50        16   shift  0.00 x IQR
+  9b. expanded query terms           dev p50        27  held p50        27   shift  0.00 x IQR
+  5. distinct docs, flat top-6       dev p50         2  held p50         2   shift  0.00 x IQR
+  5b. distinct docs, selected ctx    dev p50         2  held p50         2   shift  0.00 x IQR
+  7. anchor passages in context      dev p50         5  held p50         5   shift  0.00 x IQR
+
+HELD-OUT QUESTIONS WITH WEAK OR AMBIGUOUS TOP-6
+  thresholds taken from DEV's own 10th percentile: top1 < 13.880, normalised gap < 0.0023
+  weak absolute top-1 signal : held-out  43/272 = 15.8%   | dev  14/146 =  9.6%
+  flat top-6/7 boundary tight: held-out  20/272 =  7.4%   | dev  13/146 =  8.9%
+  fragmented context (>=5 docs in 6): held-out   1/272 =  0.4%  | dev   3/146 =  2.1%
+  BOTH weak top-1 AND tight boundary: held-out 3
+
+  the 15 weakest held-out questions by top-1 score:
+    internal-001   role=public top1=  6.483 gap_rel= 0.021 docs_in_ctx=3 anchor=4
+    internal-005   role=public top1=  7.435 gap_rel= 0.020 docs_in_ctx=3 anchor=4
+    ooc-005        role=legal  top1=  8.302 gap_rel= 0.067 docs_in_ctx=3 anchor=4
+    internal-007   role=public top1=  8.654 gap_rel= 0.017 docs_in_ctx=3 anchor=4
+    indiafinbench_NUM_106 role=public top1=  8.705 gap_rel= 0.043 docs_in_ctx=3 anchor=4
+    indiafinbench_CON_076 role=ops    top1=  8.857 gap_rel= 0.018 docs_in_ctx=3 anchor=4
+    ooc-012        role=legal  top1=  9.023 gap_rel= 0.004 docs_in_ctx=3 anchor=4
+    internal-000   role=public top1=  9.351 gap_rel= 0.020 docs_in_ctx=3 anchor=4
+    indiafinbench_REG_193 role=public top1=  9.760 gap_rel= 0.000 docs_in_ctx=3 anchor=4
+    indiafinbench_TMP_048 role=public top1=  9.943 gap_rel= 0.047 docs_in_ctx=3 anchor=4
+    indiafinbench_TMP_084 role=public top1= 10.066 gap_rel= 0.005 docs_in_ctx=3 anchor=4
+    ooc-007        role=legal  top1= 10.384 gap_rel= 0.031 docs_in_ctx=3 anchor=4
+    indiafinbench_TMP_085 role=public top1= 10.389 gap_rel= 0.006 docs_in_ctx=3 anchor=4
+    indiafinbench_REG_125 role=public top1= 10.435 gap_rel= 0.030 docs_in_ctx=2 anchor=4
+    internal-002   role=public top1= 10.616 gap_rel= 0.013 docs_in_ctx=3 anchor=3
+
+  the 10 held-out questions with the tightest 6/7 boundary (most arbitrary cut):
+    indiafinbench_REG_193 role=public top1=  9.760 gap_rel=0.0000 rank6=  7.161 rank7=  7.161
+    indiafinbench_REG_059 role=public top1= 34.735 gap_rel=0.0000 rank6= 14.838 rank7= 14.838
+    indiafinbench_REG_126 role=public top1= 11.550 gap_rel=0.0003 rank6=  9.278 rank7=  9.275
+    ooc-003        role=legal  top1= 12.812 gap_rel=0.0003 rank6=  7.919 rank7=  7.915
+    indiafinbench_NUM_133 role=ops    top1= 13.367 gap_rel=0.0005 rank6= 11.338 rank7= 11.332
+    indiafinbench_NUM_001 role=ops    top1= 35.466 gap_rel=0.0005 rank6= 19.143 rank7= 19.125
+    indiafinbench_NUM_072 role=public top1= 36.024 gap_rel=0.0006 rank6= 29.809 rank7= 29.788
+    indiafinbench_REG_199 role=legal  top1= 40.449 gap_rel=0.0006 rank6= 14.406 rank7= 14.382
+    indiafinbench_REG_088 role=public top1= 44.938 gap_rel=0.0006 rank6= 18.123 rank7= 18.096
+    indiafinbench_TMP_053 role=legal  top1= 34.075 gap_rel=0.0007 rank6= 17.627 rank7= 17.605
+{
+  "thresholds": {
+    "weak_top1_dev_p10": 13.8805,
+    "tight_gap_dev_p10": 0.0025
+  },
+  "weak_top1_by_role": {
+    "public": {
+      "dev_n": 54,
+      "dev_weak_pct": 20.4,
+      "held_n": 88,
+      "held_weak_pct": 31.8
+    },
+    "ops": {
+      "dev_n": 32,
+      "dev_weak_pct": 0.0,
+      "held_n": 102,
+      "held_weak_pct": 7.8
+    },
+    "legal": {
+      "dev_n": 60,
+      "dev_weak_pct": 5.0,
+      "held_n": 82,
+      "held_weak_pct": 8.5
+    }
+  },
+  "diagnostic_value_on_dev": {
+    "weak_top1_among_119_answerable": 0,
+    "note_weak_top1": "ZERO answerable dev questions have weak top-1; it is the signature of OOC/role-blocked",
+    "top1_median_by_expected_status": {
+      "answered": 31.795,
+      "not_in_corpus": 13.88,
+      "not_permitted": 13.253
+    },
+    "weak_rate_by_expected_status": {
+      "answered": 0.0,
+      "not_in_corpus": 50.0,
+      "not_permitted": 52.4
+    },
+    "tight_gap_recall_selected": 0.7778,
+    "loose_gap_recall_selected": 0.9727,
+    "tight_gap_n": 9,
+    "loose_gap_n": 110
+  },
+  "composition": {
+    "dev_labelled_non_answerable_pct": 18.5,
+    "dev_observed_non_answered_pct": 19.2,
+    "held_observed_non_answered_pct": 25.7,
+    "held_labelled_non_answerable_pct": null,
+    "note": "held-out composition is UNKNOWN (gold withheld); observed non-answered rate is the system's own output, not a label"
+  },
+  "role_standardised": {
+    "expected_from_dev_rates": 22.0,
+    "expected_pct": 8.1,
+    "observed": 43,
+    "observed_pct": 15.8,
+    "residual_pp": 7.7
+  },
+  "tight_gap_rates": {
+    "dev_pct": 9.6,
+    "held_pct": 8.1
+  }
+}

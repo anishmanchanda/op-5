@@ -5,6 +5,11 @@ reason for each. Scoped to OP-05: 391 immutable passages across 34 documents, a 
 citation bar, zero-tolerance access control, and a 1,005-input-token budget. Several techniques that
 are standard in general RAG are wrong *here* for reasons specific to those constraints.
 
+**Scope note.** This document was written at the `dev-002` baseline and covers EXP-001…EXP-007. The
+techniques and verdicts below remain accurate; three entries were **revisited by later experiments**
+and carry an *"Update"* line — query transformation, reranking and LLM generation. `EXPERIMENT_LOG.md`
+is authoritative for EXP-008…EXP-016.
+
 The decisive structural fact, established in EXP-005: **the correct document is already ranked first
 in 100% of our retrieval failures.** Everything below is judged against that, because most retrieval
 literature optimises finding the right *document*, and that is not our problem.
@@ -65,6 +70,12 @@ selected vs baseline's 126).
 **Not adopted.** It has not been run through the generation model, and EXP-004 showed evidence
 reaching the context does not guarantee a correct answer. No correctness claim is made for it.
 
+**Update (EXP-010): superseded as a candidate.** Query expansion reached the *same* 0.9580 recall with
+no ONNX dependency and better generation-gold preservation, so the cross-encoder was never promoted.
+EXP-010's end-to-end run then showed the wider lesson: recall +0.0420 converted to correctness
+**+0.0168**, and **all four regressions kept their gold passage in context**. Retrieval had stopped
+being the binding constraint.
+
 ## Hybrid retrieval (sparse + dense fusion) — **deferred**
 
 Reciprocal-rank fusion over BM25 and embeddings is the usual production answer.
@@ -82,6 +93,13 @@ Dropped on two grounds. **Cost:** each variant means another LLM call per questi
 latency already fails its bar by ~5×. **Fit:** rewriting helps when the query is underspecified,
 but these questions are precise and often already name the instrument; the gap is passage selection
 *within* a correctly identified document.
+
+**Update (EXP-010): a deterministic variant was later built and carried forward.** The rejection
+above is of *LLM-based* rewriting; it still stands. Corpus-derived **query expansion** — morphology
+classes, number-word ↔ digit normalisation, facet intent vocabulary, weighted into BM25 at α=0.35 —
+adds **zero** LLM calls and no dependency. It reached retrieval recall **0.9160 → 0.9580**, matching
+EXP-007's cross-encoder, losing no gold at the chosen α, and preserving 8/8 generation golds where
+EXP-007 preserved 7/8. It is part of the best measured configuration but is **not in `policybook/`**.
 
 ## Structured / metadata-aware retrieval — **tested, rejected**
 
@@ -150,9 +168,24 @@ without lexical overlap, which no deterministic check can catch.
 (31B ≤ ~35B) with a public price. `gpt-oss-120b` was cheaper but 117B total parameters would have put
 the budget-class judgement in a reviewer's hands.
 
+**Update (EXP-013/016): `gpt-oss-120b` was later benchmarked, and the risk flagged above is now the
+submission's principal blocker.** On quality it is the best model measured — correctness **0.8908**
+(replicated 0.8992), and it moved the numerical class **16/26 → 22/26** *with no arithmetic
+instruction in the prompt*, after three prompt arms failed to move it. On Cerebras it also clears the
+latency bar (p95 1.61 s). **But the eligibility judgement this section anticipated has not been
+resolved:** `MODELS.md` is absent from this repository, `README.md` records a "~35B limit", and
+`gpt-oss-120b` is 117B total (~5.1B active, MoE). The concern recorded here in advance was correct,
+and it is still open. See `DECISIONS.md` D-15.
+
 Deliberately **one generation call per question**. No verifier pass, no self-consistency, no
 chain-of-thought field, no agentic loop. Each would multiply an already-failing latency figure and
 blur cost attribution.
+
+**Update (EXP-011/012): prompt work continued, then stopped on a measurement.** Three arms scored
+0.8403 / 0.7899 / 0.8487. The best gained **exactly the ±0.0084 judge-noise floor** over the stock
+prompt while rewriting 115 of 146 answers, so prompt work was stopped rather than continued. EXP-011
+also measured that exposing `AS_OF` to the model collapses the temporal slice 1.0000 → 0.6842,
+converting a design hypothesis into evidence.
 
 **Prompt engineering for completeness (EXP-004): rejected.** Correctness −0.0252, coverage −0.0168,
 temporal slice broke 1.00 → 0.9474 — 7 regressions against 3 genuine fixes, one of which turned an
@@ -177,10 +210,22 @@ complete" instruction also makes a 31B model refuse more.
 | Completeness prompting | rejected | correctness −0.0252 (EXP-004) |
 | Raising k | rejected | over budget on 119/119 (EXP-005) |
 | Full cross-encoder reranking | rejected | recall 0.916 → 0.908 (EXP-006) |
-| Protected-head fusion | **pending** | recall 0.916 → 0.958 offline; unproven end to end (EXP-007) |
-| Embeddings / hybrid / query rewriting | deferred, never built | targets a failure mode we do not have |
+| Protected-head fusion | superseded (EXP-010) | same 0.958 recall reached without the dependency |
+| Embeddings / hybrid | deferred, never built | targets a failure mode we do not have |
+| LLM-based query rewriting | rejected | extra call per question; latency already failing |
+| **Corpus-derived query expansion** | **SHIPPED (EXP-010)** | recall 0.916 → **0.958**, zero extra calls |
+| **EXP-012 ablated prompt** | **SHIPPED** | citation support 0.9695; prompt work then stopped at the noise floor |
+| `gpt-oss-120b` | **INELIGIBLE** (117B vs MODELS.md ~35B) | reference only; proved provider, not model, was the latency bottleneck |
+| **Cerebras as provider** | **SHIPPED** | e2e p95 55.78 s → **1.062 s**; capacity, not model speed |
+| **`qwen-3.8-27b` + `reasoning_effort=low`** | **SHIPPED (EXP-019)** | 27B, eligible; correctness **0.9076**; fixes reasoning-budget exhaustion at zero input-token cost |
+| Native `json_schema` output | rejected | fixed parsing but +162 input tok/call → 1141/question vs a ≤1005 bar |
 | Re-chunking | excluded | citable unit is fixed; would break contradiction questions |
 
 The pattern across six experiments: the interventions that worked were the ones aimed at a measured
 failure mode, and the ones that failed were the ones a general RAG playbook would have recommended
 first.
+
+**Across all sixteen, the pattern extends:** the remaining gap was not in the retrieval stack at all.
+Prompting moved one net question; changing the *model* fixed the arithmetic class; changing the
+*provider* fixed latency. Neither of the last two was a code change — and neither has been adopted
+into `policybook/`.

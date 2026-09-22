@@ -1,0 +1,775 @@
+INFO:     Started server process [26367]
+INFO:     Waiting for application startup.
+{"event": "index_ready", "corpus_dir": "/Users/anishmanchanda/Documents/Github/op-5/vendor/OP-05/corpus", "documents": 34, "passages": 391, "index_seconds": 0.019, "index_api_cost_usd": 0.0}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8093 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58049 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58050 - "GET /healthz HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_189", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.2}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_048", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 0.8}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_112", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.4}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_119", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.3}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_028", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_state_government_securities_072#s85285"], "latency_ms": 466.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 897, "output_tokens": 145, "reasoning_tokens": 111, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_056", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s43777"], "latency_ms": 477.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1025, "output_tokens": 136, "reasoning_tokens": 96, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_057", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s19145"], "latency_ms": 524.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1043, "output_tokens": 216, "reasoning_tokens": 158, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_060", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s03392"], "latency_ms": 552.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1026, "output_tokens": 281, "reasoning_tokens": 201, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_033", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s66800"], "latency_ms": 548.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 961, "output_tokens": 285, "reasoning_tokens": 197, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_037", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s32618", "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s95959"], "latency_ms": 563.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 988, "output_tokens": 299, "reasoning_tokens": 225, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_002", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s10196"], "latency_ms": 839.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 871, "output_tokens": 205, "reasoning_tokens": 171, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_036", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s09083"], "latency_ms": 857.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 927, "output_tokens": 243, "reasoning_tokens": 184, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_005", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s01180"], "latency_ms": 504.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1086, "output_tokens": 309, "reasoning_tokens": 274, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_091", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142"], "latency_ms": 456.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1015, "output_tokens": 193, "reasoning_tokens": 163, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_179", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s31067"], "latency_ms": 426.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 917, "output_tokens": 193, "reasoning_tokens": 123, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_067", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s56198"], "latency_ms": 512.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1085, "output_tokens": 319, "reasoning_tokens": 252, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_082", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.6}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_036", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s87045"], "latency_ms": 1010.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 846, "output_tokens": 455, "reasoning_tokens": 397, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_043", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s85497"], "latency_ms": 445.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 944, "output_tokens": 241, "reasoning_tokens": 186, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_138", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_134", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s75601", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s18810"], "latency_ms": 1045.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1145, "output_tokens": 518, "reasoning_tokens": 401, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_146", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s23208", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s32939"], "latency_ms": 485.7, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1358, "output_tokens": 289, "reasoning_tokens": 220, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_081", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s32618", "RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s95959"], "latency_ms": 516.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 978, "output_tokens": 208, "reasoning_tokens": 167, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_057", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s48755", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s15394"], "latency_ms": 642.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1365, "output_tokens": 304, "reasoning_tokens": 207, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_074", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 552.1, "input_tokens": 1060, "output_tokens": 310, "reasoning_tokens": 279, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_083", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_research_analyst_070#s57767"], "latency_ms": 535.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 869, "output_tokens": 197, "reasoning_tokens": 146, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_092", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s38749", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s19340"], "latency_ms": 497.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1178, "output_tokens": 358, "reasoning_tokens": 301, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_150", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 565.3, "input_tokens": 1090, "output_tokens": 191, "reasoning_tokens": 160, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_126", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s26074"], "latency_ms": 757.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1000, "output_tokens": 460, "reasoning_tokens": 381, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_013", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_163", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s10438"], "latency_ms": 660.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1070, "output_tokens": 250, "reasoning_tokens": 190, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_008", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.5}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_049", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 1683.8, "input_tokens": 1080, "output_tokens": 169, "reasoning_tokens": 138, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_004", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s71350"], "latency_ms": 1683.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 911, "output_tokens": 328, "reasoning_tokens": 302, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_093", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s35496"], "latency_ms": 1440.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 857, "output_tokens": 209, "reasoning_tokens": 163, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_011", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s85136", "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s55879"], "latency_ms": 509.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 921, "output_tokens": 158, "reasoning_tokens": 120, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_048", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s06187", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s57196"], "latency_ms": 517.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1111, "output_tokens": 169, "reasoning_tokens": 104, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_125", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s72029"], "latency_ms": 514.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1003, "output_tokens": 173, "reasoning_tokens": 112, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_016", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s86027"], "latency_ms": 464.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1117, "output_tokens": 184, "reasoning_tokens": 149, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_054", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s66732", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s19355"], "latency_ms": 458.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1046, "output_tokens": 153, "reasoning_tokens": 113, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_199", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s79413"], "latency_ms": 476.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1087, "output_tokens": 249, "reasoning_tokens": 154, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_088", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.6}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_078", "role": "public", "as_of": "2025-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_012", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s34040"], "latency_ms": 448.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 998, "output_tokens": 238, "reasoning_tokens": 175, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_017", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s75197"], "latency_ms": 535.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1124, "output_tokens": 224, "reasoning_tokens": 174, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_001", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s07107", "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s79620"], "latency_ms": 491.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1118, "output_tokens": 162, "reasoning_tokens": 122, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_072", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s29347"], "latency_ms": 627.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1186, "output_tokens": 399, "reasoning_tokens": 278, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_015", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s65114", "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s15291"], "latency_ms": 579.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1120, "output_tokens": 318, "reasoning_tokens": 257, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-002", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.2}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_101", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s98076"], "latency_ms": 510.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 985, "output_tokens": 167, "reasoning_tokens": 110, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_012", "role": "ops", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 510.1, "input_tokens": 989, "output_tokens": 176, "reasoning_tokens": 145, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-005", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 513.7, "input_tokens": 967, "output_tokens": 160, "reasoning_tokens": 129, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_157", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s95313"], "latency_ms": 520.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 983, "output_tokens": 162, "reasoning_tokens": 106, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_003", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.6}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_073", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s25383"], "latency_ms": 576.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 948, "output_tokens": 369, "reasoning_tokens": 273, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_061", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s72998"], "latency_ms": 571.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1081, "output_tokens": 277, "reasoning_tokens": 174, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_076", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s41491", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s88637"], "latency_ms": 436.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1043, "output_tokens": 249, "reasoning_tokens": 179, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-003", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 440.4, "input_tokens": 990, "output_tokens": 127, "reasoning_tokens": 96, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-012", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 599.6, "input_tokens": 1028, "output_tokens": 155, "reasoning_tokens": 124, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_045", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s16617"], "latency_ms": 560.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1398, "output_tokens": 255, "reasoning_tokens": 184, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_006", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s55879", "SEBI_2015_securities_and_exchange_board_of_india_listing_obligati_067#s85136"], "latency_ms": 575.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1035, "output_tokens": 207, "reasoning_tokens": 181, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_068", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s79874"], "latency_ms": 520.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 918, "output_tokens": 138, "reasoning_tokens": 103, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_081", "role": "public", "as_of": "2026-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2021_securities_and_exchange_board_of_india_delisting_of_equ_055#s61437"], "latency_ms": 565.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1006, "output_tokens": 157, "reasoning_tokens": 90, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_002", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s57383"], "latency_ms": 569.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 833, "output_tokens": 265, "reasoning_tokens": 228, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_108", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s61473"], "latency_ms": 504.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 982, "output_tokens": 159, "reasoning_tokens": 103, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_035", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s15493"], "latency_ms": 503.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 869, "output_tokens": 168, "reasoning_tokens": 115, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_069", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s36102"], "latency_ms": 578.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1395, "output_tokens": 241, "reasoning_tokens": 203, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_196", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_081", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 534.7, "input_tokens": 1034, "output_tokens": 363, "reasoning_tokens": 332, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_064", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s27188", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s70862"], "latency_ms": 513.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1016, "output_tokens": 318, "reasoning_tokens": 236, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_086", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s35911", "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s85715"], "latency_ms": 580.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 966, "output_tokens": 406, "reasoning_tokens": 307, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_088", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s88303"], "latency_ms": 1297.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1115, "output_tokens": 206, "reasoning_tokens": 168, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_160", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s63103", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s27188"], "latency_ms": 1370.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1117, "output_tokens": 408, "reasoning_tokens": 307, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_202", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s76761"], "latency_ms": 459.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1147, "output_tokens": 334, "reasoning_tokens": 175, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_139", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s02099"], "latency_ms": 456.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1308, "output_tokens": 147, "reasoning_tokens": 91, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_158", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s34249", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s71882"], "latency_ms": 469.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 973, "output_tokens": 257, "reasoning_tokens": 164, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_060", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s45069", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s02210"], "latency_ms": 491.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1087, "output_tokens": 226, "reasoning_tokens": 157, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_192", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_067", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s25383", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s24396"], "latency_ms": 538.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 937, "output_tokens": 347, "reasoning_tokens": 272, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_001", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s07107", "SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s79620"], "latency_ms": 531.5, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1177, "output_tokens": 239, "reasoning_tokens": 199, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_198", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.7}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_122", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s27188", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s70862"], "latency_ms": 640.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1133, "output_tokens": 428, "reasoning_tokens": 345, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_031", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s86786"], "latency_ms": 680.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1036, "output_tokens": 296, "reasoning_tokens": 186, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_087", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s50155"], "latency_ms": 573.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1083, "output_tokens": 329, "reasoning_tokens": 192, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-001", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.2}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_084", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.2}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_047", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s04764"], "latency_ms": 507.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 993, "output_tokens": 182, "reasoning_tokens": 121, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_115", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82091"], "latency_ms": 788.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1078, "output_tokens": 206, "reasoning_tokens": 163, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_020", "role": "legal", "as_of": "2026-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2021_securities_and_exchange_board_of_india_issue_and_listin_056#s12535"], "latency_ms": 505.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 942, "output_tokens": 193, "reasoning_tokens": 157, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_131", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s33899"], "latency_ms": 533.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1256, "output_tokens": 209, "reasoning_tokens": 150, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_042", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s48753"], "latency_ms": 487.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 983, "output_tokens": 153, "reasoning_tokens": 114, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_117", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.4}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_035", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s76587"], "latency_ms": 447.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 899, "output_tokens": 243, "reasoning_tokens": 180, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_120", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s74078"], "latency_ms": 520.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 968, "output_tokens": 224, "reasoning_tokens": 177, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_175", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s79100", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s16304"], "latency_ms": 616.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1161, "output_tokens": 469, "reasoning_tokens": 353, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_005", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s95999"], "latency_ms": 401.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1116, "output_tokens": 185, "reasoning_tokens": 148, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_073", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.0}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_102", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.0}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_190", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_125", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_195", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-004", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 438.6, "input_tokens": 1359, "output_tokens": 184, "reasoning_tokens": 153, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_143", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s52053"], "latency_ms": 1092.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1280, "output_tokens": 276, "reasoning_tokens": 217, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_130", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s31932"], "latency_ms": 508.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1089, "output_tokens": 356, "reasoning_tokens": 288, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_113", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 4.7}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-013", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 406.1, "input_tokens": 1060, "output_tokens": 126, "reasoning_tokens": 95, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_094", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s10547", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s22462"], "latency_ms": 512.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1077, "output_tokens": 197, "reasoning_tokens": 154, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_071", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s03820"], "latency_ms": 508.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 856, "output_tokens": 256, "reasoning_tokens": 185, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "ooc-007", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 401.0, "input_tokens": 1054, "output_tokens": 90, "reasoning_tokens": 59, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_077", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s23719", "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s64290"], "latency_ms": 514.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 973, "output_tokens": 179, "reasoning_tokens": 141, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_041", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s38259"], "latency_ms": 552.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 867, "output_tokens": 360, "reasoning_tokens": 295, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_088", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s50692", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s40334"], "latency_ms": 463.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 968, "output_tokens": 163, "reasoning_tokens": 120, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_025", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_depositories_and_062#s08244"], "latency_ms": 528.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1057, "output_tokens": 218, "reasoning_tokens": 173, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_055", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s72338", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s12286"], "latency_ms": 554.7, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1162, "output_tokens": 402, "reasoning_tokens": 316, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_100", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s74405"], "latency_ms": 599.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1096, "output_tokens": 206, "reasoning_tokens": 161, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_073", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s86878"], "latency_ms": 625.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1327, "output_tokens": 397, "reasoning_tokens": 327, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_068", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s07228", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s80271"], "latency_ms": 951.7, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1264, "output_tokens": 581, "reasoning_tokens": 406, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_010", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s47427", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s88837"], "latency_ms": 507.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 930, "output_tokens": 264, "reasoning_tokens": 192, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_092", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s26368", "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s63993"], "latency_ms": 514.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 960, "output_tokens": 239, "reasoning_tokens": 184, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_155", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s47427", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s79626"], "latency_ms": 508.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1030, "output_tokens": 310, "reasoning_tokens": 193, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_032", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s25842", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s62841"], "latency_ms": 520.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 985, "output_tokens": 275, "reasoning_tokens": 224, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_051", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s42879"], "latency_ms": 671.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1183, "output_tokens": 400, "reasoning_tokens": 286, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_054", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s15394"], "latency_ms": 526.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1062, "output_tokens": 233, "reasoning_tokens": 166, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_137", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_014", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.5}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_082", "role": "public", "as_of": "2025-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_065", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s45069", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s02210"], "latency_ms": 557.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1141, "output_tokens": 207, "reasoning_tokens": 165, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_141", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59985"], "latency_ms": 506.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1342, "output_tokens": 333, "reasoning_tokens": 259, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_085", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_170", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s12698"], "latency_ms": 582.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 982, "output_tokens": 392, "reasoning_tokens": 293, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_162", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s32874"], "latency_ms": 605.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1059, "output_tokens": 410, "reasoning_tokens": 320, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_071", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s41491", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s88637"], "latency_ms": 613.0, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1100, "output_tokens": 234, "reasoning_tokens": 156, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_039", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s75571", "RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142"], "latency_ms": 521.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1023, "output_tokens": 275, "reasoning_tokens": 208, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_056", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s72998"], "latency_ms": 516.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1097, "output_tokens": 314, "reasoning_tokens": 244, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_106", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_185", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_053", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s07714"], "latency_ms": 570.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 964, "output_tokens": 257, "reasoning_tokens": 173, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_107", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s12701"], "latency_ms": 552.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 970, "output_tokens": 407, "reasoning_tokens": 330, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_065", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s07228", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s80271"], "latency_ms": 527.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1310, "output_tokens": 349, "reasoning_tokens": 263, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-000", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.3}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_006", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s85923"], "latency_ms": 530.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1122, "output_tokens": 255, "reasoning_tokens": 206, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_123", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s28640"], "latency_ms": 499.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1077, "output_tokens": 152, "reasoning_tokens": 103, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_144", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s97113"], "latency_ms": 857.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1306, "output_tokens": 248, "reasoning_tokens": 165, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_046", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s92606", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s95045"], "latency_ms": 837.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1043, "output_tokens": 219, "reasoning_tokens": 171, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_066", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s66306", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s47029"], "latency_ms": 504.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 940, "output_tokens": 283, "reasoning_tokens": 188, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_149", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s81431"], "latency_ms": 519.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 936, "output_tokens": 201, "reasoning_tokens": 123, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_103", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s59930"], "latency_ms": 512.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1034, "output_tokens": 257, "reasoning_tokens": 188, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_126", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.9}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_193", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.0}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_090", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s05890", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s82838"], "latency_ms": 501.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1038, "output_tokens": 212, "reasoning_tokens": 172, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_001", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s40896"], "latency_ms": 601.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1291, "output_tokens": 445, "reasoning_tokens": 368, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_123", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s12698"], "latency_ms": 512.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 986, "output_tokens": 322, "reasoning_tokens": 239, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_076", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.6}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_057", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s40568"], "latency_ms": 608.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1507, "output_tokens": 547, "reasoning_tokens": 449, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-001", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 426.7, "input_tokens": 1427, "output_tokens": 163, "reasoning_tokens": 132, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_075", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s86937"], "latency_ms": 596.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 938, "output_tokens": 204, "reasoning_tokens": 134, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-010", "role": "ops", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["HARBOUR_internal_servicing_policy#s00007"], "latency_ms": 570.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1218, "output_tokens": 212, "reasoning_tokens": 137, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_039", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_state_government_securities_revised_071#s46070"], "latency_ms": 579.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 862, "output_tokens": 246, "reasoning_tokens": 184, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_110", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59985"], "latency_ms": 753.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1377, "output_tokens": 604, "reasoning_tokens": 496, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_052", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s28395", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s29003"], "latency_ms": 498.5, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 880, "output_tokens": 240, "reasoning_tokens": 157, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_083", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_bulletin_weekly_statistical_suppl_078#s16644"], "latency_ms": 1857.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 900, "output_tokens": 214, "reasoning_tokens": 178, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_104", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s31467"], "latency_ms": 527.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1217, "output_tokens": 256, "reasoning_tokens": 220, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-003", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["HARBOUR_internal_servicing_policy#s00004"], "latency_ms": 418.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1262, "output_tokens": 108, "reasoning_tokens": 72, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_021", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.3}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-015", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 764.7, "input_tokens": 862, "output_tokens": 170, "reasoning_tokens": 139, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_033", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s14855", "SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s29925"], "latency_ms": 515.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1015, "output_tokens": 313, "reasoning_tokens": 276, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_011", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s51862", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s10438"], "latency_ms": 722.0, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1055, "output_tokens": 440, "reasoning_tokens": 405, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_105", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.3}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_067", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s43485"], "latency_ms": 446.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 812, "output_tokens": 115, "reasoning_tokens": 80, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_145", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s61227", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s37011"], "latency_ms": 453.5, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 998, "output_tokens": 174, "reasoning_tokens": 117, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_059", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s09083"], "latency_ms": 450.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 986, "output_tokens": 202, "reasoning_tokens": 138, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_014", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-002", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 433.3, "input_tokens": 1053, "output_tokens": 121, "reasoning_tokens": 90, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_133", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s09634"], "latency_ms": 520.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1205, "output_tokens": 322, "reasoning_tokens": 259, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_072", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s03537"], "latency_ms": 394.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 915, "output_tokens": 192, "reasoning_tokens": 143, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_062", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s63792"], "latency_ms": 1636.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1005, "output_tokens": 256, "reasoning_tokens": 220, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_009", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s23360"], "latency_ms": 599.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1077, "output_tokens": 165, "reasoning_tokens": 127, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_187", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s48828"], "latency_ms": 576.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 925, "output_tokens": 223, "reasoning_tokens": 159, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_046", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s95045", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s92606"], "latency_ms": 481.5, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1003, "output_tokens": 192, "reasoning_tokens": 133, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_182", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s31210", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s47726"], "latency_ms": 1248.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 921, "output_tokens": 343, "reasoning_tokens": 178, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_091", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s65331"], "latency_ms": 597.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1204, "output_tokens": 371, "reasoning_tokens": 304, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_096", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s39587"], "latency_ms": 533.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1088, "output_tokens": 183, "reasoning_tokens": 126, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_095", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s12627", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s17304"], "latency_ms": 462.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1371, "output_tokens": 186, "reasoning_tokens": 145, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_030", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s22661"], "latency_ms": 548.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1009, "output_tokens": 422, "reasoning_tokens": 368, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_024", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s10786"], "latency_ms": 460.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1110, "output_tokens": 187, "reasoning_tokens": 144, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_055", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s06155"], "latency_ms": 567.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1044, "output_tokens": 220, "reasoning_tokens": 154, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_085", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s94130"], "latency_ms": 424.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 940, "output_tokens": 135, "reasoning_tokens": 99, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_042", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s59893"], "latency_ms": 460.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1119, "output_tokens": 188, "reasoning_tokens": 125, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_152", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s19613"], "latency_ms": 746.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1211, "output_tokens": 402, "reasoning_tokens": 263, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_019", "role": "ops", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 7.0}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_129", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s91874"], "latency_ms": 685.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1037, "output_tokens": 568, "reasoning_tokens": 493, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_121", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s32874"], "latency_ms": 560.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 986, "output_tokens": 405, "reasoning_tokens": 299, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_099", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s92606"], "latency_ms": 528.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1050, "output_tokens": 230, "reasoning_tokens": 185, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-005", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.0}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_011", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.4}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_040", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s63993"], "latency_ms": 513.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 835, "output_tokens": 350, "reasoning_tokens": 276, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_109", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s82005"], "latency_ms": 517.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 951, "output_tokens": 207, "reasoning_tokens": 140, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_028", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Master_Dir_master_direction_-_reserve_bank_of_india_unique_identif_084#s93142"], "latency_ms": 512.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 979, "output_tokens": 293, "reasoning_tokens": 231, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_110", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s50692"], "latency_ms": 442.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 912, "output_tokens": 142, "reasoning_tokens": 91, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_053", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_050", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.6}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_076", "role": "legal", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s35911", "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s85715"], "latency_ms": 446.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 994, "output_tokens": 234, "reasoning_tokens": 167, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_075", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.7}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_111", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s61227", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s37011", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s15707"], "latency_ms": 527.1, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1076, "output_tokens": 312, "reasoning_tokens": 246, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_121", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.4}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_064", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s63508"], "latency_ms": 435.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1014, "output_tokens": 159, "reasoning_tokens": 122, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_099", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s89249", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s05895"], "latency_ms": 481.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1116, "output_tokens": 257, "reasoning_tokens": 186, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_041", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_RBI-2025-2_rbi2025-2026225doramlrec41514060012025-26_027#s51315"], "latency_ms": 669.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1186, "output_tokens": 576, "reasoning_tokens": 503, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_058", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s23208", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s32939"], "latency_ms": 765.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1499, "output_tokens": 584, "reasoning_tokens": 473, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_CON_063", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s56198", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s60848"], "latency_ms": 487.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1114, "output_tokens": 346, "reasoning_tokens": 244, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_116", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s71350"], "latency_ms": 540.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 985, "output_tokens": 261, "reasoning_tokens": 232, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_050", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s57196"], "latency_ms": 564.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1174, "output_tokens": 206, "reasoning_tokens": 102, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_037", "role": "ops", "as_of": "2024-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2019_securities_and_exchange_board_of_india_foreign_portfoli_060#s87020"], "latency_ms": 506.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1086, "output_tokens": 277, "reasoning_tokens": 204, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_200", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s02659"], "latency_ms": 520.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1087, "output_tokens": 302, "reasoning_tokens": 223, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_072", "role": "public", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s76076", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s73763"], "latency_ms": 517.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1141, "output_tokens": 167, "reasoning_tokens": 126, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_105", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_116", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s51907", "SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s54680"], "latency_ms": 492.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1071, "output_tokens": 179, "reasoning_tokens": 129, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "internal-011", "role": "legal", "as_of": "2031-01-01", "status": "answered", "route": "answered", "cited": ["HARBOUR_internal_servicing_policy#s00001"], "latency_ms": 446.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1263, "output_tokens": 159, "reasoning_tokens": 104, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "ooc-008", "role": "legal", "as_of": "2026-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 415.0, "input_tokens": 898, "output_tokens": 159, "reasoning_tokens": 128, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_075", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s32368", "RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s66800"], "latency_ms": 978.2, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 996, "output_tokens": 586, "reasoning_tokens": 514, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_124", "role": "legal", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 747.5, "input_tokens": 1130, "output_tokens": 205, "reasoning_tokens": 174, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_084", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_bulletin_weekly_statistical_suppl_078#s38455"], "latency_ms": 673.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 900, "output_tokens": 132, "reasoning_tokens": 96, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_060", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s23208", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s93417"], "latency_ms": 795.8, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1456, "output_tokens": 431, "reasoning_tokens": 244, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_005", "role": "ops", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.5}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_069", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2008_securities_and_exchange_board_of_india_intermediaries_r_076#s44799"], "latency_ms": 433.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 935, "output_tokens": 125, "reasoning_tokens": 90, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_171", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s84671", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s26074"], "latency_ms": 778.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 956, "output_tokens": 210, "reasoning_tokens": 138, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_059", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s96799"], "latency_ms": 739.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1489, "output_tokens": 543, "reasoning_tokens": 382, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_132", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s43406"], "latency_ms": 547.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1271, "output_tokens": 203, "reasoning_tokens": 139, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_117", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s64971"], "latency_ms": 438.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1047, "output_tokens": 236, "reasoning_tokens": 199, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_038", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s66142"], "latency_ms": 575.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1063, "output_tokens": 293, "reasoning_tokens": 221, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_159", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s29246", "SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s70862"], "latency_ms": 623.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1055, "output_tokens": 393, "reasoning_tokens": 261, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_133", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.9}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_136", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s48755", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s15394", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s08503"], "latency_ms": 629.4, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1027, "output_tokens": 210, "reasoning_tokens": 156, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_075", "role": "public", "as_of": "2020-01-01", "status": "not_in_corpus", "route": "llm_not_found:absent", "cited": [], "latency_ms": 420.4, "input_tokens": 931, "output_tokens": 127, "reasoning_tokens": 96, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_147", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s92985"], "latency_ms": 564.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1403, "output_tokens": 269, "reasoning_tokens": 140, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_127", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s61759"], "latency_ms": 556.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 998, "output_tokens": 339, "reasoning_tokens": 302, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_008", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s75601", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s21175", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s18810"], "latency_ms": 565.8, "context": 6, "evidence_seen": 3, "evidence_invalid": 0, "input_tokens": 1045, "output_tokens": 236, "reasoning_tokens": 193, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_076", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_state_government_securities_072#s85285", "RBI_Auction_of_auction_of_state_government_securities_revised_071#s86158"], "latency_ms": 578.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 899, "output_tokens": 202, "reasoning_tokens": 160, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_NUM_071", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s16617"], "latency_ms": 475.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1376, "output_tokens": 130, "reasoning_tokens": 94, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_201", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.9}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_015", "role": "public", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s60150", "SEBI_2018_securities_and_exchange_board_of_india_settlement_proce_064#s90304"], "latency_ms": 589.6, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1042, "output_tokens": 305, "reasoning_tokens": 257, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_070", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s26355"], "latency_ms": 584.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1106, "output_tokens": 205, "reasoning_tokens": 151, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_100", "role": "ops", "as_of": "2020-01-01", "status": "not_permitted", "route": "llm_not_found:blocked", "cited": [], "latency_ms": 458.1, "input_tokens": 1055, "output_tokens": 260, "reasoning_tokens": 229, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_087", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 4.5}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_118", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s94379"], "latency_ms": 601.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1133, "output_tokens": 535, "reasoning_tokens": 469, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_083", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 2.0}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_135", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59957"], "latency_ms": 694.3, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1411, "output_tokens": 531, "reasoning_tokens": 373, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_128", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s32543"], "latency_ms": 710.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 956, "output_tokens": 394, "reasoning_tokens": 293, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_129", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s39024"], "latency_ms": 480.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 994, "output_tokens": 163, "reasoning_tokens": 116, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_TMP_080", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s24704"], "latency_ms": 465.5, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 993, "output_tokens": 285, "reasoning_tokens": 221, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "internal-007", "role": "public", "as_of": "2031-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 1.8}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_068", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s64769", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s58811"], "latency_ms": 521.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1135, "output_tokens": 348, "reasoning_tokens": 253, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_003", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_issue_of_capital_063#s49594"], "latency_ms": 550.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1106, "output_tokens": 141, "reasoning_tokens": 116, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_191", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s88052", "SEBI_2011_securities_and_exchange_board_of_india_substantial_acqu_073#s83080"], "latency_ms": 566.3, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1180, "output_tokens": 284, "reasoning_tokens": 173, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_079", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s80357"], "latency_ms": 381.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 851, "output_tokens": 125, "reasoning_tokens": 84, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_044", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Issuance_C_issuance_calendar_for_marketable_dated_securities_for_a_031#s16691"], "latency_ms": 591.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 977, "output_tokens": 263, "reasoning_tokens": 200, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_034", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Auction_of_auction_of_government_of_india_dated_securities_028#s73668"], "latency_ms": 458.7, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 966, "output_tokens": 292, "reasoning_tokens": 218, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+{"event": "ask", "id": "indiafinbench_REG_122", "role": "public", "as_of": "2020-01-01", "status": "not_permitted", "route": "pre_llm:blocked", "cited": [], "latency_ms": 3.1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_051", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1996_securities_and_exchange_board_of_india_mutual_funds_reg_087#s29669"], "latency_ms": 501.4, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1164, "output_tokens": 133, "reasoning_tokens": 95, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_038", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s93922", "SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s03392"], "latency_ms": 938.0, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1010, "output_tokens": 949, "reasoning_tokens": 905, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_CON_029", "role": "ops", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s58586", "RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s26536"], "latency_ms": 694.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1266, "output_tokens": 230, "reasoning_tokens": 162, "attempts": 1}
+INFO:     127.0.0.1:58059 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_056", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s99986"], "latency_ms": 379.1, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 911, "output_tokens": 138, "reasoning_tokens": 103, "attempts": 1}
+INFO:     127.0.0.1:58060 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_166", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2012_securities_and_exchange_board_of_india_alternative_inve_072#s45069"], "latency_ms": 540.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1121, "output_tokens": 204, "reasoning_tokens": 167, "attempts": 1}
+INFO:     127.0.0.1:58056 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_034", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2015_securities_and_exchange_board_of_india_issue_and_listin_066#s47524"], "latency_ms": 586.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 809, "output_tokens": 262, "reasoning_tokens": 219, "attempts": 1}
+INFO:     127.0.0.1:58054 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_066", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s54082"], "latency_ms": 426.2, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1148, "output_tokens": 181, "reasoning_tokens": 126, "attempts": 1}
+INFO:     127.0.0.1:58057 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_074", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s58811", "SEBI_1999_securities_and_exchange_board_of_india_credit_rating_ag_085#s64769"], "latency_ms": 573.9, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 930, "output_tokens": 407, "reasoning_tokens": 312, "attempts": 1}
+INFO:     127.0.0.1:58058 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_140", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s92985", "SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s93417"], "latency_ms": 621.1, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1386, "output_tokens": 484, "reasoning_tokens": 414, "attempts": 1}
+INFO:     127.0.0.1:58053 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_062", "role": "legal", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s59639"], "latency_ms": 828.6, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1295, "output_tokens": 621, "reasoning_tokens": 491, "attempts": 1}
+INFO:     127.0.0.1:58061 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_NUM_097", "role": "legal", "as_of": "2025-01-01", "status": "answered", "route": "answered", "cited": ["RBI_Reserve_Ba_reserve_bank_of_india_small_finance_banks_prudential_no_099#s59304"], "latency_ms": 902.0, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1356, "output_tokens": 241, "reasoning_tokens": 203, "attempts": 1}
+INFO:     127.0.0.1:58050 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_REG_054", "role": "ops", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2014_securities_and_exchange_board_of_india_infrastructure_i_091#s96247"], "latency_ms": 818.8, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 872, "output_tokens": 162, "reasoning_tokens": 125, "attempts": 1}
+INFO:     127.0.0.1:58051 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_063", "role": "public", "as_of": "2020-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2013_securities_and_exchange_board_of_india_investment_advis_071#s32586"], "latency_ms": 2801.9, "context": 6, "evidence_seen": 1, "evidence_invalid": 0, "input_tokens": 1335, "output_tokens": 573, "reasoning_tokens": 458, "attempts": 1}
+INFO:     127.0.0.1:58055 - "POST /ask HTTP/1.1" 200 OK
+HTTP Request: POST https://api.cerebras.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "ask", "id": "indiafinbench_TMP_044", "role": "ops", "as_of": "2023-01-01", "status": "answered", "route": "answered", "cited": ["SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s64290", "SEBI_2018_securities_and_exchange_board_of_india_buy-back_of_secu_061#s23719"], "latency_ms": 2435.4, "context": 6, "evidence_seen": 2, "evidence_invalid": 0, "input_tokens": 1003, "output_tokens": 221, "reasoning_tokens": 178, "attempts": 1}
+INFO:     127.0.0.1:58052 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [26367]

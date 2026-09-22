@@ -1,0 +1,45 @@
+{
+  "experiment": "EXP-019 reasoning-control diagnostic",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "base_url": "https://api.cerebras.ai/v1",
+  "max_tokens": 2000,
+  "temperature": 0,
+  "concurrency": 12,
+  "context_hash": "58b6244f379fbb58a4fa2af9",
+  "prompt_sha256_16": "e35f0e6a4496d615",
+  "json_schema_used": false,
+  "subset": [
+    "indiafinbench_CON_036",
+    "indiafinbench_NUM_009",
+    "indiafinbench_NUM_114",
+    "indiafinbench_NUM_132",
+    "indiafinbench_REG_086",
+    "indiafinbench_REG_130",
+    "indiafinbench_REG_134",
+    "indiafinbench_REG_142",
+    "indiafinbench_REG_154",
+    "indiafinbench_REG_173",
+    "indiafinbench_REG_186",
+    "indiafinbench_TMP_008",
+    "indiafinbench_TMP_013",
+    "indiafinbench_REG_167",
+    "indiafinbench_NUM_107"
+  ],
+  "arms": {
+    "A_baseline": {},
+    "B_effort_none": {
+      "reasoning_effort": "none"
+    },
+    "C_effort_low": {
+      "reasoning_effort": "low"
+    }
+  },
+  "parameter_support_probe": {
+    "reasoning_effort": "ACCEPTED (HTTP 200) and effective: none->0 reasoning tokens, low->848, medium->842, control->2000 on a reasoning-heavy probe",
+    "chat_template_kwargs.enable_thinking": "REJECTED HTTP 400 'property unsupported'",
+    "enable_thinking": "REJECTED HTTP 400 'property unsupported'",
+    "max_completion_tokens": "accepted (alias); not a reasoning control"
+  },
+  "note": "diagnostic only - not graded, not a qualification run, nothing promoted"
+}

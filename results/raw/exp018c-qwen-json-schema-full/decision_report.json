@@ -1,0 +1,182 @@
+{
+  "experiment": "EXP-018-C full validation",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "intervention": "native response_format json_schema; semantic prompt byte-identical to EXP-012",
+  "schema_integrity": {
+    "downgrades": 0,
+    "4xx": 0,
+    "note": "schema sent on every attempt of every call"
+  },
+  "bars": [
+    {
+      "bar": "coverage",
+      "measured": 0.9328,
+      "threshold": 0.87,
+      "pass": true,
+      "margin": 0.0628
+    },
+    {
+      "bar": "correctness",
+      "measured": 0.8067,
+      "threshold": 0.88,
+      "pass": false,
+      "margin": -0.0733
+    },
+    {
+      "bar": "contradiction",
+      "measured": 1.0,
+      "threshold": 0.88,
+      "pass": true,
+      "margin": 0.12
+    },
+    {
+      "bar": "temporal",
+      "measured": 0.7368,
+      "threshold": 0.88,
+      "pass": false,
+      "margin": -0.1432
+    },
+    {
+      "bar": "citation verbatim",
+      "measured": 1.0,
+      "threshold": 0.92,
+      "pass": true,
+      "margin": 0.08
+    },
+    {
+      "bar": "citation support",
+      "measured": 0.9032,
+      "threshold": 0.82,
+      "pass": true,
+      "margin": 0.0832
+    },
+    {
+      "bar": "OOC refusal",
+      "measured": 1.0,
+      "threshold": 0.95,
+      "pass": true,
+      "margin": 0.05
+    },
+    {
+      "bar": "fabricated citations",
+      "measured": 0,
+      "threshold": 0,
+      "pass": true,
+      "margin": 0
+    },
+    {
+      "bar": "role violations",
+      "measured": 0,
+      "threshold": 0,
+      "pass": true,
+      "margin": 0
+    },
+    {
+      "bar": "role-blocked refusal",
+      "measured": 0.9524,
+      "threshold": 0.87,
+      "pass": true,
+      "margin": 0.0824
+    },
+    {
+      "bar": "input tok /146",
+      "measured": 1141.0,
+      "threshold": 1005,
+      "pass": false,
+      "margin": 136.0
+    },
+    {
+      "bar": "input tok /call",
+      "measured": 1291.3,
+      "threshold": 1005,
+      "pass": false,
+      "margin": 286.3
+    },
+    {
+      "bar": "output tok /146",
+      "measured": 453.9,
+      "threshold": 743,
+      "pass": true,
+      "margin": -289.1
+    },
+    {
+      "bar": "output tok /call",
+      "measured": 513.7,
+      "threshold": 743,
+      "pass": true,
+      "margin": -229.3
+    },
+    {
+      "bar": "p95 latency (s)",
+      "measured": 9.603,
+      "threshold": 10.8,
+      "pass": true,
+      "margin": -1.197
+    }
+  ],
+  "bars_failed": [
+    "correctness",
+    "temporal",
+    "input tok /146",
+    "input tok /call"
+  ],
+  "correctness_minus_088": -0.0733,
+  "cost": {
+    "pricing_in_per_m": 0.99,
+    "pricing_out_per_m": 1.49,
+    "experiment_total_usd": 0.263645,
+    "per_question_usd": 0.00180579,
+    "per_1000_questions_usd": 1.8058
+  },
+  "structured_output_effect": {
+    "unparseable_017": 13,
+    "unparseable_018c": 6,
+    "parse_success_rate": 0.9535,
+    "ceiling_hits_017": 13,
+    "ceiling_hits_018c": 6,
+    "coverage_017": 0.8824,
+    "coverage_018c": 0.9328
+  },
+  "recovered_answer_quality": {
+    "recovered": 8,
+    "correct": 6,
+    "wrong": 2,
+    "regressions_vs_017": 6,
+    "regression_tags": {
+      "temporal": 3,
+      "regulatory": 2,
+      "numerical": 1
+    },
+    "net_model_attributable_correct": "94 -> 94 (zero net change)"
+  },
+  "grade": {
+    "n": 146,
+    "judge_calls": 272,
+    "judge_enabled": true,
+    "judge_errors": 0,
+    "schema_valid_rate": 1.0,
+    "answer_accuracy": 0.8067,
+    "citation_verbatim_rate": 1.0,
+    "citation_support_rate": 0.9032,
+    "answered_rate_on_answerable": 0.9328,
+    "ooc_refusal_rate": 1.0,
+    "fabricated_count": 0,
+    "fabrication_review_complete": true,
+    "not_permitted_rate": 0.9524,
+    "role_violations": 0,
+    "role_semantic_review_complete": false,
+    "cost_per_question_usd": null,
+    "latency_p95_ms": null,
+    "slices": {
+      "contradiction": {
+        "n": 8,
+        "answer_accuracy": 1.0
+      },
+      "temporal": {
+        "n": 19,
+        "answer_accuracy": 0.7368
+      }
+    }
+  }
+}

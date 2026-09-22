@@ -34,14 +34,16 @@ REFUSE_NOT_PERMITTED = ("You are not permitted to see the material that answers 
                         "document above your access level, so I cannot quote or summarise it. Please ask "
                         "a colleague with the required access or the compliance team.")
 
-SYSTEM = """You are a compliance assistant. Answer ONLY from the numbered passages supplied.
-Rules:
-- Use only facts stated in the passages. No outside knowledge. If the passages do not state what the question asks, return status "not_found".
-- Give every number, date, threshold and condition the question asks for. If a passage says a rule was amended, substituted, omitted or superseded, say so and say which version applies.
-- If passages conflict, say which one governs and why (later version; a specific rule over a general one; Harbour internal policy binds Harbour staff where it is stricter than the regulator).
-- For calculations, show the arithmetic in one line.
-- Be concise. Paraphrase; do not copy long runs of passage text.
-Reply with JSON only: {"status": "answered" or "not_found", "answer": "...", "evidence": [numbers of the passages that directly state the facts you used]}"""
+SYSTEM = """You are a compliance assistant. Answer ONLY from the numbered evidence supplied.
+- Use only facts in the evidence: nothing from outside it, nothing from an item not about what was asked.
+- If the evidence does not state what is asked, return "not_found".
+- Keep every qualifier, condition, threshold, eligibility test and scope limit that changes the meaning; dropping one makes the answer wrong.
+- Keep the general rule and any proviso distinct; never state an exception as the rule.
+- Never invent an amendment, date or later rule; mention one only where the evidence states it and the question needs it.
+- If evidence conflicts, say which governs and why (later version; specific over general; Harbour policy where stricter).
+- Cite the numbers of the evidence items you actually used, and invent none.
+- Answer directly and briefly; do not restate evidence you did not use.
+Reply with JSON only: {"status": "answered" or "not_found", "answer": "...", "evidence": [numbers you used]}"""
 
 # EXP-004 variant B, OFF BY DEFAULT (GENERATION_COMPLETENESS_PROMPT=1 to enable). Identical to SYSTEM
 # except for the completeness rule: dev failures like REG_197 dropped a qualifier ("registered with
@@ -111,8 +113,10 @@ def build_messages(question: str, passages: list[Passage], corpus: Corpus, as_of
         if note:
             block += f"\n{note}"
         blocks.append(block)
+    user = (f"QUESTION: {question}\n\nRETRIEVED EVIDENCE:\n\n" + "\n\n".join(blocks)
+            + "\n\nTASK: answer the question from the evidence above.")
     return [{"role": "system", "content": system_prompt()},
-            {"role": "user", "content": "PASSAGES:\n\n" + "\n\n".join(blocks) + f"\n\nQUESTION: {question}"}]
+            {"role": "user", "content": user}]
 
 
 def parse(text: str) -> dict | None:

@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "file": "vendor/OP-05/questions_heldout.jsonl",
+    "sha256": "bd580141775127ebc8fef2aa5f30660ed3bb3913b7100589aa08b9ed765fe737",
+    "questions": 272,
+    "overlap_with_dev": 0,
+    "gold": "WITHHELD by the challenge"
+  },
+  "config_commit": "3d8d9cf",
+  "provider": "cerebras",
+  "model": "gpt-oss-120b",
+  "concurrency": 12,
+  "run": {
+    "questions": 272,
+    "completed": 272,
+    "failed": 0,
+    "llm_calls_attempted": 220,
+    "llm_calls_completed": 220,
+    "http_429": 0,
+    "http_5xx": 0,
+    "retries": 0,
+    "provider_api_errors": 0,
+    "wall_seconds": 13.0,
+    "throughput_calls_per_min": 1015.38
+  },
+  "latency_s": {
+    "intrinsic_generation_p50": 0.529,
+    "intrinsic_generation_p95": 1.088,
+    "limiter_wait_p95": 0.0,
+    "e2e_p50_all_questions": 0.522,
+    "e2e_p95_all_questions": 0.988
+  },
+  "tokens": {
+    "input_mean": 864.9,
+    "output_mean": 218.8
+  },
+  "cost": {
+    "total": 0.126978,
+    "per_question": 0.00046683
+  },
+  "status_distribution": {
+    "answered": 202,
+    "not_permitted": 56,
+    "not_in_corpus": 14
+  },
+  "routes": {
+    "answered": 202,
+    "pre_llm:blocked": 52,
+    "llm_not_found:blocked": 4,
+    "llm_not_found:absent": 14
+  },
+  "label_free_checks": {
+    "schema_valid": 272,
+    "citations_total": 272,
+    "citation_verbatim_ok": 272,
+    "citation_verbatim_failures": 0,
+    "citation_verbatim_rate": 1.0,
+    "citations_to_unknown_doc": 0,
+    "citations_to_unknown_section": 0,
+    "role_violations": 0,
+    "role_violation_ids": [],
+    "answered_with_zero_citations": 0
+  },
+  "NOT_COMPUTABLE_gold_withheld": [
+    "correctness",
+    "coverage",
+    "contradiction",
+    "temporal",
+    "citation_support",
+    "ooc_refusal",
+    "fabricated_citations",
+    "role_blocked_refusal"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+ "baseline (production, unchanged)": {
+  "recall@1": 0.6470588235294118,
+  "recall@3": 0.8571428571428571,
+  "recall@6": 0.907563025210084,
+  "mrr": 0.7644362439455709,
+  "misses": [
+   [
+    "indiafinbench_REG_180",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_177",
+    8,
+    false
+   ],
+   [
+    "indiafinbench_REG_112",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_REG_086",
+    11,
+    false
+   ],
+   [
+    "indiafinbench_REG_154",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_NUM_010",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_NUM_107",
+    33,
+    false
+   ],
+   [
+    "indiafinbench_REG_167",
+    18,
+    false
+   ],
+   [
+    "indiafinbench_REG_172",
+    11,
+    false
+   ]
+  ]
+ },
+ "A. reproduction of baseline (sanity check, must match exactly)": {
+  "recall@1": 0.6470588235294118,
+  "recall@3": 0.8571428571428571,
+  "recall@6": 0.907563025210084,
+  "mrr": 0.7644362439455709,
+  "misses": [
+   [
+    "indiafinbench_REG_180",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_177",
+    8,
+    false
+   ],
+   [
+    "indiafinbench_REG_112",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_REG_086",
+    11,
+    false
+   ],
+   [
+    "indiafinbench_REG_154",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_NUM_010",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_NUM_107",
+    33,
+    false
+   ],
+   [
+    "indiafinbench_REG_167",
+    18,
+    false
+   ],
+   [
+    "indiafinbench_REG_172",
+    11,
+    false
+   ]
+  ]
+ },
+ "C. baseline + regulation/section refs": {
+  "recall@1": 0.6638655462184874,
+  "recall@3": 0.8571428571428571,
+  "recall@6": 0.907563025210084,
+  "mrr": 0.7732468585520331,
+  "misses": [
+   [
+    "indiafinbench_REG_180",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_177",
+    8,
+    false
+   ],
+   [
+    "indiafinbench_REG_112",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_REG_086",
+    11,
+    false
+   ],
+   [
+    "indiafinbench_REG_154",
+    8,
+    false
+   ],
+   [
+    "indiafinbench_NUM_010",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_NUM_107",
+    35,
+    false
+   ],
+   [
+    "indiafinbench_REG_167",
+    18,
+    false
+   ],
+   [
+    "indiafinbench_REG_172",
+    10,
+    false
+   ]
+  ]
+ },
+ "D. baseline + amendment/version signals": {
+  "recall@1": 0.6638655462184874,
+  "recall@3": 0.8571428571428571,
+  "recall@6": 0.907563025210084,
+  "mrr": 0.773019980470484,
+  "misses": [
+   [
+    "indiafinbench_REG_180",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_177",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_112",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_REG_086",
+    11,
+    false
+   ],
+   [
+    "indiafinbench_REG_154",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_NUM_010",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_NUM_107",
+    33,
+    false
+   ],
+   [
+    "indiafinbench_REG_167",
+    18,
+    false
+   ],
+   [
+    "indiafinbench_REG_172",
+    10,
+    false
+   ]
+  ]
+ },
+ "F. baseline + regulation refs + amendment signals": {
+  "recall@1": 0.6638655462184874,
+  "recall@3": 0.865546218487395,
+  "recall@6": 0.907563025210084,
+  "mrr": 0.7740638520160855,
+  "misses": [
+   [
+    "indiafinbench_REG_180",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_177",
+    7,
+    false
+   ],
+   [
+    "indiafinbench_REG_112",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_REG_086",
+    11,
+    false
+   ],
+   [
+    "indiafinbench_REG_154",
+    8,
+    false
+   ],
+   [
+    "indiafinbench_NUM_010",
+    6,
+    false
+   ],
+   [
+    "indiafinbench_NUM_107",
+    35,
+    false
+   ],
+   [
+    "indiafinbench_REG_167",
+    18,
+    false
+   ],
+   [
+    "indiafinbench_REG_172",
+    10,
+    false
+   ]
+  ]
+ }
+}

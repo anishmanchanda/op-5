@@ -1,0 +1,386 @@
+{
+  "thresholds": {
+    "weak_top1_dev_p10": 13.8805,
+    "tight_gap_dev_p10": 0.0025
+  },
+  "weak_top1_by_role": {
+    "public": {
+      "dev_n": 54,
+      "dev_weak_pct": 20.4,
+      "held_n": 88,
+      "held_weak_pct": 31.8
+    },
+    "ops": {
+      "dev_n": 32,
+      "dev_weak_pct": 0.0,
+      "held_n": 102,
+      "held_weak_pct": 7.8
+    },
+    "legal": {
+      "dev_n": 60,
+      "dev_weak_pct": 5.0,
+      "held_n": 82,
+      "held_weak_pct": 8.5
+    }
+  },
+  "diagnostic_value_on_dev": {
+    "weak_top1_among_119_answerable": 0,
+    "note_weak_top1": "ZERO answerable dev questions have weak top-1; it is the signature of OOC/role-blocked",
+    "top1_median_by_expected_status": {
+      "answered": 31.795,
+      "not_in_corpus": 13.88,
+      "not_permitted": 13.253
+    },
+    "weak_rate_by_expected_status": {
+      "answered": 0.0,
+      "not_in_corpus": 50.0,
+      "not_permitted": 52.4
+    },
+    "tight_gap_recall_selected": 0.7778,
+    "loose_gap_recall_selected": 0.9727,
+    "tight_gap_n": 9,
+    "loose_gap_n": 110
+  },
+  "composition": {
+    "dev_labelled_non_answerable_pct": 18.5,
+    "dev_observed_non_answered_pct": 19.2,
+    "held_observed_non_answered_pct": 25.7,
+    "held_labelled_non_answerable_pct": null,
+    "note": "held-out composition is UNKNOWN (gold withheld); observed non-answered rate is the system's own output, not a label"
+  },
+  "role_standardised": {
+    "expected_from_dev_rates": 22.0,
+    "expected_pct": 8.1,
+    "observed": 43,
+    "observed_pct": 15.8,
+    "residual_pp": 7.7
+  },
+  "tight_gap_rates": {
+    "dev_pct": 9.6,
+    "held_pct": 8.1
+  },
+  "flagged_heldout_weakest": [
+    {
+      "id": "internal-001",
+      "role": "public",
+      "top1": 6.482896164645066,
+      "gap_6_7_rel": 0.020537255072754397,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "internal-005",
+      "role": "public",
+      "top1": 7.4345554363984245,
+      "gap_6_7_rel": 0.0204611902813962,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "ooc-005",
+      "role": "legal",
+      "top1": 8.302472707002636,
+      "gap_6_7_rel": 0.06748454208930023,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "internal-007",
+      "role": "public",
+      "top1": 8.653911756839328,
+      "gap_6_7_rel": 0.01663722972037483,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_NUM_106",
+      "role": "public",
+      "top1": 8.704817889672642,
+      "gap_6_7_rel": 0.042584450037525395,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_CON_076",
+      "role": "ops",
+      "top1": 8.856633603101523,
+      "gap_6_7_rel": 0.01787952100018696,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "ooc-012",
+      "role": "legal",
+      "top1": 9.022516192371116,
+      "gap_6_7_rel": 0.004462916606402175,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "internal-000",
+      "role": "public",
+      "top1": 9.350655930209491,
+      "gap_6_7_rel": 0.020172211204408857,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_REG_193",
+      "role": "public",
+      "top1": 9.760454229680846,
+      "gap_6_7_rel": 0.0,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_TMP_048",
+      "role": "public",
+      "top1": 9.943186596906678,
+      "gap_6_7_rel": 0.0474893499763271,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_TMP_084",
+      "role": "public",
+      "top1": 10.0655626578585,
+      "gap_6_7_rel": 0.004609057282242702,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "ooc-007",
+      "role": "legal",
+      "top1": 10.383628182326218,
+      "gap_6_7_rel": 0.030542970327088977,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_TMP_085",
+      "role": "public",
+      "top1": 10.388884853412398,
+      "gap_6_7_rel": 0.006325686441361178,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_REG_125",
+      "role": "public",
+      "top1": 10.435474907338492,
+      "gap_6_7_rel": 0.029721417855036788,
+      "distinct_docs_selected": 2,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "internal-002",
+      "role": "public",
+      "top1": 10.616075619250518,
+      "gap_6_7_rel": 0.012728634941559642,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 3
+    },
+    {
+      "id": "ooc-004",
+      "role": "legal",
+      "top1": 10.906934494708114,
+      "gap_6_7_rel": 0.02597440195617639,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "ooc-001",
+      "role": "legal",
+      "top1": 11.018784753189362,
+      "gap_6_7_rel": 0.03199189504898755,
+      "distinct_docs_selected": 2,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_REG_121",
+      "role": "public",
+      "top1": 11.196274135980785,
+      "gap_6_7_rel": 0.03549362303668845,
+      "distinct_docs_selected": 1,
+      "anchor_passages_in_context": 6
+    },
+    {
+      "id": "indiafinbench_NUM_082",
+      "role": "public",
+      "top1": 11.211895479256786,
+      "gap_6_7_rel": 0.010511827340769546,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    },
+    {
+      "id": "indiafinbench_REG_014",
+      "role": "public",
+      "top1": 11.393250328089708,
+      "gap_6_7_rel": 0.14938520608923958,
+      "distinct_docs_selected": 3,
+      "anchor_passages_in_context": 4
+    }
+  ],
+  "flagged_heldout_tightest_cut": [
+    {
+      "id": "indiafinbench_REG_193",
+      "role": "public",
+      "top1": 9.760454229680846,
+      "top6": 7.160558303612721,
+      "rank7": 7.160558303612721,
+      "gap_6_7_rel": 0.0
+    },
+    {
+      "id": "indiafinbench_REG_059",
+      "role": "public",
+      "top1": 34.734611157951385,
+      "top6": 14.83828190444672,
+      "rank7": 14.83828190444672,
+      "gap_6_7_rel": 0.0
+    },
+    {
+      "id": "indiafinbench_REG_126",
+      "role": "public",
+      "top1": 11.549916901652258,
+      "top6": 9.277897202434053,
+      "rank7": 9.274976022899386,
+      "gap_6_7_rel": 0.0002529177966855309
+    },
+    {
+      "id": "ooc-003",
+      "role": "legal",
+      "top1": 12.812399359901725,
+      "top6": 7.918697489104316,
+      "rank7": 7.91482248149552,
+      "gap_6_7_rel": 0.0003024419938800466
+    },
+    {
+      "id": "indiafinbench_NUM_133",
+      "role": "ops",
+      "top1": 13.36720553514235,
+      "top6": 11.338468115071944,
+      "rank7": 11.332168255262854,
+      "gap_6_7_rel": 0.000471292207823667
+    },
+    {
+      "id": "indiafinbench_NUM_001",
+      "role": "ops",
+      "top1": 35.46563900704425,
+      "top6": 19.143180028640394,
+      "rank7": 19.125161748197453,
+      "gap_6_7_rel": 0.0005080489439190022
+    },
+    {
+      "id": "indiafinbench_NUM_072",
+      "role": "public",
+      "top1": 36.024459978865636,
+      "top6": 29.808842772399885,
+      "rank7": 29.78815960796051,
+      "gap_6_7_rel": 0.0005741422481144765
+    },
+    {
+      "id": "indiafinbench_REG_199",
+      "role": "legal",
+      "top1": 40.4492969401599,
+      "top6": 14.405792701666087,
+      "rank7": 14.38173519744074,
+      "gap_6_7_rel": 0.0005947570426486553
+    },
+    {
+      "id": "indiafinbench_REG_088",
+      "role": "public",
+      "top1": 44.93757764356073,
+      "top6": 18.12286719965158,
+      "rank7": 18.095927308742972,
+      "gap_6_7_rel": 0.0005994958411486191
+    },
+    {
+      "id": "indiafinbench_TMP_053",
+      "role": "legal",
+      "top1": 34.075394532477134,
+      "top6": 17.626802093396037,
+      "rank7": 17.6045500730882,
+      "gap_6_7_rel": 0.0006530231157450161
+    },
+    {
+      "id": "indiafinbench_NUM_069",
+      "role": "legal",
+      "top1": 48.84674276542778,
+      "top6": 30.951885276450714,
+      "rank7": 30.91263764068337,
+      "gap_6_7_rel": 0.0008034852181611715
+    },
+    {
+      "id": "indiafinbench_REG_024",
+      "role": "ops",
+      "top1": 24.262659856581852,
+      "top6": 16.04048826385869,
+      "rank7": 16.01808912455776,
+      "gap_6_7_rel": 0.0009231938886063077
+    },
+    {
+      "id": "indiafinbench_TMP_054",
+      "role": "legal",
+      "top1": 31.251673853604792,
+      "top6": 11.25250771058247,
+      "rank7": 11.222854926373774,
+      "gap_6_7_rel": 0.0009488382717547238
+    },
+    {
+      "id": "indiafinbench_TMP_042",
+      "role": "ops",
+      "top1": 56.36226943735386,
+      "top6": 14.079682733514304,
+      "rank7": 14.016430455661812,
+      "gap_6_7_rel": 0.001122245049461606
+    },
+    {
+      "id": "indiafinbench_NUM_100",
+      "role": "ops",
+      "top1": 34.497656297844614,
+      "top6": 12.721344876266553,
+      "rank7": 12.682470680487777,
+      "gap_6_7_rel": 0.001126864835197659
+    },
+    {
+      "id": "indiafinbench_CON_054",
+      "role": "legal",
+      "top1": 17.00454304767755,
+      "top6": 12.119227111785642,
+      "rank7": 12.099379751090005,
+      "gap_6_7_rel": 0.0011671798906909188
+    },
+    {
+      "id": "indiafinbench_TMP_052",
+      "role": "ops",
+      "top1": 31.778558707325015,
+      "top6": 15.008541447866223,
+      "rank7": 14.969573081975469,
+      "gap_6_7_rel": 0.0012262471136481221
+    },
+    {
+      "id": "indiafinbench_TMP_012",
+      "role": "ops",
+      "top1": 24.85443150010535,
+      "top6": 7.041844437756231,
+      "rank7": 6.998998218271741,
+      "gap_6_7_rel": 0.0017238865223816356
+    },
+    {
+      "id": "indiafinbench_REG_158",
+      "role": "ops",
+      "top1": 16.563172537032894,
+      "top6": 10.53429942557839,
+      "rank7": 10.504932428366594,
+      "gap_6_7_rel": 0.0017730297227861959
+    },
+    {
+      "id": "ooc-013",
+      "role": "legal",
+      "top1": 14.556693219922401,
+      "top6": 7.801469551175062,
+      "rank7": 7.775466302242673,
+      "gap_6_7_rel": 0.0017863431302378796
+    }
+  ]
+}

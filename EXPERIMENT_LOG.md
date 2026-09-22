@@ -1565,6 +1565,93 @@ numbers.
 
 ---
 
+## EXP-017 — Cerebras `qwen-3.8-27b`, eligible budget class (EXPERIMENTAL — rejected)
+
+**Date:** 2026-09-22 · **Arm:** `exp017-cerebras-qwen-3_8-27b` · **Artifacts:** `results/raw/exp017-*`
+
+First eligible-model arm after `MODELS.md` confirmed the ~35B open-weight limit. EXP-010 retrieval
+and the EXP-012 prompt frozen; only `GEN_MODEL` changed.
+
+| Metric | Bar | Result |
+|---|---|---|
+| Correctness | ≥0.88 | **0.7983 FAIL** |
+| Coverage | ≥0.87 | 0.8824 |
+| Contradiction | ≥0.88 | **0.8750 FAIL** |
+| Temporal | ≥0.88 | 0.8947 |
+| Citation verbatim / support | ≥0.92 / ≥0.82 | 1.0000 / 0.9205 |
+| Input / output per question | ≤1005 / ≤743 | 997.8 / 542.4 |
+| p95 latency | ≤10.8 s | **16.69 s FAIL** |
+
+**Finding.** 14 answerable questions refused, **12 of them `llm_unparseable`**. All 13 unparseable
+calls emitted exactly 2,000 output tokens. 66 × 429, 26 retries, 0 provider errors.
+
+---
+
+## EXP-018 — Qwen JSON diagnostic, and the real root cause (DIAGNOSTIC)
+
+**Date:** 2026-09-22 · **Artifacts:** `results/raw/exp018-qwen-json-diagnostic/*`, `exp018c-*`
+
+**The premise was wrong, and the data said so.** Every unparseable output returned **empty content**
+while consuming the full budget. From EXP-017's own token accounting: unparseable calls averaged
+output 2000.0, reasoning 2000.0, **visible 0.0**; answered calls 482.7 / 403.2 / 79.5. **The JSON was
+never started, not truncated** — reasoning-budget exhaustion. For contrast `gpt-oss-120b` averaged
+263.6 output / 201.2 reasoning, max 709.
+
+15-question diagnostic, three arms: baseline **2/15** parsed, strict prompt line **9/15**, native
+`json_schema` **11/15**.
+
+**EXP-018-C full run (rejected).** correctness 0.8067, coverage 0.9328, contradiction 1.0000,
+**temporal 0.7368 FAIL**, **input 1141.0/question FAIL** (the schema adds ~162 tokens/call).
+Unparseable 13 → 6. Recovered 8 refusals, 6 of them correct — but regressed 6 elsewhere, so
+model-attributable correct stayed **94 → 94**. Fixing parsing did not buy correctness.
+
+---
+
+## EXP-019 — `reasoning_effort="low"` — **ADOPTED, and the submitted configuration**
+
+**Date:** 2026-09-22/23 · **Arms:** `exp019-full-qwen-effort-low`, **`exp019-confirm`** (authoritative)
+
+Parameter support was probed, not assumed: `reasoning_effort` is accepted by Cerebras for this model
+and demonstrably effective (`none` → 0 reasoning tokens, `low` → 848, control → 2000);
+`chat_template_kwargs.enable_thinking` and `enable_thinking` are rejected HTTP 400.
+
+15-question diagnostic: baseline 2/15 parsed → `none` **15/15** → `low` **15/15**, 0 ceiling hits in
+both. `low` chosen over `none` as the minimal perturbation — it constrains reasoning rather than
+removing it.
+
+### Authoritative run `exp019-confirm` (via `scripts/reproduce.sh dev`)
+
+| Metric | Bar | Result |
+|---|---|---|
+| Coverage | ≥0.87 | 0.9832 |
+| **Answer correctness** | **≥0.88** | **0.9076** |
+| Contradiction (n=8) | ≥0.88 | 1.0000 |
+| Temporal (n=19) | ≥0.88 | 0.9474 |
+| Citation verbatim | ≥0.92 | 1.0000 |
+| Citation support | ≥0.82 | 0.8895 |
+| OOC refusal | ≥0.95 | 1.0000 |
+| Fabricated / role violations | 0 / 0 | 0 / 0 |
+| Role-blocked refusal | ≥0.87 | 0.9524 |
+| Input / output per question | ≤1005 / ≤743 | 987.2 / 325.6 |
+| p95 latency | ≤10.8 s | 1.062 s |
+| Errors / 429s / retries | — | 0 / 0 / 0 |
+
+Unparseable **0**, ceiling hits **0**, reasoning mean 262.9 / max 1566. Cost $0.00146247/question at
+the listed public Cerebras rates. Smoke gate **PASS** (p95 1562.4 ms vs 10,800 ms bar).
+
+**Equivalence.** Context hash `58b6244f379fbb58a4fa2af9` and prompt hash `e35f0e6a4496d615` verified
+before the run; production and the experiment harness build byte-identical prompts on all 146
+questions; the resulting answer set is **byte-identical** to `exp019-full`
+(`7383a636adac4496248fec1c`). Two correctness and three citation-support verdicts still differed —
+the ±0.0084 judge floor, measured a third time.
+
+**Limits.** Development split only. The bars are scored on held-out, whose gold is withheld;
+`CALIBRATION.md` records the challenge's own reference losing 0.0448 correctness and 0.0784 temporal
+dev → held-out, against this submission's +0.0276 margin. One test fails knowingly: see
+`DECISIONS.md` D-02 Known weakness 2.
+
+---
+
 # Required Analysis
 
 The failure taxonomy, the separately-analysed contradiction and temporal slices, and the
