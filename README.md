@@ -98,19 +98,28 @@ Requirements: Python ≥3.10, no GPU, network access to an OpenAI-compatible end
 
 ### Environment variables
 
-Create a `.env` in the repository root (it is gitignored; **never commit it**). Names only — no
-values are published anywhere in this repository:
+Copy `.env.example` to `.env` in the repository root (`.env` is gitignored; **never commit it**)
+and fill in your own credentials. No key values are published anywhere in this repository.
 
-| Variable | Purpose |
-|---|---|
-| `LLM_BASE_URL` | OpenAI-compatible endpoint for generation |
-| `LLM_API_KEY` | Credential for that endpoint |
-| `GEN_MODEL` | Generation model identifier |
-| `GEN_PRICE_IN_PER_M`, `GEN_PRICE_OUT_PER_M` | List prices used for cost accounting |
-| `GEN_RATE_LIMIT_RPM` | Client-side request cap (see [Limitations](#limitations)) |
-| `JUDGE_BASE_URL`, `JUDGE_API_KEY`, `JUDGE_MODEL` | The grader's rubric judge — a **separate** provider and credential from generation |
-| `CORPUS_DIR` | Corpus directory. Default `vendor/OP-05/corpus` |
-| `PORT` | Service port. Default 8080 |
+| Variable | Req? | Purpose | Default |
+|---|---|---|---|
+| `LLM_BASE_URL` | **required** | OpenAI-compatible endpoint for generation | `https://api.openai.com/v1` |
+| `LLM_API_KEY` | **required** | Credential for that endpoint | empty |
+| `GEN_MODEL` | **required** | Generation model identifier | `gpt-5-mini-2025-08-07` |
+| `GEN_REASONING_EFFORT` | **required** | Reasoning-budget control. **`low` for this submission.** Unset, the model emits unbounded hidden reasoning and can exhaust the completion budget before producing parseable JSON — that is EXP-017 behaviour (correctness 0.7983), not EXP-019 (0.9076). See `DECISIONS.md` D-18 | empty (not sent) |
+| `GEN_PRICE_IN_PER_M`, `GEN_PRICE_OUT_PER_M` | **required for cost** | List prices for cost accounting. The built-in defaults are *not* the Cerebras rates | `0.25` / `2.00` |
+| `GEN_MAX_TOKENS` | optional | Completion cap | `2000` (= the value used) |
+| `GEN_RATE_LIMIT_RPM` | optional | Client-side request cap (see [Limitations](#limitations)) | `0` (unlimited) |
+| `GEN_JSON_MODE` | optional | Send `response_format: json_object`. **Off** for this submission | `0` on the `plain` profile |
+| `LLM_PROFILE` | optional | `openai` or `plain` request shape | auto: `openai` only when `LLM_BASE_URL` contains `api.openai.com`, else `plain` |
+| `JUDGE_BASE_URL`, `JUDGE_API_KEY`, `JUDGE_MODEL` | required for `dev` | The grader's rubric judge — a **separate** provider and credential from generation | falls back to the generation values only if unset |
+| `CORPUS_DIR` | optional | Corpus directory | `vendor/OP-05/corpus` |
+| `PORT` | optional | Service port | `8080` |
+
+**To reproduce `exp019-confirm` exactly**, the values are: `LLM_BASE_URL=https://api.cerebras.ai/v1`,
+`GEN_MODEL=qwen-3.8-27b`, `GEN_REASONING_EFFORT=low`, `GEN_MAX_TOKENS=2000`, `GEN_JSON_MODE=0`,
+`GEN_RATE_LIMIT_RPM=900`, `GEN_PRICE_IN_PER_M=0.99`, `GEN_PRICE_OUT_PER_M=1.49`,
+`JUDGE_MODEL=gpt-4.1-mini-2025-04-14`, concurrency 12.
 
 Generation and judge credentials are deliberately separate variables so a generation key is never
 reused for grading.
