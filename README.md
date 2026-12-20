@@ -1,4 +1,4 @@
-# Ask the Policy Book — OP-05 submission
+# Ask the Policy Book
 
 A `POST /ask` service that answers compliance questions from a fixed regulatory corpus, quotes the
 exact passage it relied on, refuses when the answer is not in the book, and refuses *differently*
@@ -16,7 +16,7 @@ authoritative run `exp019-confirm` was produced by that script at this commit.
 | Retrieval | BM25 + anchor-document selection + corpus-derived query expansion (α=0.35), `TOP_K=6`, `ANCHOR_K=4` |
 | Prompt | EXP-012 ablated evidence prompt, `sha256[:16] e35f0e6a4496d615` |
 | Selected-context hash | `58b6244f379fbb58a4fa2af9` |
-| Judge | `gpt-4.1-mini-2025-04-14`, the pinned OP-05 grader judge |
+| Judge | `gpt-4.1-mini-2025-04-14`, the pinned grader judge |
 
 ### Measured on the 146-question development split (`exp019-confirm`)
 
@@ -38,21 +38,21 @@ authoritative run `exp019-confirm` was produced by that script at this commit.
 
 **These are development measurements.** `problems/OP-05-ask-the-policy-book.md` states the bars are
 *"Measured on the held-out split"*. Held-out gold is withheld and `grader.py` refuses to score it, so
-**no held-out quality number is claimed anywhere in this repository.** The challenge's own reference
+**no held-out quality number is claimed anywhere in this repository.** The original reference
 attempt lost 0.0448 correctness and 0.0784 temporal between dev and held-out (`CALIBRATION.md`);
-this submission's dev margin over the correctness bar is +0.0276. Held-out is genuinely at risk.
+this service's dev margin over the correctness bar is +0.0276. Held-out is genuinely at risk.
 
 **One test fails, knowingly.** See [Known test failure](#known-test-failure).
 
 ---
 
-## What OP-05 asks for
+## What the service must do
 
 A lender's compliance team needs answers from 34 regulator and internal-policy documents (391
 passages). The assistant must answer from those documents only, quote verbatim, say "not in the book"
 when it is not there, respect who may see what, and stay right after a regulator amends something.
 
-Full problem statement: `vendor/OP-05/README.md` and the challenge repository's
+Full problem statement: `vendor/OP-05/README.md` and the original problem repository's
 `problems/OP-05-ask-the-policy-book.md`.
 
 ## What this implementation does
@@ -106,11 +106,11 @@ and fill in your own credentials. No key values are published anywhere in this r
 | `LLM_BASE_URL` | **required** | OpenAI-compatible endpoint for generation | `https://api.openai.com/v1` |
 | `LLM_API_KEY` | **required** | Credential for that endpoint | empty |
 | `GEN_MODEL` | **required** | Generation model identifier | `gpt-5-mini-2025-08-07` |
-| `GEN_REASONING_EFFORT` | **required** | Reasoning-budget control. **`low` for this submission.** Unset, the model emits unbounded hidden reasoning and can exhaust the completion budget before producing parseable JSON — that is EXP-017 behaviour (correctness 0.7983), not EXP-019 (0.9076). See `DECISIONS.md` D-18 | empty (not sent) |
+| `GEN_REASONING_EFFORT` | **required** | Reasoning-budget control. **`low` for this configuration.** Unset, the model emits unbounded hidden reasoning and can exhaust the completion budget before producing parseable JSON — that is EXP-017 behaviour (correctness 0.7983), not EXP-019 (0.9076). See `DECISIONS.md` D-18 | empty (not sent) |
 | `GEN_PRICE_IN_PER_M`, `GEN_PRICE_OUT_PER_M` | **required for cost** | List prices for cost accounting. The built-in defaults are *not* the Cerebras rates | `0.25` / `2.00` |
 | `GEN_MAX_TOKENS` | optional | Completion cap | `2000` (= the value used) |
 | `GEN_RATE_LIMIT_RPM` | optional | Client-side request cap (see [Limitations](#limitations)) | `0` (unlimited) |
-| `GEN_JSON_MODE` | optional | Send `response_format: json_object`. **Off** for this submission | `0` on the `plain` profile |
+| `GEN_JSON_MODE` | optional | Send `response_format: json_object`. **Off** for this configuration | `0` on the `plain` profile |
 | `LLM_PROFILE` | optional | `openai` or `plain` request shape | auto: `openai` only when `LLM_BASE_URL` contains `api.openai.com`, else `plain` |
 | `JUDGE_BASE_URL`, `JUDGE_API_KEY`, `JUDGE_MODEL` | required for `dev` | The grader's rubric judge — a **separate** provider and credential from generation | falls back to the generation values only if unset |
 | `CORPUS_DIR` | optional | Corpus directory | `vendor/OP-05/corpus` |
@@ -144,7 +144,7 @@ fail-closed indexing on a hash mismatch, and a service restart against a replace
 ### Reproducing the evaluation
 
 `reproduce.sh dev` starts the service, runs all 146 dev questions at concurrency 12, then grades with
-the challenge's own unmodified `vendor/OP-05/grader.py` using the pinned judge.
+the unmodified `vendor/OP-05/grader.py` using the pinned judge.
 
 The authoritative run `exp019-confirm` was produced exactly this way. Its smoke gate **passes**
 (`results/raw/exp019-confirm.smoke.json`: p95 1562.4 ms against the 10,800 ms bar, verdict PASS).
@@ -160,7 +160,7 @@ changing provider in EXP-016/019 — not by changing the gate.
 | Generation | **`qwen-3.8-27b` on Cerebras**, temperature 0, `reasoning_effort=low` |
 | Budget class | 27B open-weight, within the ~35B limit in `MODELS.md` |
 | Price | **$0.99 / $1.49 per M input/output tokens** ([source](https://www.cerebras.ai/pricing), Developer Tier Pricing table, retrieved 2026-09-23) |
-| Grading judge | `gpt-4.1-mini-2025-04-14` (OpenAI) — the pinned OP-05 judge role |
+| Grading judge | `gpt-4.1-mini-2025-04-14` (OpenAI) — the pinned judge role |
 | Scorer | `vendor/OP-05/grader.py`, unmodified, grader_version 2.0 |
 | Corpus | 34 documents / 391 passages, IndiaFinBench (CC BY 4.0), unmodified |
 
@@ -314,7 +314,7 @@ demonstrated that evidence reaching the context does not guarantee a correct ans
 
 **EXP-016 is an INELIGIBLE reference only.** `MODELS.md` limits open-weight models to
 approximately 35B parameters; `gpt-oss-120b` is 117B total. It is recorded because it established
-that the provider, not the model, was the latency bottleneck — it is **not** a submission candidate.
+that the provider, not the model, was the latency bottleneck — it is **not** the shipped configuration.
 The series continued to EXP-017…EXP-019 to find an *eligible* model, and `exp019-confirm` is the
 submitted configuration.
 
@@ -349,7 +349,7 @@ tests, which happen not to need labels. Artifacts: `results/raw/heldout-validati
 
 ## Unresolved specification ambiguity
 
-**Challenge documents referenced but not present in this repository.** These are cited by
+**Upstream documents referenced but not present in this repository.** These are cited by
 `vendor/OP-05/README.md`, `vendor/OP-05/rubric.md` and this README, but were never vendored here:
 `MODELS.md` (the budget-class model pin — **required to resolve model eligibility**),
 `CALIBRATION.md`, `problems/OP-05-ask-the-policy-book.md` (the problem statement),
@@ -383,4 +383,4 @@ EXPERIMENT_LOG.md  EXP-001…007 plus the Required Analysis
 ```
 
 `scratch/` and root-level `scratch_*.py` are throwaway analysis tooling, deliberately untracked and
-not part of the submission.
+not part of the service.
